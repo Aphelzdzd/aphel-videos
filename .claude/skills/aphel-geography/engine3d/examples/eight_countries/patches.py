@@ -1,0 +1,5 @@
+patch('A',3,3,-180,-84,179.999,84,512,0)
+patch('B',6,6,108,0,142,28,440,90,[('ph',C10['Philippines'],'ph',None)])
+patch('C',5,5,-150,36,-44,79,460,80,[('ca',clip(C10['Canada'],-142,41,-52,77.5),'ca',None)])
+patch('D',5,5,106,-52,179.9,-4,460,60,[('au',clip(C10['Australia'],112,-44,154.5,-10),'au',None),('nz',clip(C10['New Zealand'],166,-47.6,178.8,-34),'nz',None)])
+patch('E',6,6,-16,47,38,73.5,520,100,[('se',C10['Sweden'],'se',None),('no',clip(C10['Norway'],4,57.5,31.5,71.5),'no',None),('dk',C10['Denmark'],'dk',None),('fi',C10['Finland'],'fi',None),('ie',C10['Ireland'],'ie',None)])

@@ -23,6 +23,7 @@ retell. Build on the `map-shorts` skill (research, facts, map, render); these ru
 ## Look: cinematic 3D first
 Use `engine3d/` (read its README) for every video. The flat map-shorts map is only the fallback; the owner found it
 too plain. Checklist, learned from top-rated open-source video skills (credits below):
+- No credit text on the picture; the small APHEL tag stays. Credits go in the caption.
 - Open on the globe and dive in. Big zoom-ins travel first, then dive; big zoom-outs rise first, then travel.
 - One visible change at a time. After a reveal, hold about 1 s so it can be read.
 - At most **3 whole-screen shakes** per video, saved for the biggest reveals. Other hits move only their own object.
@@ -44,6 +45,31 @@ Pick a question a Filipino can answer *wrong* in one second, whose answer is **v
 - Scale it to the whole country or the whole world. Small local trivia travels less.
 - Avoid as the main idea: gossip skits, politics, lists with no map. Humour is one line, not the topic.
 - Never repeat a topic already on the page.
+
+## What wins on @4phel (studied Dec 27, 2026, from the page's own TikTok numbers)
+**The proven shape: "the Philippines against the world", as one simple question you can picture.**
+
+| Works | Does not travel |
+|---|---|
+| Size or "what if" questions: can the whole world fit here, dig straight down from Manila, we are bigger than you think | Comedy skits, gossip, tambay and Marites stories |
+| One giant visual idea that is clear with the sound off | Politics and "buwaya" jokes |
+| Short English question as title, Taglish voice | Trivia about one local place |
+| Playful scale: holding hands to the Moon, all roads lead to Cubao | Long generic captions with #fyp-type tags |
+
+- Almost all views come from the For You page, not from followers. The hook decides, not the hashtags.
+- The best ones hold most viewers past 5 s and run 32-47 s. The weak ones lose them before the answer starts.
+- So: question on screen from frame 0, a real answer by 5 s, then a bigger number every 3-4 s, a funny last line.
+- Good next topics have the same shape: PH vs USA, 8 countries, Japan, Everest, Mexico. These five are already made.
+- This is what the numbers show together, not proof of cause. Check again when newer posts are 48 h old.
+- This repository is public: write lessons here, never view counts or other account numbers.
+
+## Caption and hashtags
+1. `English question with the KEY WORDS in capitals?!` + 2-3 emoji + ` | elevenlabs.io`
+2. One Taglish line with the surprise, and one easy question to answer in the comments (a place, a guess, a choice).
+3. Sources, and one honest note when something is an illustration or depends on the method.
+4. Map credit, `Voice: ElevenLabs`.
+5. **3-5 specific hashtags**: #Philippines #Pilipinas + the topic (#Baler, #Japan, #MountEverest) + #geography.
+   No #fyp, #viral or unrelated trends.
 
 ## Script (75-90 words)
 | Time | Job |

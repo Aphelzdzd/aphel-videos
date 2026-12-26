@@ -35,11 +35,11 @@ Talk to the owner in short, simple Taglish. Send a one-line update at each big s
    **`generations_count: 1`** (the default of 2 costs double). Poll `creative_get_flow_run_status`; never call
    generate again to retry. Save the file as `voice.mp3`.
 6. **Word times.** `creative_transcribe_audio` on that same flow gives each word's start and end. Write
-   `data/words.json` as `[{"t": start, "d": end - start, "w": "word"}]`; correct spelling to match the script, never
+   `data/words.json` as `[{"t": start, "d": end - start, "w": "word"}]` (`mkwords.py` does it); correct spelling to match the script, never
    the times. If the recording is over 41 s, tell the owner instead of speeding it up.
-7. **Scene.** Set the map boxes and overlays in `prep.py`, run it, then rewrite the story parts of `scene.js`:
-   `K`, `C`, arcs, beacons, labels, `ROW`, `big()` titles, and the cues in `mix.py`. The shipped files are the
-   "Japan vs Manila" example, so nothing from that story may remain.
+7. **Scene.** Set the map boxes and flag shapes in `patches.py`, run `prep.py`, then write `story.js` (Juan, camera,
+   titles, scoreboard, props) and `cues.py` (sounds). Start from the closest folder in `engine3d/examples/`; nothing from
+   that story may remain. Leave `scene.js` alone.
 8. **Look.** `bash sheet.sh <times> <times>` for 0, 2 and 5 s and every scene. Fix, and look again, until: no text
    covers text, a place or Juan's face; Juan is on screen when he acts and never behind the scoreboard; flags are
    right; each picture matches its word; captions stay clear of labels.

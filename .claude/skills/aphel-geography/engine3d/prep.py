@@ -48,13 +48,13 @@ def colour(sat,e,kmpp):
     return np.clip(c,0,1),lm,np.clip(sl*lm+ss*(1-lm),.4,1.6)
 from shapely.geometry import shape
 ENG='ENGINE/data/'; SK='SKILL/data/'
-C10={f['properties']['ADMIN']:shape(f['geometry']).buffer(0) for f in json.load(open(ENG+'countries10m.geojson'))['features'] if f['properties']['ADMIN'] in('Philippines','Japan','Taiwan')}
+C10={f['properties']['ADMIN']:shape(f['geometry']).buffer(0) for f in json.load(open(ENG+'countries10m.geojson'))['features']}
 PR={f['properties']['name']:shape(f['geometry']).buffer(0) for f in json.load(open(SK+'ph_provinces.geojson'))['features']}
 def overlay(name,g,box,W,H,sh,flag=None,col=None,ea=None):
     x0,y0,x1,y1=box; K=lambda c:((mx(c[0])-x0)/(x1-x0)*W,(my(c[1])-y0)/(y1-y0)*H)
     m=Image.new('L',(W,H),0); d=ImageDraw.Draw(m); ln=Image.new('L',(W,H),0); dl=ImageDraw.Draw(ln); pts=[]
     lw=max(3,W//520)
-    for p in getattr(g,'geoms',[g]):
+    for p in [p for p in getattr(g,'geoms',[g]) if p.geom_type=='Polygon']:
         q=[K(c) for c in p.exterior.coords]; pts+=q; d.polygon(q,fill=255); dl.line(q+[q[0]],fill=255,width=lw,joint='curve')
     P=np.array(pts); bx=(max(0,P[:,0].min()),max(0,P[:,1].min()),min(W,P[:,0].max()),min(H,P[:,1].max()))
     base=np.zeros((H,W,3),np.float32)
@@ -62,7 +62,7 @@ def overlay(name,g,box,W,H,sh,flag=None,col=None,ea=None):
         bw,bh=int(bx[2]-bx[0]),int(bx[3]-bx[1]); f=Image.open(ENG+f'flags/{flag}.png').convert('RGB')
         if flag=='ph': f=f.transpose(Image.TRANSPOSE)     # hung vertically: hoist up, blue on the viewer's left
         s=max(bw/f.width,bh/f.height); f=f.resize((int(f.width*s)+1,int(f.height*s)+1),Image.LANCZOS)
-        ox,oy=((f.width-bw)//2 if flag=='jp' else int((f.width-bw)*(.3 if flag=='ph' else .03))),(f.height-bh)//2; f=f.crop((ox,oy,ox+bw,oy+bh))
+        ox,oy=(int((f.width-bw)*{'ph':.3,'tw':.03,'no':.2,'se':.2,'dk':.2,'fi':.2}.get(flag,.5))),(f.height-bh)//2; f=f.crop((ox,oy,ox+bw,oy+bh))
         base[int(bx[1]):int(bx[1])+bh,int(bx[0]):int(bx[0])+bw]=np.asarray(f)/255.
     else: base[:]=np.array(col)/255.
     c=np.clip(base*(.35+.65*sh),0,1); L=np.asarray(ln).astype(np.float32)[...,None]/255
@@ -70,6 +70,8 @@ def overlay(name,g,box,W,H,sh,flag=None,col=None,ea=None):
     Image.fromarray((np.dstack([c,a])*255).astype(np.uint8),'RGBA').save(f'data/{name}.png')
     gl=Image.fromarray((np.maximum(np.asarray(m),0)).astype(np.uint8)).filter(ImageFilter.GaussianBlur(W/160)); gl.resize((W//2,H//2)).save(f'data/{name}_glow.png')
 meta={}
+def clip(g,x0,y0,x1,y1):
+    from shapely.geometry import box; return g.intersection(box(x0,y0,x1,y1))
 def patch(name,z,ze,lon0,lat0,lon1,lat1,gw,feather,ovs=()):
     box=(mx(lon0),my(lat1),mx(lon1),my(lat0)); sat=mosaic('sat',z,*box); W,H=sat.size
     e=elev(mosaic('ele',ze,*box).resize((W,H),Image.NEAREST) if ze!=z else mosaic('ele',z,*box))
@@ -81,11 +83,8 @@ def patch(name,z,ze,lon0,lat0,lon1,lat1,gw,feather,ovs=()):
     Image.fromarray((c*255).astype(np.uint8)).save(f'data/{name}.jpg',quality=93); Image.fromarray((a*255).astype(np.uint8)).save(f'data/{name}_a.png')
     gh=round(gw*H/W); g=np.asarray(Image.fromarray(blur(e,W/gw*.55)).resize((gw,gh),Image.BILINEAR)); g.astype('<f4').tofile(f'data/{name}.bin')
     for (n,geom,fl,co) in ovs: overlay(n,geom,box,W,H,sh,fl,co)
-    meta[name]=dict(box=box,gw=gw,gh=gh,w=W,h=H,lon=[lon0,lon1],lat=[lat0,lat1]); print(name,W,H,gh,e.min(),e.max(),flush=True)
-patch('A',3,3,-180,-84,179.999,84,512,0)
-patch('B',6,6,104,2,150,48,460,90,[('ph',C10['Philippines'],'ph',None),('jp',C10['Japan'],'jp',None)])
-patch('C',8,8,115.5,12,127.5,27,560,150,[('tw',C10['Taiwan'],'tw',None),('ilocos',PR['Ilocos Norte'],None,(255,150,30))])
-patch('D',10,10,120.9,20.1,123.1,22.3,420,220)
+    meta[name]=dict(box=box,gw=gw,gh=gh,w=W,h=H,mg=feather*(lon1-lon0)/W*1.55,lon=[lon0,lon1],lat=[lat0,lat1]); print(name,W,H,gh,e.min(),e.max(),flush=True)
+exec(open('patches.py').read())      # patch(name, photo zoom, height zoom, lon0, lat0, lon1, lat1, grid, soft edge px, [(lift, shape, flag or None, colour or None)])
 rng=np.random.default_rng(4); acc=np.zeros((1024,2048),np.float32)     # clouds, wraps in x
 for o in range(3,9):
     n=2**o; r=rng.random((n//2+1,n)); r=np.concatenate([r,r[:,:1]],1).astype(np.float32)

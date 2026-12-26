@@ -1,0 +1,84 @@
+---
+name: aphel-geography
+description: House rules for every @4phel (TikTok) and JerJer Stories (Facebook) video - geography first, on a real satellite map, with a small stickman guide, Taglish script and the James voice. Use for ANY new video, script, topic list, caption or post for these channels, together with the map-shorts skill.
+---
+
+# Aphel Geography
+
+**Geography is the video. The stickman is only the guide.** Every video teaches one map fact the viewer can
+retell. Build on the `map-shorts` skill (research, facts, map, render); these rules win where they differ.
+
+## Always
+1. **Ask before making a video, and again before posting it.** Offer topics first; post only what was approved.
+2. **Voice: James only** - ElevenLabs "James - Filipino, Warm, and Gravely", `M9umV91aYFeyuewSREwA`.
+   No other voice, and never the free Edge fallback in map-shorts `voice.py`. If James is unavailable or
+   credits are short, stop and say so.
+3. Taglish script, English hook title, 1080x1920, **30-36 s** (never over 45 s).
+4. Every number has a source or is measured with `geofacts.py`; say "mga" for rounded numbers. If two
+   sources disagree, use the safer wording. Check every "pinaka-" claim twice.
+5. Keep the map credit line in every caption, and turn on the AI label (TikTok: `is_ai_generated`;
+   Facebook: the owner does it by hand - remind them).
+
+## Topic: one big map question
+Pick a question a Filipino can answer *wrong* in one second, whose answer is **visible on the map**.
+- Strong shapes: can X fit in the Philippines / how big are we really / what is on the other side /
+  what is closer than you think / what if we moved it.
+- Scale it to the whole country or the whole world. Small local trivia travels less.
+- Avoid as the main idea: gossip skits, politics, lists with no map. Humour is one line, not the topic.
+- Never repeat a topic already on the page.
+
+## Script (75-90 words)
+| Time | Job |
+|---|---|
+| 0-2 s | The question or impossible claim, said AND stamped on screen. Bright map from frame 0. No greeting. |
+| 2-5 s | First proof already on the map. **Goal: at least 55 % still watching at 5 s.** |
+| 5-25 s | Guess -> reveal -> bigger reveal. One new number or place every 3-4 s, each shown as it is said. |
+| 25-33 s | The biggest twist, then one funny everyday comparison (Luneta to Alabang, EDSA, uwi galing trabaho). |
+| Last line | The punchline. No "follow for more". The question for comments goes in the caption. |
+
+Keep the final answer for the end, but give a real answer early too, so nobody feels tricked.
+
+## Map grammar
+- One place per shot. Order: fly in -> outline/flag -> distance or size -> number.
+- Show distance with `dashline`, size with `drag` at true scale, position with `tag`.
+- Label at most two places at a time. Place names in the voice = names on the map.
+- `view` may be used only once (first event); every later cut is a `fly` or `zoom`.
+- Something changes every 1-2 s. Then hold long enough to read it (0.3 s per word + 0.5 s).
+
+## Illustration kit (built in, free to use, see `assets/CREDITS.md`)
+- **Provinces**: `"shapes": {"albay": {"province": "Albay", ...}}` - all Philippine provinces, real outlines.
+- **Pictures**: `"stickers": [{"at": "Mayon", "icon": "volcano", "pos": [13.257, 123.685], "size": 200}]`.
+  Add `"to": [lat, lon]` to make a plane, ship or bus travel. Names = files in `assets/icons/`.
+- **Place finder**: `python ph.py mayon` gives position, height and province for volcanoes, mountains and
+  provinces. It is a starting point; confirm any number used in the script with a second source.
+  Known gap: its "active" volcano list has 27 entries, so take the count from PHIVOLCS itself, never from here.
+- One picture per idea, on the exact place it explains. Never decoration. At most two on screen.
+- Show a province outline -> add its credit line (in `assets/CREDITS.md`) to the caption.
+
+## Stickman grammar (`geo_stick.py`)
+- One guide, "Juan": orange, salakot, scale about 0.7. A second one only if the story needs it.
+- He stands **beside** the point (`off`), never on a label, number or caption.
+- He does a job: stands at the place, jumps the real distance, reacts to the number.
+- Snap, then hold. Prepare -> act -> react. One clear emotion per beat. Speech bubble: 3 words at most.
+- `hit: true` only on real arrivals; it adds the impact star, shake and sound on the same frame.
+- Off screen when he has nothing to do.
+
+Run it exactly like the map renderer:
+```
+MAP_ENGINE=<map-shorts>/engine python .claude/skills/aphel-geography/geo_stick.py specs/<id>.json --preview 0,1,3
+MAP_ENGINE=<map-shorts>/engine python .claude/skills/aphel-geography/geo_stick.py specs/<id>.json
+```
+The `stickmen` key is documented at the top of that file. James's audio goes to `work/<id>/voice.mp3`, with
+its real word times in `work/<id>/words.json` (`[{"t","d","w"}]`), taken from a transcription of that audio.
+
+## Before showing it
+- Look at frames 0, 2 and 5 s, then every event. Reject: covered labels, badge over a label, text off-screen,
+  a point that is not where the voice says it is, 2 s with nothing moving.
+- `check.py` passes; say plainly that the audio was not listened to.
+
+## Posting and learning
+- Followers are most active in the evening, Philippine time (about 7-9 PM): test it against other hours. Space posts out; do not dump several at once.
+- TikTok and Facebook behave differently: judge each on its own numbers and do not assume a TikTok winner
+  works on Facebook.
+- After 48 h read each post: % at 2 s and 5 s, finish rate, average watch time, shares. Below 55 % at 5 s ->
+  fix the hook. Good at 5 s but low finish -> shorten the middle. Repeat what beats the page's median.

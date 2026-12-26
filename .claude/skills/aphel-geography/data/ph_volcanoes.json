@@ -1,0 +1,2579 @@
+[
+{
+"name": "Ambalatungan Group",
+"lat": 17.310982,
+"lon": 121.103668,
+"elev": 2329,
+"class": "active",
+"prov": [
+"Kalinga"
+]
+},
+{
+"name": "Babuyan Claro",
+"lat": 19.523,
+"lon": 121.94,
+"elev": 1007,
+"class": "active",
+"prov": [
+"Kalinga"
+]
+},
+{
+"name": "Mount Banahaw",
+"lat": 14.07,
+"lon": 121.48,
+"elev": 2170,
+"class": "active",
+"prov": [
+"Laguna",
+"Quezon"
+]
+},
+{
+"name": "Mount Biliran",
+"lat": 11.558,
+"lon": 124.513,
+"elev": 1340,
+"class": "active",
+"prov": [
+"Biliran"
+]
+},
+{
+"name": "Mount Bulusan",
+"lat": 12.77,
+"lon": 124.05,
+"elev": 1565,
+"class": "active",
+"prov": [
+"Sorsogon"
+]
+},
+{
+"name": "Cabalian",
+"lat": 10.279722,
+"lon": 125.215556,
+"elev": 945,
+"class": "active",
+"prov": [
+"Southern Leyte"
+]
+},
+{
+"name": "Cagua",
+"lat": 18.222,
+"lon": 122.123,
+"elev": 1133,
+"class": "active",
+"prov": [
+"Cagayan"
+]
+},
+{
+"name": "Camiguin de Babuyanes",
+"lat": 18.83,
+"lon": 121.86,
+"elev": 712,
+"class": "active",
+"prov": [
+"Cagayan"
+]
+},
+{
+"name": "Didicas",
+"lat": 19.077,
+"lon": 122.202,
+"elev": 228,
+"class": "active",
+"prov": [
+"Cagayan"
+]
+},
+{
+"name": "Mount Hibok-Hibok",
+"lat": 9.203,
+"lon": 124.673,
+"elev": 1332,
+"class": "active",
+"prov": [
+"Camiguin"
+]
+},
+{
+"name": "Mount Iraya",
+"lat": 20.469,
+"lon": 122.01,
+"elev": 1009,
+"class": "active",
+"prov": [
+"Batanes"
+]
+},
+{
+"name": "Mount Iriga",
+"lat": 13.457,
+"lon": 123.457,
+"elev": 1196,
+"class": "active",
+"prov": [
+"Camarines Sur"
+]
+},
+{
+"name": "Mount Isarog",
+"lat": 13.658,
+"lon": 123.38,
+"elev": 2011,
+"class": "active",
+"prov": [
+"Camarines Sur"
+]
+},
+{
+"name": "Jolo Group",
+"lat": 6.013,
+"lon": 121.057,
+"elev": 620,
+"class": "active",
+"prov": [
+"Sulu"
+]
+},
+{
+"name": "Mount Kanlaon",
+"lat": 10.412,
+"lon": 123.132,
+"elev": 2465,
+"class": "active",
+"prov": [
+"Negros Occidental",
+"Negros Oriental"
+]
+},
+{
+"name": "Mount Leonard Kniaseff",
+"lat": 7.382,
+"lon": 126.047,
+"elev": 1190,
+"class": "active",
+"prov": [
+"Davao de Oro"
+]
+},
+{
+"name": "Mount Makaturing",
+"lat": 7.647,
+"lon": 124.32,
+"elev": 1908,
+"class": "active",
+"prov": [
+"Lanao del Sur"
+]
+},
+{
+"name": "Mount Matutum",
+"lat": 6.37,
+"lon": 125.07,
+"elev": 2286,
+"class": "active",
+"prov": [
+"South Cotabato"
+]
+},
+{
+"name": "Mount Mayon",
+"lat": 13.257,
+"lon": 123.685,
+"elev": 2463,
+"class": "active",
+"prov": [
+"Albay"
+]
+},
+{
+"name": "Mount Mélébingóy",
+"lat": 6.113,
+"lon": 124.892,
+"elev": 1824,
+"class": "active",
+"prov": [
+"South Cotabato"
+]
+},
+{
+"name": "Mount Musuan",
+"lat": 7.877,
+"lon": 125.068,
+"elev": 646,
+"class": "active",
+"prov": [
+"Bukidnon"
+]
+},
+{
+"name": "Mount Pinatubo",
+"lat": 15.13,
+"lon": 120.35,
+"elev": 1486,
+"class": "active",
+"prov": [
+"Pampanga",
+"Tarlac",
+"Zambales"
+]
+},
+{
+"name": "Mount Ragang",
+"lat": 7.7,
+"lon": 124.5,
+"elev": 2815,
+"class": "active",
+"prov": [
+"Lanao del Sur",
+"Cotabato"
+]
+},
+{
+"name": "Laguna Volcanic Field",
+"lat": 14.12,
+"lon": 121.3,
+"elev": 1090,
+"class": "active",
+"prov": [
+"Laguna",
+"Batangas"
+]
+},
+{
+"name": "Smith",
+"lat": 19.534,
+"lon": 121.917,
+"elev": 688,
+"class": "active",
+"prov": [
+"Cagayan"
+]
+},
+{
+"name": "Taal",
+"lat": 14.002,
+"lon": 120.993,
+"elev": 311,
+"class": "active",
+"prov": [
+"Batangas"
+]
+},
+{
+"name": "Unnamed volcano (Ibugos)",
+"lat": 20.33,
+"lon": 121.75,
+"elev": -24,
+"class": "active",
+"prov": [
+"Batanes"
+]
+},
+{
+"name": "Mount Amorong",
+"lat": 15.828,
+"lon": 120.805,
+"elev": 376,
+"class": "potentially_active",
+"prov": [
+"Pangasinan"
+]
+},
+{
+"name": "Mount Apo",
+"lat": 7.008,
+"lon": 125.27,
+"elev": 2954,
+"class": "potentially_active",
+"prov": [
+"Cotabato",
+"Davao del Sur"
+]
+},
+{
+"name": "Mount Arayat",
+"lat": 15.2,
+"lon": 120.742,
+"elev": 1026,
+"class": "potentially_active",
+"prov": [
+"Pampanga"
+]
+},
+{
+"name": "Mount Balatukan",
+"lat": 8.77,
+"lon": 124.98,
+"elev": 2560,
+"class": "potentially_active",
+"prov": [
+"Misamis Oriental"
+]
+},
+{
+"name": "Balut Island",
+"lat": 5.4,
+"lon": 125.375,
+"elev": 862,
+"class": "potentially_active",
+"prov": [
+"Davao Occidental"
+]
+},
+{
+"name": "Cancajanag",
+"lat": 10.412,
+"lon": 124.532,
+"elev": 900,
+"class": "potentially_active",
+"prov": [
+"Leyte"
+]
+},
+{
+"name": "Mount Talinis",
+"lat": 9.258,
+"lon": 123.175,
+"elev": 1903,
+"class": "potentially_active",
+"prov": [
+"Negros Oriental"
+]
+},
+{
+"name": "Dakut",
+"lat": 5.44,
+"lon": 120.56,
+"elev": 474,
+"class": "potentially_active",
+"prov": [
+"Sulu"
+]
+},
+{
+"name": "Mount Kalatungan",
+"lat": 7.95,
+"lon": 124.8,
+"elev": 2860,
+"class": "potentially_active",
+"prov": [
+"Bukidnon"
+]
+},
+{
+"name": "Mount Labo",
+"lat": 14.02,
+"lon": 122.792,
+"elev": 1544,
+"class": "potentially_active",
+"prov": [
+"Camarines Norte"
+]
+},
+{
+"name": "Laguna Caldera",
+"lat": 14.42,
+"lon": 121.27,
+"elev": 743,
+"class": "potentially_active",
+"prov": [
+"Rizal"
+]
+},
+{
+"name": "Latukan",
+"lat": 7.65,
+"lon": 124.47,
+"elev": 2280,
+"class": "potentially_active",
+"prov": [
+"Lanao del Sur"
+]
+},
+{
+"name": "Mount Malinao",
+"lat": 13.422,
+"lon": 123.597,
+"elev": 1548,
+"class": "potentially_active",
+"prov": [
+"Albay",
+"Camarines Sur"
+]
+},
+{
+"name": "Mount Malindig",
+"lat": 13.24,
+"lon": 122.018,
+"elev": 1157,
+"class": "potentially_active",
+"prov": [
+"Marinduque"
+]
+},
+{
+"name": "Mount Mandalagan",
+"lat": 10.65,
+"lon": 123.25,
+"elev": 1885,
+"class": "potentially_active",
+"prov": [
+"Negros Occidental"
+]
+},
+{
+"name": "Mount Mariveles",
+"lat": 14.52,
+"lon": 120.47,
+"elev": 1398,
+"class": "potentially_active",
+"prov": [
+"Bataan"
+]
+},
+{
+"name": "Mount Natib",
+"lat": 14.705,
+"lon": 120.4,
+"elev": 1253,
+"class": "potentially_active",
+"prov": [
+"Bataan"
+]
+},
+{
+"name": "Mount Panay",
+"lat": 13.723,
+"lon": 120.893,
+"elev": 501,
+"class": "potentially_active",
+"prov": [
+"Batangas"
+]
+},
+{
+"name": "Mount San Cristobal",
+"lat": 14.0666666666667,
+"lon": 121.433333333333,
+"elev": 1470,
+"class": "potentially_active",
+"prov": [
+"Laguna",
+"Quezon"
+]
+},
+{
+"name": "Mount Santo Tomas",
+"lat": 16.33,
+"lon": 120.55,
+"elev": 2260,
+"class": "potentially_active",
+"prov": [
+"Benguet"
+]
+},
+{
+"name": "Mount Silay",
+"lat": 10.77,
+"lon": 123.23,
+"elev": 1535,
+"class": "potentially_active",
+"prov": [
+"Negros Occidental"
+]
+},
+{
+"name": "Alligator Lake",
+"lat": 14.1666666666667,
+"lon": 121.166666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Anilao Hill",
+"lat": 13.9,
+"lon": 121.183333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Atimbia",
+"lat": 14.15,
+"lon": 121.366666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bagacay",
+"lat": 14.2166666666667,
+"lon": 122.825,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Balikabok",
+"lat": 14.95,
+"lon": 120.366666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mahagnao",
+"lat": 10.872,
+"lon": 124.853,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Balungao",
+"lat": 15.8666666666667,
+"lon": 120.683333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Banahao de Lucban",
+"lat": 14.0666666666667,
+"lon": 121.5,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bangcay",
+"lat": 15.7833333333333,
+"lon": 120.733333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Batuan",
+"lat": 12.8333333333333,
+"lon": 123.95,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Batulao",
+"lat": 14.05,
+"lon": 120.8,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bayaguitos",
+"lat": 14.1666666666667,
+"lon": 121.4,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bigain Hill",
+"lat": 13.9,
+"lon": 121.05,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Binitacan",
+"lat": 12.6166666666667,
+"lon": 124,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bulalo",
+"lat": 14.1,
+"lon": 121.233333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Burgos",
+"lat": 15.8333333333333,
+"lon": 120.875,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Cabaluyan",
+"lat": 15.7,
+"lon": 120.333333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Cahelietan",
+"lat": 15.7,
+"lon": 120.316666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Cariliao",
+"lat": 14.1333333333333,
+"lon": 120.75,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Coloumotan",
+"lat": 12.5833333333333,
+"lon": 123.966666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Condong",
+"lat": 15.7083333333333,
+"lon": 120.333333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Culangalan",
+"lat": 12.7,
+"lon": 123.933333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Culasi",
+"lat": 13.8958333333333,
+"lon": 123.0875,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Culasi Peak",
+"lat": 13.9166666666667,
+"lon": 123.016666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Cuyapo",
+"lat": 15.8,
+"lon": 120.666666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Daclan",
+"lat": 16.5211666666667,
+"lon": 120.811666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Dagatan",
+"lat": 14,
+"lon": 121.366666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Gate Mountains",
+"lat": 12.6,
+"lon": 124.033333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Homahan",
+"lat": 12.775,
+"lon": 123.975,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Irosin Caldera",
+"lat": 12.7666666666667,
+"lon": 124.116666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Jormajan",
+"lat": 12.7666666666667,
+"lon": 124,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Juban",
+"lat": 12.8,
+"lon": 123.933333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "La Mesa Hill",
+"lat": 14.15,
+"lon": 121.166666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Lagula",
+"lat": 14.1333333333333,
+"lon": 121.316666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Buboy",
+"lat": 14.1,
+"lon": 121.241666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bunsulan Hills",
+"lat": 14.0333333333333,
+"lon": 121.241666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Imoc Hill",
+"lat": 14.1166666666667,
+"lon": 121.3,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Luyong",
+"lat": 14.1166666666667,
+"lon": 121.25,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Mabilog",
+"lat": 14.1083333333333,
+"lon": 121.25,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mani Hill",
+"lat": 14.0333333333333,
+"lon": 121.258333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mapait Hills",
+"lat": 14.05,
+"lon": 121.241666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Mapula",
+"lat": 14.0833333333333,
+"lon": 121.283333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Olilia",
+"lat": 14.0833333333333,
+"lon": 121.216666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Tamlong",
+"lat": 14.0833333333333,
+"lon": 121.241666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Muhikap",
+"lat": 14.125,
+"lon": 121.341,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Yambo",
+"lat": 14.1166666666667,
+"lon": 121.366666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Pandin",
+"lat": 14.112,
+"lon": 121.369,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Calibato",
+"lat": 14.0833333333333,
+"lon": 121.375,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Palakpakin",
+"lat": 14.1083333333333,
+"lon": 121.341666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Bunot",
+"lat": 14.0833333333333,
+"lon": 121.341666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Sampaloc Lake",
+"lat": 14.0833333333333,
+"lon": 121.333333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Imoc Maar",
+"lat": 14.1083333333333,
+"lon": 121.3,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Laguna Maar",
+"lat": 14.1,
+"lon": 121.3,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Abunug",
+"lat": 11.0333333333333,
+"lon": 124.7,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Abuyug",
+"lat": 10.7916666666667,
+"lon": 124.966666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Alto",
+"lat": 11.1083333333333,
+"lon": 124.75,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount",
+"lat": 10.8666666666667,
+"lon": 124.85,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Ascuero",
+"lat": 11.5333333333333,
+"lon": 124.583333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Banton Island",
+"lat": 12.9166666666667,
+"lon": 122.066666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Baonao",
+"lat": 11.4333333333333,
+"lon": 124.483333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bontes",
+"lat": 9.16666666666667,
+"lon": 123.166666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Camalobagoan",
+"lat": 11.6166666666667,
+"lon": 124.616666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Canandag",
+"lat": 11.9666666666667,
+"lon": 124.416666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Cantoloc",
+"lat": 10.3,
+"lon": 125.216666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Capinyayan",
+"lat": 11.5833333333333,
+"lon": 124.5,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Caraycaray",
+"lat": 11.6666666666667,
+"lon": 124.433333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Carlota Island",
+"lat": 13.0333333333333,
+"lon": 121.883333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Costa Rica",
+"lat": 11.9333333333333,
+"lon": 124.316666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Danao",
+"lat": 11.0666666666667,
+"lon": 124.683333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Dumali",
+"lat": 13.1043333333333,
+"lon": 121.5125,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Gayad",
+"lat": 11.4333333333333,
+"lon": 124.516666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Giron",
+"lat": 11.5833333333333,
+"lon": 124.516666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Guiauasan",
+"lat": 11.6166666666667,
+"lon": 124.483333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Gunansan",
+"lat": 11.6,
+"lon": 124.483333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Isabel Island",
+"lat": 13.0225,
+"lon": 121.927777777778,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Janagdan",
+"lat": 11.1,
+"lon": 124.716666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kasibor",
+"lat": 10.8666666666667,
+"lon": 124.883333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Kirikite Island",
+"lat": 11.9416666666667,
+"lon": 124.368138888889,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Knob Peak",
+"lat": 12.4666666666667,
+"lon": 121.266666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Laao",
+"lat": 11.1166666666667,
+"lon": 124.8,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Labi",
+"lat": 11.0166666666667,
+"lon": 124.516666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Lauaan",
+"lat": 11.5166666666667,
+"lon": 124.516666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Lobi",
+"lat": 11.0166666666667,
+"lon": 124.816666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Maagonoc",
+"lat": 11.025,
+"lon": 124.691666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Macape",
+"lat": 11.2166666666667,
+"lon": 124.683333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Maestre de Campo Island",
+"lat": 12.9166666666667,
+"lon": 121.7,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Malasimbo",
+"lat": 13.4333333333333,
+"lon": 120.9,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Maliwatan",
+"lat": 11.65,
+"lon": 124.45,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Naujan",
+"lat": 13.2066666666667,
+"lon": 121.416666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Nelangcapan",
+"lat": 9.93333333333333,
+"lon": 125.258333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Osmeña",
+"lat": 11.4166666666667,
+"lon": 124.533333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Pan de Azucar",
+"lat": 11.2833333333333,
+"lon": 123.166666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Panamao, Biliran",
+"lat": 11.668178,
+"lon": 124.394152,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Proto-Labi",
+"lat": 11.1166666666667,
+"lon": 124.733333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Simara Island",
+"lat": 12.8166666666667,
+"lon": 122.05,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tabuanan",
+"lat": 11.6666666666667,
+"lon": 124.4,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tamburok",
+"lat": 11.55,
+"lon": 124.433333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Vulcan, Biliran",
+"lat": 11.5333333333333,
+"lon": 124.5,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Alu",
+"lat": 5.69166666666667,
+"lon": 120.883333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Ampiro",
+"lat": 8.38833333333333,
+"lon": 123.63,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bacauan",
+"lat": 7.58333333333333,
+"lon": 123.25,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bagsak",
+"lat": 6.02777777777778,
+"lon": 121.139444444444,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Basilan Peak",
+"lat": 6.55,
+"lon": 122.066666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Batelian",
+"lat": 7.48333333333333,
+"lon": 123.183333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bigong",
+"lat": 7.85416666666667,
+"lon": 123.283333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bitinan",
+"lat": 6.06666666666667,
+"lon": 121.441666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bolod",
+"lat": 5.26333333333333,
+"lon": 121.615,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bucutua",
+"lat": 6.15,
+"lon": 121.816666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bud Datu",
+"lat": 6.03333333333333,
+"lon": 120.008333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Buga",
+"lat": 7.6,
+"lon": 123.266666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bulan",
+"lat": 6.13333333333333,
+"lon": 121.833333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bulibu",
+"lat": 7.70416666666667,
+"lon": 123.175,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Capual",
+"lat": 6.03333333333333,
+"lon": 121.416666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Dakula",
+"lat": 5.98166666666667,
+"lon": 121.178333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Dupungan",
+"lat": 7.63333333333333,
+"lon": 123.325,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Guimba",
+"lat": 6.025,
+"lon": 121.083333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Gujangan",
+"lat": 6.08194444444444,
+"lon": 121.274722222222,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Imbing",
+"lat": 7.68333333333333,
+"lon": 123.233333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kamawi",
+"lat": 5.81166666666667,
+"lon": 121.216666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kausakar",
+"lat": 5.925,
+"lon": 121.366666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Linawan",
+"lat": 6.31666666666667,
+"lon": 121.925,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Lugus",
+"lat": 5.68333333333333,
+"lon": 120.833333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Mahala",
+"lat": 5.93333333333333,
+"lon": 121.116666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Makam",
+"lat": 5.94,
+"lon": 120.973333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mantabuan",
+"lat": 5.03333333333333,
+"lon": 120.266666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Margosa Tubig",
+"lat": 7.55,
+"lon": 123.183333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Matanal",
+"lat": 6.53333333333333,
+"lon": 122.3,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Matanding",
+"lat": 6.03333333333333,
+"lon": 121.066666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount North",
+"lat": 8.30833333333333,
+"lon": 123.616666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lake Panamao",
+"lat": 5.96666666666667,
+"lon": 121.166666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Pangasahan Hill",
+"lat": 6.60833333333333,
+"lon": 121.833333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Pata",
+"lat": 5.81666666666667,
+"lon": 121.158333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Patian",
+"lat": 5.85,
+"lon": 121.083333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Pinukis",
+"lat": 7.98333333333333,
+"lon": 123.233333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Sandahan",
+"lat": 5.90833333333333,
+"lon": 121.3,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Siasi",
+"lat": 5.53333333333333,
+"lon": 120.85,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Sigangan",
+"lat": 5.55833333333333,
+"lon": 120.791666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Siningcapan",
+"lat": 6.63333333333333,
+"lon": 122.208333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Sugarloaf Complex",
+"lat": 8,
+"lon": 123.25,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Sungal",
+"lat": 6.025,
+"lon": 121.075,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Talipao",
+"lat": 5.95,
+"lon": 121.075,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Tandubas",
+"lat": 5.13333333333333,
+"lon": 120.333333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tapiantana Island",
+"lat": 6.30166666666667,
+"lon": 121.965277777778,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tapul Island",
+"lat": 5.73333333333333,
+"lon": 120.9,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Taran",
+"lat": 5.98666666666667,
+"lon": 120.931666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Tarranosa",
+"lat": 7.53333333333333,
+"lon": 123.141666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Tatalan",
+"lat": 6.23333333333333,
+"lon": 121.833333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 01",
+"lat": 7.89166666666667,
+"lon": 123.583333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 02",
+"lat": 7.89166666666667,
+"lon": 123.558333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 03",
+"lat": 7.90833333333333,
+"lon": 123.558333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 04",
+"lat": 7.93333333333333,
+"lon": 123.55,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 05",
+"lat": 7.91666666666667,
+"lon": 123.541666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 06",
+"lat": 7.925,
+"lon": 123.516666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 07",
+"lat": 7.89166666666667,
+"lon": 123.520833333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 08",
+"lat": 7.95,
+"lon": 123.516666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 09",
+"lat": 7.91666666666667,
+"lon": 123.5,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 10",
+"lat": 7.95,
+"lon": 123.483333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 11",
+"lat": 7.93333333333333,
+"lon": 123.475,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Unnamed Tukuran Cone 12",
+"lat": 7.95833333333333,
+"lon": 123.458333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tulayan Island",
+"lat": 6.025,
+"lon": 121.316666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Ukan",
+"lat": 5.91666666666667,
+"lon": 121.275,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Urot",
+"lat": 5.98333333333333,
+"lon": 121.258333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "West Bolod Island",
+"lat": 6.25,
+"lon": 121.603333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Wood",
+"lat": 7.85,
+"lon": 123.166666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Akir-Akir",
+"lat": 7.42116666666667,
+"lon": 124.424166666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Balo Dome",
+"lat": 6.30833333333333,
+"lon": 125.171,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Base Peak",
+"lat": 6.24666666666667,
+"lon": 125.1475,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Baya",
+"lat": 7.78716666666667,
+"lon": 124.0955,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bee Hive Peak",
+"lat": 6.15433333333333,
+"lon": 125.391666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Binaca",
+"lat": 6.95,
+"lon": 124.016666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bito",
+"lat": 7.5,
+"lon": 124.283333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Blik",
+"lat": 6.95858333333333,
+"lon": 124.214027777778,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Catmon",
+"lat": 8.05666666666667,
+"lon": 123.847,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Gap",
+"lat": 6.86666666666667,
+"lon": 125.125,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Libadan",
+"lat": 6.88333333333333,
+"lon": 125.108333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 01",
+"lat": 6.93333333333333,
+"lon": 125.141666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 02",
+"lat": 6.89166666666667,
+"lon": 125.133333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 03",
+"lat": 6.85833333333333,
+"lon": 125.15,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 04",
+"lat": 6.84166666666667,
+"lon": 125.133333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 05",
+"lat": 6.89166666666667,
+"lon": 125.108333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 06",
+"lat": 6.88333333333333,
+"lon": 125.1,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 07",
+"lat": 6.91666666666667,
+"lon": 125.083333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 08",
+"lat": 6.875,
+"lon": 125.066666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 09",
+"lat": 6.85,
+"lon": 125.075,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 12",
+"lat": 6.85833333333333,
+"lon": 125.1,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 13",
+"lat": 6.8375,
+"lon": 125.108333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 14",
+"lat": 6.83333333333333,
+"lon": 125.1,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 15",
+"lat": 6.81666666666667,
+"lon": 125.108333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 16",
+"lat": 6.80833333333333,
+"lon": 125.104166666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 17",
+"lat": 6.79583333333333,
+"lon": 125.1,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 18",
+"lat": 6.76666666666667,
+"lon": 125.116666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Bolacanon Unnamed Cone 19",
+"lat": 6.87083333333333,
+"lon": 126.1,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bosa",
+"lat": 6.098,
+"lon": 124.7075,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Bucas",
+"lat": 8.08416666666667,
+"lon": 123.861,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Butay",
+"lat": 9.11666666666667,
+"lon": 124.766666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Butung",
+"lat": 7.75,
+"lon": 125.083333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Cabugao",
+"lat": 7.54166666666667,
+"lon": 124.233333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Calabugao",
+"lat": 8.56666666666667,
+"lon": 125.116666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Campana Hill",
+"lat": 9.20833333333333,
+"lon": 124.708333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Carling Hill",
+"lat": 9.21666666666667,
+"lon": 124.666833333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Dagumbaan",
+"lat": 7.81666666666667,
+"lon": 124.945833333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Dos Hermanas",
+"lat": 7.64083333333333,
+"lon": 124.129166666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Gadungan",
+"lat": 7.77833333333333,
+"lon": 124.078333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Galantay",
+"lat": 7.88333333333333,
+"lon": 124,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Guinsiliban",
+"lat": 9.1,
+"lon": 124.766666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Gurain",
+"lat": 7.90833333333333,
+"lon": 124.108333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Inayawan",
+"lat": 7.825,
+"lon": 124.966666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Iniaoan",
+"lat": 7.81666666666667,
+"lon": 124.925,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kaatoan",
+"lat": 8.13333333333333,
+"lon": 124.916666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kabaritan",
+"lat": 7.86666666666667,
+"lon": 124.666666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kidongin",
+"lat": 7.75833333333333,
+"lon": 124.816666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kilakron",
+"lat": 7.95833333333333,
+"lon": 124.875,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kitanglad",
+"lat": 8.12833333333333,
+"lon": 124.925,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kitabud",
+"lat": 7.285,
+"lon": 124.662,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Koloko",
+"lat": 7.84,
+"lon": 124.928333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lauan Hill",
+"lat": 7.975,
+"lon": 123.808333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Pindulungan Hill",
+"lat": 7.93333333333333,
+"lon": 123.816666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Kabanangan",
+"lat": 7.94166666666667,
+"lon": 123.825,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 01",
+"lat": 7.93333333333333,
+"lon": 123.820833333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 02",
+"lat": 7.94166666666667,
+"lon": 123.841666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 03",
+"lat": 7.92916666666667,
+"lon": 123.841666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 04",
+"lat": 7.91666666666667,
+"lon": 123.816666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 05",
+"lat": 7.86666666666667,
+"lon": 123.85,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 06",
+"lat": 7.875,
+"lon": 123.858333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 07",
+"lat": 7.925,
+"lon": 123.866666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 08",
+"lat": 7.95416666666667,
+"lon": 123.858333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 09",
+"lat": 7.95833333333333,
+"lon": 123.866666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 10",
+"lat": 7.95,
+"lon": 123.875,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 11",
+"lat": 7.9375,
+"lon": 123.891666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 12",
+"lat": 7.9,
+"lon": 123.891666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 13",
+"lat": 7.93333333333333,
+"lon": 123.925,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Lanao Unnamed Cone 14",
+"lat": 7.95833333333333,
+"lon": 123.908333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Magampao",
+"lat": 7.61833333333333,
+"lon": 124.598,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Malambo",
+"lat": 7.65333333333333,
+"lon": 125.311666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Malibao",
+"lat": 6.19166666666667,
+"lon": 124.9,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mambajao Peak",
+"lat": 9.17166666666667,
+"lon": 124.721666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Mamot",
+"lat": 7.96666666666667,
+"lon": 124.133333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Mangaban",
+"lat": 8.50833333333333,
+"lon": 125.008333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Maranat",
+"lat": 7.77166666666667,
+"lon": 124.561666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Mariyug",
+"lat": 7.57666666666667,
+"lon": 124.591666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Micbacan",
+"lat": 7.725,
+"lon": 123.9,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Minokol Hill",
+"lat": 9.21666666666667,
+"lon": 124.65,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Nanluyaw",
+"lat": 8.13333333333333,
+"lon": 124.858333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Navaro",
+"lat": 6.39166666666667,
+"lon": 125.016666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Obulan",
+"lat": 8.8,
+"lon": 124.858333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Paco",
+"lat": 9.59333333333333,
+"lon": 125.518333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Pamalihi",
+"lat": 8.83,
+"lon": 124.92,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Mount Pana",
+"lat": 7.915,
+"lon": 123.906666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Patulangon",
+"lat": 6.9,
+"lon": 125.383333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Pudung",
+"lat": 7.92333333333333,
+"lon": 124.633333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Quezon",
+"lat": 6.58333333333333,
+"lon": 124.95,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Sagada",
+"lat": 8.11833333333333,
+"lon": 124.422166666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Salimbal",
+"lat": 7.84166666666667,
+"lon": 124.858333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Sigayan",
+"lat": 7.79166666666667,
+"lon": 123.766666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Sinako",
+"lat": 7.48333333333333,
+"lon": 125.271666666667,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Sibulan",
+"lat": 6.91666666666667,
+"lon": 125.408333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Table",
+"lat": 7.46666666666667,
+"lon": 124.8,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tagoan",
+"lat": 7.78333333333333,
+"lon": 124.8,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Talomo",
+"lat": 7.03333333333333,
+"lon": 125.333333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Ticalan",
+"lat": 8.125,
+"lon": 124.683333333333,
+"elev": null,
+"class": "inactive",
+"prov": null
+},
+{
+"name": "Tres Marias Hill",
+"lat": 9.19333333333333,
+"lon": 124.6835,
+"elev": null,
+"class": "inactive",
+"prov": null
+}
+]

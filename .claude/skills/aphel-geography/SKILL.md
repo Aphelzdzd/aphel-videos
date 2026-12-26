@@ -19,6 +19,23 @@ retell. Build on the `map-shorts` skill (research, facts, map, render); these ru
 5. Keep the map credit line in every caption, and turn on the AI label (TikTok: `is_ai_generated`;
    Facebook: the owner does it by hand - remind them).
 
+## Look: cinematic 3D first
+Use `engine3d/` (read its README) for every video. The flat map-shorts map is only the fallback; the owner found it
+too plain. Checklist, learned from top-rated open-source video skills (credits below):
+- Open on the globe and dive in. Big zoom-ins travel first, then dive; big zoom-outs rise first, then travel.
+- One visible change at a time. After a reveal, hold about 1 s so it can be read.
+- At most **3 whole-screen shakes** per video, saved for the biggest reveals. Other hits move only their own object.
+- Speed comes from easing, never constant-speed motion.
+- Every number counts up, and a scoreboard keeps the old numbers visible so the shock is the comparison.
+- The picture lands on the exact word that names it. Sound lands on the same frame as the action.
+- A short dip in the music plus a riser before a big reveal. Do not put a boom on every beat.
+- Real 3D objects before flat emoji. Icons in `assets/icons` are for small support roles only.
+- Hook shapes: scale shock (small thing vs giant thing), myth then truth, or zoom into one tiny surprising place.
+
+Studied, ideas only, no code copied: Vincentwei1021/video-shotcraft, doorlessai/stickman-video-director,
+doorlessai/explainer-video, SpaceZephyr/map-motion, NovaAutonomous/map-story-skill, 21prnv/mapcast,
+nispa/stickman-video.
+
 ## Topic: one big map question
 Pick a question a Filipino can answer *wrong* in one second, whose answer is **visible on the map**.
 - Strong shapes: can X fit in the Philippines / how big are we really / what is on the other side /

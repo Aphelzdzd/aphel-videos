@@ -10,6 +10,7 @@ retell. Build on the `map-shorts` skill (research, facts, map, render); these ru
 
 ## Always
 1. **Ask before making a video, and again before posting it.** Offer topics first; post only what was approved.
+   When the owner types `/geo-make <topic>`, that is the yes to make that one video. Posting still needs its own yes.
 2. **Voice: James only** - ElevenLabs "James - Filipino, Warm, and Gravely", `M9umV91aYFeyuewSREwA`.
    No other voice, and never the free Edge fallback in map-shorts `voice.py`. If James is unavailable or
    credits are short, stop and say so.

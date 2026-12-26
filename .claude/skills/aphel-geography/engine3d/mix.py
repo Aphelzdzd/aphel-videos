@@ -1,9 +1,11 @@
 import json,os,sys
 import numpy as np,wave
-sys.path.insert(0,'../ENGINE'); g3=os.getcwd(); os.chdir('../ws')
-import geo_render2 as G; d=os.path.abspath(G._sfx_dir()); os.chdir(g3)
-sr=44100; D=30.91; n=int((D+.3)*sr); mix=np.zeros(n,np.float32); C={}
-W=json.load(open('data/words.json')); w=lambda s,k=0:[x['t'] for x in W if x['w']==s][k]
+sys.path.insert(0,'ENGINE')
+import geo_render2 as G; d=os.path.abspath(G._sfx_dir())
+W=json.load(open('data/words.json')); D=W[-1]['t']+W[-1]['d']+1.3; open('data/dur.txt','w').write(f'{D:.3f}')
+sr=44100; n=int((D+.3)*sr); mix=np.zeros(n,np.float32); C={}
+VOICE=os.path.exists('voice.mp3')      # James, starting at 0 s; words.json must hold this file's real word times
+w=lambda s,k=0:[x['t'] for x in W if x['w']==s][k]
 def add(f,t,g):
     a=C.setdefault(f,G.load_audio(f'{d}/{f}.wav',sr)); i=int(max(t,0)*sr); m=min(len(a),n-i); mix[i:i+m]+=a[:m]*g
 m=G.load_audio(f'{d}/music_geo.wav',sr)
@@ -21,5 +23,8 @@ add('grow',w('Laoag')-.1,.5); add('glitch',w('teka'),.45)
 add('riser',w('100')-.95,.5); add('grow',w('Taiwan'),.55); add('boom',w('100'),.8); add('ding',w('100')+.9,.55)
 for t in (w('Japan',2),w('Taiwan',1)): add('pop',t-.1,.5)
 add('whoosh_long',w('Passport'),.7); add('shrink',w('kulang'),.45)
+if VOICE:
+    v=G.load_audio('voice.mp3',sr)[:n]; e=np.convolve(np.abs(v),np.ones(4410)/4410,'same'); k=np.ones(n,np.float32); k[:len(v)]-=.62*np.clip(e/.03,0,1)
+    mix=mix*.75*k; mix[:len(v)]+=v*(.8/max(1e-6,np.abs(v).max()))
 mix*=.96/max(1e-6,np.abs(mix).max())
 with wave.open('bed.wav','wb') as f: f.setnchannels(1);f.setsampwidth(2);f.setframerate(sr);f.writeframes((mix*32767).astype(np.int16).tobytes())

@@ -8,7 +8,7 @@ const img=u=>new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j
 const meta=await(await fetch('data/meta.json')).json(),words=await(await fetch('data/words.json')).json();
 for(const[n,f]of[['Anton','Anton-Regular'],['Mont','Montserrat'],['MontI','Montserrat-Italic']]){const q=new FontFace(n,`url(data/${f}.ttf)`,{weight:'100 900'});await q.load();document.fonts.add(q)}
 const w=(s,n=0)=>words.filter(x=>x.w===s)[n].t;
-export const D=30.91;
+const D=words.at(-1).t+words.at(-1).d+1.3;
 const ren=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});ren.setSize(W,H,false);ren.outputColorSpace=T.LinearSRGBColorSpace;document.body.append(ren.domElement);T.ColorManagement.enabled=false;
 const ov=document.createElement('canvas');ov.width=W;ov.height=H;document.body.append(ov);const g=ov.getContext('2d');
 const S=new T.Scene,cam=new T.PerspectiveCamera(45,W/H,1,1e5);

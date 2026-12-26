@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFilter
 from concurrent.futures import ThreadPoolExecutor
 import urllib.request,ssl
 Image.MAX_IMAGE_PIXELS=None
-ctx=ssl.create_default_context(cafile='/root/.ccr/ca-bundle.crt')
+ctx=ssl.create_default_context(cafile=os.environ.get('SSL_CERT_FILE') or None)
 def get(u,p):
     if not os.path.exists(p):
         for k in range(4):
@@ -47,7 +47,7 @@ def colour(sat,e,kmpp):
     c=sea*ss*(1-lm)+s*sl*lm
     return np.clip(c,0,1),lm,np.clip(sl*lm+ss*(1-lm),.4,1.6)
 from shapely.geometry import shape
-ENG='../ENGINE/data/'; SK='/home/user/aphel-videos/.claude/skills/aphel-geography/data/'
+ENG='ENGINE/data/'; SK='SKILL/data/'
 C10={f['properties']['ADMIN']:shape(f['geometry']).buffer(0) for f in json.load(open(ENG+'countries10m.geojson'))['features'] if f['properties']['ADMIN'] in('Philippines','Japan','Taiwan')}
 PR={f['properties']['name']:shape(f['geometry']).buffer(0) for f in json.load(open(SK+'ph_provinces.geojson'))['features']}
 def overlay(name,g,box,W,H,sh,flag=None,col=None,ea=None):

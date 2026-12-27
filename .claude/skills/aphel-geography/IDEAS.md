@@ -16,6 +16,15 @@ Second choice: "Philippines against the world" what-ifs. They do better on TikTo
 At least 4 of every 5 ideas offered are the default kind. Not this kind: politics, skits, far-away history with no link to daily life.
 One standout is a strong hint, not proof: check again when more posts are 48 h old, and use the page's newest numbers.
 
+### 0b. Newest order (owner, later on Dec 27, 2026): this wins over the list above
+The owner called the trivia lists **boring** and said: do not base ideas on the Cubao video; make them **educational and interactive**.
+- A fact with a question glued to the end is not interactive. **The viewer must play from the first second.**
+- Play forms: pause or screenshot to get your result; A/B/C choice with a countdown; keep your own score; spot the lie; "you" are the
+  one in danger or in motion; a result that depends on where the viewer lives.
+- Something must be **left open or personal** at the end (their score, their island, their minutes), so a comment is natural.
+- Still teach one true, sourced thing in every round. Never two ideas with the same play form in one list. Show 5 at most.
+- Test before showing: say the first line aloud. If the viewer has nothing to **do** in 3 seconds, drop it.
+
 ## 1. Read the ledger first (topics already made or refused)
 Whole world fits in PH; dig down from Manila; PH bigger than you think; hands to the Moon; can't escape Filipinos (OFW);
 roads to Cubao; Manila in Rome; Taal lake; Apolaki; Sierra Madre; Mayon in Manila; 100+ languages; typhoons;
@@ -35,7 +44,9 @@ why Tuguegarao is the hottest; "luwas" means downstream (origin not confirmed);
 first sunrise of the year (Pusan Point in January, Batanes in June by our own calculation); trains that once ran La Union-Bicol,
 Cebu and Panay; provinces with no sea; a pasalubong for every province; bitukang manok roads; what Divisoria divides;
 Manila tap water from Bulacan; airports that are not in their own city; Cagayan de Oro is not in Cagayan; can it snow here (andap);
-Siargao waves against calm Boracay; one power grid under the sea. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+Siargao waves against calm Boracay; one power grid under the sea;
+**games:** screenshot your island; sea pulls back, A/B/C; bigger or smaller than a country, score of 5; how long your scream takes to
+reach Davao; two truths and one lie. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

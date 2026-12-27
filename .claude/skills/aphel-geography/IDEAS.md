@@ -33,8 +33,10 @@ almusal imports; buwaya; tambay; Marites; boga; Everest in the PH sea; 8 countri
 coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age); Manila-Davao bus that rides ships; white sand of Boracay;
 phantom island San Juan; Lubang soldier until 1974; El Fraile the island-battleship; nuclear bomb lost in the Philippine Sea; silver dumped in Manila Bay;
 soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin; fake cannons of Negros (1898);
-scripted battle of Manila (1898); Panay bought with a golden hat (legend). **Refused:** satellite detective; leprosy island.
-**Already offered, not made yet (do not offer again as new):** the missing Dec 31, 1844; deepest shipwreck off Samar; Didicas;
+scripted battle of Manila (1898); Panay bought with a golden hat (legend). **Refused:** satellite detective; leprosy island;
+giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
+**Already offered, not made yet (do not offer again as new):** oldest document is a debt receipt (Laguna copperplate, 900);
+Rizal won the lottery in exile (1892); bulldozer driver found the Surigao gold (1981); Vigan spared by a love story (1945); the missing Dec 31, 1844; deepest shipwreck off Samar; Didicas;
 undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris circle; Philippine Rise; all ice melted; PH is
 moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of
 Palawan; islands once ruled from Manila; Manila paper; islands without people; Chocolate Hills under the sea; rhino of

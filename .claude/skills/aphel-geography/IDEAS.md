@@ -33,7 +33,9 @@ all ships to Cebu; highland vegetables from Benguet; most common barangay name; 
 there is a C5; provinces split into Norte and Sur; dry Ilocos while Samar is wet; centre of the Philippines in Marinduque;
 why Tuguegarao is the hottest; "luwas" means downstream (origin not confirmed);
 first sunrise of the year (Pusan Point in January, Batanes in June by our own calculation); trains that once ran La Union-Bicol,
-Cebu and Panay; provinces with no sea; a pasalubong for every province; bitukang manok roads; what Divisoria divides. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+Cebu and Panay; provinces with no sea; a pasalubong for every province; bitukang manok roads; what Divisoria divides;
+Manila tap water from Bulacan; airports that are not in their own city; Cagayan de Oro is not in Cagayan; can it snow here (andap);
+Siargao waves against calm Boracay; one power grid under the sea. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

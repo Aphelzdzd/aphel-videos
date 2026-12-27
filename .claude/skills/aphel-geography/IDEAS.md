@@ -7,6 +7,11 @@ Whole world fits in PH; dig down from Manila; PH bigger than you think; hands to
 roads to Cubao; Manila in Rome; Taal lake; Apolaki; Sierra Madre; Mayon in Manila; 100+ languages; typhoons;
 almusal imports; buwaya; tambay; Marites; boga; Everest in the PH sea; 8 countries; straight east to Mexico;
 coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age). **Refused:** satellite detective.
+**Already offered, not made yet (do not offer again as new):** the missing Dec 31, 1844; deepest shipwreck off Samar; Didicas;
+undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris circle; Philippine Rise; all ice melted; PH is
+moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of
+Palawan; islands once ruled from Manila; Manila paper; islands without people; Chocolate Hills under the sea; rhino of
+Kalinga; Saint Malo, Louisiana; coconut across the Pacific; nickel in batteries; British Manila.
 Add each new topic here on the day it is made or refused.
 
 ## 2. Think through different lenses

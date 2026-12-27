@@ -28,6 +28,8 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `coastline` | A vs B scoreboard, green island close-up, glowing rings around the globe |
 | `eight_countries` | one side against many: stacked bar that fills as each country is named |
 | `everest_cutaway` | cross-section of the sea with things dropped into it; needs its `prep2.py` as well |
+| `bus_ferry` | a road trip: bus on the real route, RoRo ferry with ramps, real-shape bridge, island strip, ticket. Run its `route.py` for `data/route.json` first |
+| `reef_beach` | underwater reef with living polyps, coral breaking into sand, real satellite beach colours, volcano to coast. `patches.py` needs scipy |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
 
 ## story.js in short
@@ -47,6 +49,9 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 - Fly to a country before its word is spoken, or the label lands on the wrong place.
 - For something around the whole Earth, look down from latitude 66 at distance 29,500.
 - No credit text at the bottom of the picture. Credits go in the caption.
+
+- Hide nothing behind Juan: put him on open sea beside the action, and keep 60 px between his feet and the caption.
+- Check every count said in the voice (islands, ferries) against the real route before paying for the voice.
 
 Known limits: heights are exaggerated (land x6, sea x2.2) for looks, so never read a height off the picture.
 Outlines of tiny islands are simplified; pin them by coordinates.

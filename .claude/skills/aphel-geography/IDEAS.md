@@ -90,6 +90,13 @@ Marilaque over the Sierra Madre; Boracay Stations 1-3 were boat stops; La Union 
 war tunnel under BGC; Clark almost as big as Singapore; a town inside the Philippine Arena; Makati-Pasig selfie capital (2014); call centre night shift;
 UP Diliman bigger than Monaco; college commute = once around the Earth; best-selling gin; iced coffee from Vietnam; samgyupsal pork from Brazil and Spain;
 milk tea from Taiwan; ukay-ukay illegal since 1966 (RA 4653); long-distance love, one lives in yesterday.
+**30 funny debates (offered Dec 28; facts not checked yet):** Asian, Pacific Islander or Latino; "taga-Manila" but from Makati; is Cavite a province; where the South starts;
+Makati-Taguig barangays; Pateros not a city; Mindanao "delikado"; Bisaya is a language; which Bisaya; the real Tagalog; langgam; Batangas accent; kamote from Mexico;
+adobo, sisig, lechon, sweet spaghetti, sweetest mango, halo-halo, pancit and lumpia, sinigang; IRRI and imported rice; no "summer"; Binintiang Malaki is not the main crater;
+surnames of 1849; karaoke; fluorescent lamp; see-through barong; jeepney; law on Philippine time.
+**20 like "all roads lead to Cubao" (offered Dec 28; not measured yet):** fairest meeting place for a barkada; farthest place from your ex; farthest from a Jollibee; how far PHP 500 goes from Cubao;
+one hour from Cubao; MRT map of the whole country; Cubao ibabaw and ilalim; every Rizal Street; every "Crossing"; every basketball court; provinces with no SM; all jeepney routes at once;
+all fish lead to Navotas; all flights lead to NAIA; all trash; Christmas trip home as Cubao in reverse; EDSA cars in one line; sari-sari stores side by side; all roads joined; Metro Manila with no bridges.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

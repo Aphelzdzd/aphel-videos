@@ -31,12 +31,12 @@ Talk to the owner in short, simple Taglish. Send a one-line update at each big s
    for the voice. Check every sentence against `FACTS.md` before paying for the voice.
 4. **Project.** `bash ../aphel-geography/engine3d/new.sh <scratch folder>/<id> <flag codes>`
 5. **Voice.** Check credits with `account_get_usage`; if they do not cover the script, stop and say so.
-   `creative_generate_speech`: voice `M9umV91aYFeyuewSREwA`, model `eleven_v4`, light tags such as `[excited]`,
+   `creative_generate_speech`: voice `M9umV91aYFeyuewSREwA`, model `eleven_v4`, tags and pauses as in "How James talks" in `STORY.md`,
    **`generations_count: 1`** (the default of 2 costs double). Poll `creative_get_flow_run_status`; never call
    generate again to retry. Save the file as `voice.mp3`.
 6. **Word times.** `creative_transcribe_audio` on that same flow gives each word's start and end. Write
    `data/words.json` as `[{"t": start, "d": end - start, "w": "word"}]` (`mkwords.py` does it); correct spelling to match the script, never
-   the times. If the recording is over 41 s, tell the owner instead of speeding it up.
+   the times. Then set the pauses with `python voice_rhythm.py "word=0.55" ...` (longest right before each reveal). If the recording is over 41 s, tell the owner instead of speeding it up.
 7. **Scene.** Set the map boxes and flag shapes in `patches.py`, run `prep.py`, then write `story.js` (Juan, camera,
    titles, scoreboard, props) and `cues.py` (sounds). Start from the closest folder in `engine3d/examples/`; nothing from
    that story may remain. Leave `scene.js` alone.

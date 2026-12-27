@@ -1,4 +1,4 @@
-BREATH=[w('Sa'),w('Dati'),w('1927'),w('University'),w('300 metro'),w('Kayo')]
+BREATH=[w('mahigit'),w('Sa'),w('Dati'),w('1927'),w('University'),w('300 metro'),w('Kayo')]
 #--
 add('whoosh_long',0,.5); add('stamp',.05,.5); add('grow',.95,.45); add('pop',1.05,.4)
 add('whoosh_fast',w('Sa')-.15,.45); add('drag',w('Sa'),.35); add('stamp',w('isang'),.45); add('riser',w('mahigit')-.6,.3)

@@ -1,4 +1,4 @@
-BREATH=[w('Noong'),w('Dito'),w('isla'),w('Noong',1),w('Ngayon'),w('Ikaw')]
+BREATH=[w('nasa'),w('pinakamatandang'),w('Noong'),w('Dito'),w('isla'),w('Noong',1),w('Ngayon'),w('Ikaw')]
 #--
 add('whoosh_long',0,.5); add('stamp',.05,.5); add('pop',1.0,.45); add('pop',1.7,.4); add('ding',w('love')-.03,.5)
 add('shrink',w('Noong')-.1,.5); add('stamp',w('1594'),.55); add('grow',w('lupang')-.1,.45); add('pop',w('Katolikong')-.05,.4); add('stamp',w('Katolikong')+.3,.45)

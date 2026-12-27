@@ -22,7 +22,20 @@ Voice hook: 12 words at most. Banned: "hindi ka maniniwala", "walang nagsasabi n
 6. **Concrete, not grand:** "putol ang tulay", not "malaking epekto". Skip empty "hindi lang X, kundi Y" lines.
 7. True only. No invented people, scenes or numbers; mark a joke as a joke.
 
+## How James talks: tone and rhythm (owner's order, Dec 28, 2026; model: @kienobimedia, "How to sound rhythmic when you talk")
+Rushing is bad, dragging is only a little better, rhythmic is good, **tone + rhythm is the best**. Every script is written and cut this way:
+1. **Fast setup, slow point.** Plain setup words run on without commas. The one word to remember stands alone, slower.
+2. **A short silence right before the main point**, about 0.5-0.6 s, two to four times a video. That gap makes people lean in. Never the same gap everywhere.
+3. **Three kinds of pause:** inside a sentence 0.1-0.25 s, after a sentence 0.3-0.35 s, before a reveal or the last question 0.45-0.6 s.
+4. **The voice goes up and comes down:** up on the question and the surprise, down and calm on the fact that follows. Change the feeling 3-5 times, not on every sentence.
+5. Read the script out loud in your head and mark each breath with `|`. No natural breath in 12 words means the sentence is too long.
+In the voice text (`eleven_v4`): `[pause]` or `...` before the reveal, `[slowly]` on the key words, then a new tag such as `[warmly]` or `[excited]` to leave it;
+CAPITALS on one word in a sentence at most. Example: `[curious] Akala ng marami... [pause] [excited] nasa PARIS sila! [warmly] Ngayon, uso na...`
+Afterwards run `engine3d/voice_rhythm.py`: it lengthens the pauses that came out too short, without touching the speech. **Never trim pauses to one equal length**:
+that left the first Binondo cut with nearly the same 0.1-0.35 s gap everywhere, which is the "rushing" pattern. If the video gets too long, cut words, not breaths. Speech stays under 43.7 s, 30-35 s is better.
+
 ## Checklist before the voice is paid for
+- [ ] Breaths marked; 2-4 silences before the main points; the feeling changes 3-5 times
 - [ ] Four hook checks pass, and the first frame shows the tension
 - [ ] Every join is PERO or KAYA; no "tapos... tapos..."
 - [ ] A turn before 10 s and another near 20 s

@@ -15,6 +15,7 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 1. `EXAMPLE=<name> bash new.sh <empty folder> <flag codes>` makes a project outside this repository (needs the Map
    Shorts plugin). Pick the closest example; everything of its story must be replaced. Save the voice as `voice.mp3`.
 2. `python mkwords.py raw.json "spoken number=numeral" ...` makes `data/words.json` from the transcription.
+   Then `python voice_rhythm.py "reveal word=0.55" ...` gives the voice its pauses back (rules in `STORY.md`). Do it before `story.js`: all timing follows it.
 3. Set `patches.py`, then `python prep.py`.
 4. Write `story.js` and `cues.py`. Everything is timed with `w('word', nth)`; the word must be spelled exactly as in
    `words.json`, capitals and `!` included.

@@ -22,7 +22,9 @@ Models: the whole world fits in the Philippines, dig straight down from Manila, 
 - Refused on the same day: small local trivia lists ("boring"), copies of the Cubao video, and quiz or game formats (screenshot, A/B/C, scores).
 - The size, distance or change itself is the show. It must be clear with the sound off and worth measuring.
 - End with one short, natural question. It is a closing line, never the reason for the video.
-- Show 5 at most, each in two or three lines.
+- Show few ideas, each with its opening line, unless the owner asks for a number.
+- **Lists of sizes and numbers were also called boring.** Catchy means a true event on the map that sounds impossible, with something lost,
+  hidden, trapped or at stake. The hook is a sentence that cannot be true, then the map proves it. A number supports the story; it is not the story.
 
 ## 1. Read the ledger first (topics already made or refused)
 Whole world fits in PH; dig down from Manila; PH bigger than you think; hands to the Moon; can't escape Filipinos (OFW);
@@ -56,7 +58,10 @@ raindrop; Philippines at the North Pole, sideways, Earth spinning backwards, Man
 (Sweden); 7,107 became 7,641; Sudan desert on our latitude; gravity tunnel Manila-Davao (42 min); all Filipinos on Boracay (needs about 3);
 countries smaller than Quezon City (6); how many countries are smaller than us; Metro Manilas in Palawan (23); Metro Manila in Taal caldera;
 walk every beach (2.5 years); all Filipinos jump; North Star and Southern Cross; longest day; China shares our time; half of all Filipinos;
-flat Philippines; Sierra Madre as high as the Himalayas; West Valley Fault 100 km. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+flat Philippines; Sierra Madre as high as the Himalayas; West Valley Fault 100 km.
+**True stories (Dec 27):** phantom island San Juan on maps for 200 years; volcano and typhoon on the same day (Pinatubo, Yunya); islands left
+out of the 1898 treaty (Sibutu, Mapun); sardine trapped in Taal when the sea closed; Pantabangan town rises in drought; Batasan island sank in the
+2013 quake; Miangas lost in court 1928; Lubang soldier fought until 1974; Bacolor church window became the door. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

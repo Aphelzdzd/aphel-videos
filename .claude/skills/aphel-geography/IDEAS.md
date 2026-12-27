@@ -36,7 +36,7 @@ phantom island San Juan; Lubang soldier until 1974; El Fraile the island-battles
 soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin; fake cannons of Negros (1898);
 scripted battle of Manila (1898); Panay bought with a golden hat (legend);
 Mall of Asia was sea; Barracuda Lake hotter below; Irosin town inside a caldera;
-Binondo, an island where couples date; University Belt, 20+ schools in 1 km. **Refused:** satellite detective; leprosy island;
+Binondo, an island where couples date; University Belt, 20+ schools in 1 km; student bar in Katipunan (Pop Up), a night that ends in "seen". **Refused:** satellite detective; leprosy island;
 giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
 **Already offered, not made yet (do not offer again as new):** Pasig River flows backwards; 100 m waves hidden under the Sulu Sea; Candaba, a lake that turns into a watermelon farm;
 **list of 25 (Dec 27, land and water as the main character):** Vigan was an island; Luzon nearly cut in two at Quezon (12-14 km neck) and

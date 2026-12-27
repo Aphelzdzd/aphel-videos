@@ -1,0 +1,53 @@
+# Idea engine: new topics and hooks without repeating
+
+Use this every time ideas are asked for, before showing any list. Show the owner only the finished ideas.
+
+## 1. Read the ledger first (topics already made or refused)
+Whole world fits in PH; dig down from Manila; PH bigger than you think; hands to the Moon; can't escape Filipinos (OFW);
+roads to Cubao; Manila in Rome; Taal lake; Apolaki; Sierra Madre; Mayon in Manila; 100+ languages; typhoons;
+almusal imports; buwaya; tambay; Marites; boga; Everest in the PH sea; 8 countries; straight east to Mexico;
+coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age). **Refused:** satellite detective.
+Add each new topic here on the day it is made or refused.
+
+## 2. Think through different lenses
+The first ideas that come to mind are the common ones. Write 2 ideas for **each** lens, one obvious and one unlikely, then
+drop most of the obvious ones. A final list uses at least 5 different lenses, and at most one "how big" idea.
+
+| Lens | Ask |
+|---|---|
+| Lost time | Which day, coast or border existed once and is gone? |
+| Flow | What moves past us: currents, birds, fish, wind, cables, ships? |
+| Hidden | What lies under the sea, the ground or the city? |
+| Words | Which word or name travelled across the map? |
+| Born / dying | Which land is new, growing, sinking or disappearing? |
+| One cause, far effect | What happened here and changed another country? |
+| Record | Where are we first, deepest, oldest? Check twice. |
+| Thing in your hand | Which part of a phone, a meal or a jeep links us to the world? |
+| Weight of people | Where do people live, and where does nobody? |
+| Line you cannot see | Date line, plates, Wallace line, Equator: which side are we on? |
+| Wrong belief | What did school or the usual map teach us wrongly? |
+
+## 3. Kill weak ones
+Keep an idea only if every answer is yes:
+1. A Filipino would guess **wrong** in one second.
+2. The answer can be **seen on a map** with the sound off.
+3. It has a second, bigger surprise for the middle, so it is not a one-fact video.
+4. Someone would send it to a friend: "alam mo ba 'to?"
+5. Its question, its main picture and its payoff all differ from the ledger.
+6. A quick search found a real source. Not confirmed: say so next to the idea.
+
+## 4. Write the hook in three layers
+- **Voice** and **screen text** say different things; the text must work with the sound off.
+- **First frame** already shows the tension or the result.
+- Open the question; never answer it in the hook. Give a real first answer by 5 s.
+- Write 3 hooks of different types, pick one, and do not use the same type twice in a row:
+  impossible claim / missing thing / one odd number / wrong belief / start inside the story / "bakit" question.
+- The last frame should lead back into the first one, so a replay feels natural.
+
+## 5. Show it like this
+`Hook title` + the surprise in one Taglish line + what moves on the map + checked or not yet checked.
+Best one first, with the reason in one line.
+
+Studied, ideas only, no text or code copied: sergebulaev/tiktok-skills (MIT) for the hook layers and for changing hook
+types; Loewenstein's information-gap theory; studies on repeated AI ideas (arXiv 2402.01727, 2510.01171).
+These are working rules, not proof of more views: check them against the page's own numbers.

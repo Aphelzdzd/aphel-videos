@@ -22,7 +22,7 @@ First read `../aphel-geography/SKILL.md` (house rules) and `../aphel-geography/e
 Talk to the owner in short, simple Taglish. Send a one-line update at each big step.
 
 ## Steps
-1. **Topic.** One surprising map question about the Philippines. If Windsor is connected, read recent posts on both
+1. **Topic.** Follow `../aphel-geography/IDEAS.md`. One surprising map question about the Philippines. If Windsor is connected, read recent posts on both
    pages so nothing is repeated and winners guide the pick; if not, say it was not checked.
 2. **Facts.** Two sources for every number; measure distances and sizes with map-shorts `geofacts.py` and
    `python ../aphel-geography/ph.py <place>`. Keep a `FACTS.md` with links in the project folder. A claim that cannot

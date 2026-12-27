@@ -39,6 +39,8 @@ doorlessai/explainer-video, SpaceZephyr/map-motion, NovaAutonomous/map-story-ski
 nispa/stickman-video.
 
 ## Topic: one big map question
+**Asked for ideas, or choosing a topic? Follow `IDEAS.md` first**: used-topic ledger, 11 lenses, filter, three-layer hook.
+
 Pick a question a Filipino can answer *wrong* in one second, whose answer is **visible on the map**.
 - Strong shapes: can X fit in the Philippines / how big are we really / what is on the other side /
   what is closer than you think / what if we moved it.

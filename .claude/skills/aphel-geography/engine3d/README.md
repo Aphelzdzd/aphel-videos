@@ -38,6 +38,9 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `manila_mexico` | stone palace at night, Mexican plaza, jail, eyelid blink, TOTOO / ALAMAT cards for legend against fact |
 | `galleon_oregon` | galleon, cargo on a pier (silk, porcelain, beeswax), storm, beach wash-up, sea cave, ghost ship |
 | `sunken_cemetery` | volcano that grows with lava, land that sinks under the sea, underwater graves with coral and fish, big cross |
+| `fake_cannons` | comedy: mat rolled and painted into a cannon, coconut pile, march, white flag, broom and slipper |
+| `scripted_battle` | warship against a walled fort, clapperboard, secret deal with a script page, calendar flip, news line that stops short, closing gate |
+| `island_for_hat` | golden hat over the map, crowded boats, beach crowds, trade by hand, balance scale with an island, old book, debate |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
 
 ## kit.js: ready parts for scenes that are not on the map
@@ -46,6 +49,11 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 `man(scene,{limb,torso,hat})` with `.set(t,x,y,z,size,pose,face,opacity)`, `galleon`, `crate`, `puffs`, `boom`, `splash`, `pts`,
 `chip`, `arrow`, title colours `RD GR BL WT`, and `Q(t,x,y,pose,face,bubble,size)`: Juan at a screen place in pixels
 (x 165 or 905, y 1395 keeps his feet above the caption). `fort_battleship` and the five after it use it.
+
+## sets.js: props for history scenes
+`import sets from './sets.js'; const Z=sets(A,X)` gives: `box cyl add line hull` (simple shapes), `ground`, `beach`, `mts`, `palm`, `room` (night
+room with a table), `cannon`, `matM`, `roll`, `coco`, `stM` (stone wall), `cloth`+`flagM` (waving flag), `goldHat`, `slipper`, `walis`, `confetti`,
+and for people `salakot(m)`, `rifle(m)`, `stache(m,colour)`. The last three examples use it.
 
 ## story.js in short
 - `export const cfg={flags,lifts:[[name,patch]],icons,nest:{B:['D']}}`; `nest` says which close-up lies inside which.

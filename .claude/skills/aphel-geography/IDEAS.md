@@ -32,7 +32,8 @@ roads to Cubao; Manila in Rome; Taal lake; Apolaki; Sierra Madre; Mayon in Manil
 almusal imports; buwaya; tambay; Marites; boga; Everest in the PH sea; 8 countries; straight east to Mexico;
 coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age); Manila-Davao bus that rides ships; white sand of Boracay;
 phantom island San Juan; Lubang soldier until 1974; El Fraile the island-battleship; nuclear bomb lost in the Philippine Sea; silver dumped in Manila Bay;
-soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin. **Refused:** satellite detective.
+soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin; fake cannons of Negros (1898);
+scripted battle of Manila (1898); Panay bought with a golden hat (legend). **Refused:** satellite detective; leprosy island.
 **Already offered, not made yet (do not offer again as new):** the missing Dec 31, 1844; deepest shipwreck off Samar; Didicas;
 undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris circle; Philippine Rise; all ice melted; PH is
 moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of

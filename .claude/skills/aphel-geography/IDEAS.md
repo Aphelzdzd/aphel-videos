@@ -29,7 +29,9 @@ Kalinga; Saint Malo, Louisiana; coconut across the Pacific; nickel in batteries;
 volcano; Quezon City not in Quezon; Metro Manila traffic between two waters; Bisaya in Davao; Ilocanos in Hawaii;
 Christmas cold from Siberia; flights to America curve north; Bicol Express named in Manila;
 earthquakes every day; Chavacano in Zamboanga; Kilometer Zero in Luneta;
-all ships to Cebu; highland vegetables from Benguet; most common barangay name; every town has the same plaza; plate letters by region. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+all ships to Cebu; highland vegetables from Benguet; most common barangay name; every town has the same plaza; plate letters by region; where are C1-C4 if
+there is a C5; provinces split into Norte and Sur; dry Ilocos while Samar is wet; centre of the Philippines in Marinduque;
+why Tuguegarao is the hottest; "luwas" means downstream (origin not confirmed). **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 ## 2. Think through different lenses

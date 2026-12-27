@@ -30,6 +30,9 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `eight_countries` | one side against many: stacked bar that fills as each country is named |
 | `everest_cutaway` | cross-section of the sea with things dropped into it; needs its `prep2.py` as well |
 | `bus_ferry` | a road trip: bus on the real route, RoRo ferry with ramps, real-shape bridge, island strip, ticket. Run its `route.py` for `data/route.json` first |
+| `barkada_gitna` | cities as raised pieces of the real photo, population as height, rubber bands and a moving knot. `lib.js` = Juan on screen, stick friends, chat bubble, phone alert, pin |
+| `farthest_from_ex` | distance runs on the wide map, country coloured into zones, range circle |
+| `mrt_philippines` | route that grows over land, 3D train on it, train in a tunnel under the sea floor, crowd in a line |
 | `reef_beach` | underwater reef with living polyps, coral breaking into sand, real satellite beach colours, volcano to coast. `patches.py` needs scipy |
 | `phantom_island` | old paper map that unrolls over the globe, year timeline, eraser, floating island with hills, cutaway of the real trench. Run its `antique.py` after `prep.py` (needs scipy) |
 | `lubang_1974` | history on the map with people: 3D jungle camp, extra stick people in costumes (`man`), plane dropping paper, year strip, candles for the dead |
@@ -105,3 +108,5 @@ and for people `salakot(m)`, `rifle(m)`, `stache(m,colour)`. The last three exam
 
 Known limits: heights are exaggerated (land x6, sea x2.2) for looks, so never read a height off the picture.
 Outlines of tiny islands are simplified; pin them by coordinates.
+
+`python3 seafix.py . C N Q` (from the project folder) gives the close-up patches N and Q the sea of the wide patch C, so no square shows. Run once, after `prep.py`.

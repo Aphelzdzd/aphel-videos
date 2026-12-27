@@ -1,0 +1,23 @@
+BREATH=[w('Kulang!'),w('Balut'),w('apat'),w('nag-notify'),w('Ikaw')]
+#--
+add('whoosh_long',0,.5); add('stamp',.05,.5); add('pop',.2,.4)
+add('whoosh_long',w('Kunwari')-.1,.45); add('stamp',w('Kunwari'),.4); add('pop',w('Kunwari')+.2,.4)
+for k in (0,.54,1.08): add('whoosh_fast',w('Tumakbo')-.12+k,.4); add('stamp',w('Tumakbo')+.42+k,.35)
+for i in range(9): add('pop',w('Tumakbo')+i*.18,.16)
+add('boom',w('Kulang!')+.02,.6)
+add('whoosh_long',w('Cebu?')-.12,.5); add('stamp',w('Cebu?')+.45,.45)
+for i in range(7): add('pop',w('Cebu?')+i*.16,.16)
+add('boom',w('Kulang')+.02,.5); add('shrink',w('Kulang')+.2,.35)
+add('whoosh_long',w('pinakamalayo',1)-.25,.45); add('riser',w('Balut')-1.45,.42); add('whoosh_fast',w('Balut')-.4,.45); add('boom',w('Balut')+.07,.6); add('ding',w('Balut')+.12,.45); add('stamp',w('dulo'),.4)
+add('whoosh_long',w('Mahigit')-.15,.5); add('grow',w('Mahigit'),.45); add('ding',w('1,100')+.5,.4)
+add('drag',w('Eh'),.35); add('pop',w('taga-Cebu')+.1,.45); add('whoosh_long',w('Batanes')-.2,.5); add('stamp',w('Batanes')+.3,.5)
+add('whoosh_fast',w('At')-.1,.45); add('riser',w('nakakagulat')-.1,.35)
+T0=w('kahit')-.02; DT=(w('apat')-.05-T0)/8
+for i in range(8): add('pop',T0+i*DT,.42); add('whoosh_fast',T0+i*DT,.16)
+add('boom',w('apat'),.6)
+for i in range(4): add('pop',w('apat')+.1+i*.12,.35)
+for q in (w('Batanes',1),w('Tawi-Tawi'),w('Balut',1),w('Pag-asa!')): add('grow',q-.12,.45); add('stamp',q-.02,.45)
+add('whoosh_long',w('Nakatakas')-.35,.5); add('ding',w('Nakatakas')+.1,.45)
+add('ding',w('nag-notify')-.03,.65); add('ding',w('nag-notify')+.16,.5); add('whoosh_fast',w('your')+.2,.45); add('boom',w('your')+.72,.6)
+add('whoosh_long',w('Ikaw')-.12,.5); add('stamp',w('Ikaw'),.45); add('stamp',w('taga-saan')+.32,.5); add('ding',w('taga-saan')+.4,.45)
+for i in range(4): add('pop',w('Ikaw')+.55+i*.07,.3)

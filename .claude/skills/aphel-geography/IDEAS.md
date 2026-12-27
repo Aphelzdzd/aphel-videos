@@ -36,7 +36,8 @@ phantom island San Juan; Lubang soldier until 1974; El Fraile the island-battles
 soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin; fake cannons of Negros (1898);
 scripted battle of Manila (1898); Panay bought with a golden hat (legend);
 Mall of Asia was sea; Barracuda Lake hotter below; Irosin town inside a caldera;
-Binondo, an island where couples date; University Belt, 20+ schools in 1 km; student bar in Katipunan (Pop Up), a night that ends in "seen". **Refused:** satellite detective; leprosy island;
+Binondo, an island where couples date; University Belt, 20+ schools in 1 km; student bar in Katipunan (Pop Up), a night that ends in "seen";
+middle of the barkada (San Juan, not Cubao); farthest place from your ex (four corners); an MRT for the whole Philippines. **Refused:** satellite detective; leprosy island;
 giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
 **Already offered, not made yet (do not offer again as new):** Pasig River flows backwards; 100 m waves hidden under the Sulu Sea; Candaba, a lake that turns into a watermelon farm;
 **list of 25 (Dec 27, land and water as the main character):** Vigan was an island; Luzon nearly cut in two at Quezon (12-14 km neck) and
@@ -94,8 +95,8 @@ milk tea from Taiwan; ukay-ukay illegal since 1966 (RA 4653); long-distance love
 Makati-Taguig barangays; Pateros not a city; Mindanao "delikado"; Bisaya is a language; which Bisaya; the real Tagalog; langgam; Batangas accent; kamote from Mexico;
 adobo, sisig, lechon, sweet spaghetti, sweetest mango, halo-halo, pancit and lumpia, sinigang; IRRI and imported rice; no "summer"; Binintiang Malaki is not the main crater;
 surnames of 1849; karaoke; fluorescent lamp; see-through barong; jeepney; law on Philippine time.
-**20 like "all roads lead to Cubao" (offered Dec 28; not measured yet):** fairest meeting place for a barkada; farthest place from your ex; farthest from a Jollibee; how far PHP 500 goes from Cubao;
-one hour from Cubao; MRT map of the whole country; Cubao ibabaw and ilalim; every Rizal Street; every "Crossing"; every basketball court; provinces with no SM; all jeepney routes at once;
+**17 more like "all roads lead to Cubao" (offered Dec 28; not measured yet; three were made):** farthest from a Jollibee; how far PHP 500 goes from Cubao;
+one hour from Cubao; Cubao ibabaw and ilalim; every Rizal Street; every "Crossing"; every basketball court; provinces with no SM; all jeepney routes at once;
 all fish lead to Navotas; all flights lead to NAIA; all trash; Christmas trip home as Cubao in reverse; EDSA cars in one line; sari-sari stores side by side; all roads joined; Metro Manila with no bridges.
 Add each new topic here on the day it is made or refused.
 

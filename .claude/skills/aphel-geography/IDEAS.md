@@ -47,7 +47,11 @@ Siargao waves against calm Boracay; one power grid under the sea;
 **games:** screenshot your island; sea pulls back, A/B/C; bigger or smaller than a country, score of 5; how long your scream takes to
 reach Davao; two truths and one lie (all games refused);
 all islands pushed into one; all 24 volcanoes at once; 57 Philippines in Russia; longest straight walk without sea (534 km, Luzon);
-walking Batanes to Tawi-Tawi (1,856 km). **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+walking Batanes to Tawi-Tawi (1,856 km); **list of 24 (Dec 27):** day your shadow disappears (Manila about Apr 30 and Aug 14); one island a day
+(20.9 years); equal land for all (2,662 sq m); Laguna de Bay 2.8 m deep; how fast Manila spins (1,620 km/h); Philippines in the Pacific (550),
+on the Moon (126), in Australia (25); Singapore in the Philippines (407); Luzon and South Korea; Mindanao and Portugal; more sea than land (7.5x);
+Davao nearer to Indonesia; straight north, west and south; view from Mt. Apo (194 km); distance to the Equator (509 km); Cagayan River
+raindrop; Philippines at the North Pole, sideways, Earth spinning backwards, Manila Bay dry, Metro Manila as empty as Batanes. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

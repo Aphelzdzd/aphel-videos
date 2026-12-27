@@ -30,6 +30,8 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `everest_cutaway` | cross-section of the sea with things dropped into it; needs its `prep2.py` as well |
 | `bus_ferry` | a road trip: bus on the real route, RoRo ferry with ramps, real-shape bridge, island strip, ticket. Run its `route.py` for `data/route.json` first |
 | `reef_beach` | underwater reef with living polyps, coral breaking into sand, real satellite beach colours, volcano to coast. `patches.py` needs scipy |
+| `phantom_island` | old paper map that unrolls over the globe, year timeline, eraser, floating island with hills, cutaway of the real trench. Run its `antique.py` after `prep.py` (needs scipy) |
+| `lubang_1974` | history on the map with people: 3D jungle camp, extra stick people in costumes (`man`), plane dropping paper, year strip, candles for the dead |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
 
 ## story.js in short

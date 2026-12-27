@@ -30,7 +30,8 @@ Models: the whole world fits in the Philippines, dig straight down from Manila, 
 Whole world fits in PH; dig down from Manila; PH bigger than you think; hands to the Moon; can't escape Filipinos (OFW);
 roads to Cubao; Manila in Rome; Taal lake; Apolaki; Sierra Madre; Mayon in Manila; 100+ languages; typhoons;
 almusal imports; buwaya; tambay; Marites; boga; Everest in the PH sea; 8 countries; straight east to Mexico;
-coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age); Manila-Davao bus that rides ships; white sand of Boracay. **Refused:** satellite detective.
+coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age); Manila-Davao bus that rides ships; white sand of Boracay;
+phantom island San Juan; Lubang soldier until 1974. **Refused:** satellite detective.
 **Already offered, not made yet (do not offer again as new):** the missing Dec 31, 1844; deepest shipwreck off Samar; Didicas;
 undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris circle; Philippine Rise; all ice melted; PH is
 moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of
@@ -59,9 +60,9 @@ raindrop; Philippines at the North Pole, sideways, Earth spinning backwards, Man
 countries smaller than Quezon City (6); how many countries are smaller than us; Metro Manilas in Palawan (23); Metro Manila in Taal caldera;
 walk every beach (2.5 years); all Filipinos jump; North Star and Southern Cross; longest day; China shares our time; half of all Filipinos;
 flat Philippines; Sierra Madre as high as the Himalayas; West Valley Fault 100 km.
-**True stories (Dec 27):** phantom island San Juan on maps for 200 years; volcano and typhoon on the same day (Pinatubo, Yunya); islands left
+**True stories (Dec 27):** volcano and typhoon on the same day (Pinatubo, Yunya); islands left
 out of the 1898 treaty (Sibutu, Mapun); sardine trapped in Taal when the sea closed; Pantabangan town rises in drought; Batasan island sank in the
-2013 quake; Miangas lost in court 1928; Lubang soldier fought until 1974; Bacolor church window became the door. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+2013 quake; Miangas lost in court 1928; Bacolor church window became the door. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

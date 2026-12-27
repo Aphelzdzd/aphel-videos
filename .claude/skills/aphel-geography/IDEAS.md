@@ -23,6 +23,7 @@ Models: the whole world fits in the Philippines, dig straight down from Manila, 
 - The size, distance or change itself is the show. It must be clear with the sound off and worth measuring.
 - End with one short, natural question. It is a closing line, never the reason for the video.
 - Show few ideas, each with its opening line, unless the owner asks for a number.
+- **The land, water or map itself must be the main character** (owner, later again on Dec 27): a true history story that only happens in a place is refused.
 - **Lists of sizes and numbers were also called boring.** Catchy means a true event on the map that sounds impossible, with something lost,
   hidden, trapped or at stake. The hook is a sentence that cannot be true, then the map proves it. A number supports the story; it is not the story.
 
@@ -35,7 +36,9 @@ phantom island San Juan; Lubang soldier until 1974; El Fraile the island-battles
 soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin; fake cannons of Negros (1898);
 scripted battle of Manila (1898); Panay bought with a golden hat (legend). **Refused:** satellite detective; leprosy island;
 giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
-**Already offered, not made yet (do not offer again as new):** oldest document is a debt receipt (Laguna copperplate, 900);
+**Already offered, not made yet (do not offer again as new):** Pasig River flows backwards; 100 m waves hidden under the Sulu Sea; Candaba, a lake that turns into a watermelon farm;
+Hundred Islands loses an island at high tide;
+**refused as history, not geography:** oldest document is a debt receipt (Laguna copperplate, 900);
 Rizal won the lottery in exile (1892); bulldozer driver found the Surigao gold (1981); Vigan spared by a love story (1945); the missing Dec 31, 1844; deepest shipwreck off Samar; Didicas;
 undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris circle; Philippine Rise; all ice melted; PH is
 moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of

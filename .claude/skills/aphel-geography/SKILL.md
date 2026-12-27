@@ -74,6 +74,8 @@ Pick a question a Filipino can answer *wrong* in one second, whose answer is **v
    No #fyp, #viral or unrelated trends.
 
 ## Script (75-90 words)
+**Write and check every script with `STORY.md`** before paying for the voice; after posting, learn with its last section.
+
 | Time | Job |
 |---|---|
 | 0-2 s | The question or impossible claim, said AND stamped on screen. Bright map from frame 0. No greeting. |

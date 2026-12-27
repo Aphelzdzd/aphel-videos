@@ -11,7 +11,9 @@ Add each new topic here on the day it is made or refused.
 
 ## 2. Think through different lenses
 The first ideas that come to mind are the common ones. Write 2 ideas for **each** lens, one obvious and one unlikely, then
-drop most of the obvious ones. A final list uses at least 5 different lenses, and at most one "how big" idea.
+drop most of the obvious ones. Aim for 20-30 raw lines; the good ones usually come after the first five. One idea in one line,
+no polishing yet. Asked again for more? Read the last list first and fill only what it missed; if few good ones are left,
+show fewer and say so. A final list uses at least 5 different lenses, and at most one "how big" idea.
 
 | Lens | Ask |
 |---|---|
@@ -36,18 +38,27 @@ Keep an idea only if every answer is yes:
 5. Its question, its main picture and its payoff all differ from the ledger.
 6. A quick search found a real source. Not confirmed: say so next to the idea.
 
+**Score the survivors 1-5:** surprise x2 + visible on the map x2 + new to the page + easy to make in the 3D engine.
+Merge ideas that are the same thing in other words before scoring. Then **attack the top ones**: "why would someone swipe
+away from this?" Drop any that has no good answer, and tell the owner the biggest risk of the one you recommend.
+
+**Bend the angle** when an idea feels ordinary: blame a different villain / show the second effect nobody connects /
+tell it from the sea's, the storm's or the island's side / turn the weakness into the asset.
+
 ## 4. Write the hook in three layers
 - **Voice** and **screen text** say different things; the text must work with the sound off.
 - **First frame** already shows the tension or the result.
 - Open the question; never answer it in the hook. Give a real first answer by 5 s.
 - Write 3 hooks of different types, pick one, and do not use the same type twice in a row:
-  impossible claim / missing thing / one odd number / wrong belief / start inside the story / "bakit" question.
+  Pair one that stops the thumb (missing thing, odd number, question) with one that holds (story, wrong belief).
+  Types: impossible claim / missing thing / one odd number / wrong belief / start inside the story / "bakit" question.
+- Then run the four hook checks in `STORY.md`.
 - The last frame should lead back into the first one, so a replay feels natural.
 
 ## 5. Show it like this
 `Hook title` + the surprise in one Taglish line + what moves on the map + checked or not yet checked.
 Best one first, with the reason in one line.
 
-Studied, ideas only, no text or code copied: sergebulaev/tiktok-skills (MIT) for the hook layers and for changing hook
-types; Loewenstein's information-gap theory; studies on repeated AI ideas (arXiv 2402.01727, 2510.01171).
+Studied, ideas only, no text or code copied (all MIT): sergebulaev/tiktok-skills (hook layers), rediumvex/viral-hooks-skill
+(pairing hook types), AmirGhl/idea-expander (many first, score, attack, no repeats), artemnovitckii/content-skills (angles); Loewenstein's information-gap theory; studies on repeated AI ideas (arXiv 2402.01727, 2510.01171).
 These are working rules, not proof of more views: check them against the page's own numbers.

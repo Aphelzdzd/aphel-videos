@@ -51,7 +51,12 @@ walking Batanes to Tawi-Tawi (1,856 km); **list of 24 (Dec 27):** day your shado
 (20.9 years); equal land for all (2,662 sq m); Laguna de Bay 2.8 m deep; how fast Manila spins (1,620 km/h); Philippines in the Pacific (550),
 on the Moon (126), in Australia (25); Singapore in the Philippines (407); Luzon and South Korea; Mindanao and Portugal; more sea than land (7.5x);
 Davao nearer to Indonesia; straight north, west and south; view from Mt. Apo (194 km); distance to the Equator (509 km); Cagayan River
-raindrop; Philippines at the North Pole, sideways, Earth spinning backwards, Manila Bay dry, Metro Manila as empty as Batanes. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+raindrop; Philippines at the North Pole, sideways, Earth spinning backwards, Manila Bay dry, Metro Manila as empty as Batanes;
+**list of 20 more (Dec 27, numbers 25-44):** a year of rain that never leaves (2.3 m); Philippine Fault 1,200 km; country with the most islands
+(Sweden); 7,107 became 7,641; Sudan desert on our latitude; gravity tunnel Manila-Davao (42 min); all Filipinos on Boracay (needs about 3);
+countries smaller than Quezon City (6); how many countries are smaller than us; Metro Manilas in Palawan (23); Metro Manila in Taal caldera;
+walk every beach (2.5 years); all Filipinos jump; North Star and Southern Cross; longest day; China shares our time; half of all Filipinos;
+flat Philippines; Sierra Madre as high as the Himalayas; West Valley Fault 100 km. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

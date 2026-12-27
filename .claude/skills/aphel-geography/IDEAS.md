@@ -25,7 +25,9 @@ undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris cir
 moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of
 Palawan; islands once ruled from Manila; Manila paper; islands without people; Chocolate Hills under the sea; rhino of
 Kalinga; Saint Malo, Louisiana; coconut across the Pacific; nickel in batteries; British Manila; Tagaytay on the rim of a giant
-volcano; Quezon City not in Quezon; Metro Manila traffic between two waters; Bisaya in Davao; Ilocanos in Hawaii.
+volcano; Quezon City not in Quezon; Metro Manila traffic between two waters; Bisaya in Davao; Ilocanos in Hawaii;
+Manila-Davao bus that rides ships; Christmas cold from Siberia; flights to America curve north; Bicol Express named in Manila;
+earthquakes every day; white sand of Boracay; Chavacano in Zamboanga. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 ## 2. Think through different lenses

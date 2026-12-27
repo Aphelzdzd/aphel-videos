@@ -44,6 +44,8 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `moa_reclaimed` | **the owner's reference style**: land built step by step on the real coast (rock wall, sand spreading, roller, mall), two short cutaways |
 | `irosin_caldera` | real terrain cut open: eruption, magma chamber that empties, ground that drops, pit that fills, new volcano |
 | `barracuda_lake` | karst lake cutaway with real shapes: depth ruler, thermometer, fresh water over salt water, heat that stays below |
+| `binondo` | **real 3D city**: old Manila and back, a glowing island, night with lit windows, Jones Bridge, church, Chinatown arch, lantern street, couples |
+| `university_belt` | **real 3D city**: campuses as raised colour blocks, 1 km circle with a counter, Intramuros walls, a building that flies to its new place, crowds on real streets, stall, dorm, jeep |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
 
 ## photo.py: natural satellite close-ups
@@ -52,6 +54,17 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 flattens the ground inside a shape. Needs scipy. Land is drawn x6 too high; near mountains multiply the `.bin` heights by .3-.4
 (last lines of the `irosin_caldera` patches).
 - Speech bubbles before about 1.3 s float without Juan during the dive from space: start him off screen, first bubble at 1.3 s.
+
+## The real 3D city (any town, from OpenStreetMap / Overture Maps)
+Use it when the story is inside a town. Every footprint, street and river is real; most heights are estimated by size, so say so in the caption.
+1. In a `city/` folder beside the project run `python city_get.py buildings building W,S,E,N`, then `transportation segment`, `base water`,
+   `base land_use`, `base infrastructure`, `places place` (free, no key, needs `pip install pyarrow mapbox_earcut`). About 5 km x 5 km is plenty.
+2. `patches.py`: after `photo()` call `city('../city',(lat,lon),(km east,km north),4096,{id:[polygons]})`. The ids can be coloured one by one.
+3. `story.js`: `city.js` gives the city, `cityprops.js` gives people, church, bridge, arch, walls, old houses, lanterns, stalls, jeep, crowds.
+   Dials in `U`: `gr`/`gc` buildings grow from a point, `old` land before the city, `ni` night, `wg` glowing water, `isl` glowing area, `dim` grey city,
+   `hc[id]` colour and strength (1 to 2 also grows it alone), `cx`/`cy` circles where buildings are hidden so a landmark or a person can be seen.
+- Good camera: 0.8-2 km away, tilt 45-60. In a street: 0.1-0.2 km, look along the street's own direction, aim about 40 m behind the subject.
+- Credit in the caption: `© OpenStreetMap contributors, Overture Maps Foundation`. In `words.json`, `"b":1` ends a caption group at a full stop.
 
 ## kit.js: ready parts for scenes that are not on the map
 `import kit from './kit.js'; const X=kit(A)` gives: `world({wave,dry})` (sky, animated sea, lights; `mood(t,night,red)`),

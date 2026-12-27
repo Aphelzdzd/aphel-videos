@@ -1,0 +1,18 @@
+BREATH=[w('Noong'),w('Dito'),w('isla'),w('Noong',1),w('Ngayon'),w('Ikaw')]
+#--
+add('whoosh_long',0,.5); add('stamp',.05,.5); add('pop',1.0,.45); add('pop',1.7,.4); add('ding',w('love')-.03,.5)
+add('shrink',w('Noong')-.1,.5); add('stamp',w('1594'),.55); add('grow',w('lupang')-.1,.45); add('pop',w('Katolikong')-.05,.4); add('stamp',w('Katolikong')+.3,.45)
+for i in range(6): add('pop',w('Katolikong')+i*.22,.18)
+add('drag',w('Intramuros')-.6,.45); add('ding',w('Intramuros')+.1,.35); add('whoosh_fast',w('Marami')-.2,.45); add('stamp',w('nagpakasal'),.45); add('ding',w('Pilipina')-.05,.55)
+add('riser',w('Dito')-.6,.35); add('grow',w('Dito'),.6); add('stamp',w('pinakamatandang'),.45); add('whoosh_fast',w('Chinatown')-.5,.4); add('boom',w('Chinatown')+.02,.6)
+for i in range(6): add('pop',w('Chinatown')-.1+i*.09,.25)
+add('whoosh_fast',w('Fun')-.16,.5); add('ding',w('Fun'),.5); add('stamp',w('isla'),.5); add('whoosh_long',w('Ilog')-.1,.55); add('pop',w('Ilog'),.35); add('pop',w('estero'),.35); add('pop',w('estero')+.4,.35)
+add('whoosh_fast',w('Dito',1)-.16,.45); add('riser',w('unang')-.7,.25); add('ding',w('unang'),.5); add('stamp',w('santong')+.05,.45)
+add('whoosh_long',w('Noong',1)-.1,.5); add('stamp',w('2019'),.5)
+for i in range(11): add('pop',w('inilawan')+i*.085,.28)
+add('ding',w('Jones'),.5); add('whoosh_fast',w('May')-.2,.4); add('stamp',w('nag-prenup')+.16,.35); add('stamp',w('nag-prenup')+.60,.35); add('stamp',w('akala')-.12,.35)
+add('riser',w('Paris')-.9,.35); add('boom',w('Paris')-.02,.55)
+add('whoosh_long',w('Ngayon')-.1,.5); add('stamp',w('uso'),.45)
+for x in ('tulay','parol','food'): add('whoosh_fast',w(x)-.18,.4); add('pop',w(x),.5)
+add('whoosh_fast',w('Ikaw')-.2,.45); add('pop',w('Ikaw'),.4); add('stamp',w('dadalhin'),.45); add('boom',w('partner')-.3,.45); add('ding',w('partner')+.02,.5)
+for x in (.25,.5,.75): add('pop',w('partner')+x,.45)

@@ -22,7 +22,12 @@ Voice hook: 12 words at most. Banned: "hindi ka maniniwala", "walang nagsasabi n
 6. **Concrete, not grand:** "putol ang tulay", not "malaking epekto". Skip empty "hindi lang X, kundi Y" lines.
 7. True only. No invented people, scenes or numbers; mark a joke as a joke.
 
-## How James talks: tone and rhythm (owner's order, Dec 28, 2026; model: @kienobimedia, "How to sound rhythmic when you talk")
+## How James talks: cheerful (owner's order, later on Dec 28, 2026)
+**Default: the cheerful James of the MOA, Irosin and Barracuda videos.** The owner tried the slow "rhythmic" voice on the student bar video and did not like it.
+In the voice text (`eleven_v4`): start with `[excited]`, end most sentences with `!`, one or two light turns such as `[curious]`, `[laughs]`, `[mischievously]`.
+No `[slowly]`, `[pause]`, `[calm]`, `[sad]`; at most one `...` in the whole script. Use the take at its natural speed. The rules below about clear points and true facts stay; the slow delivery does not.
+
+### Slow rhythmic style (only if the owner asks for it; model: @kienobimedia)
 Rushing is bad, dragging is only a little better, rhythmic is good, **tone + rhythm is the best**. Every script is written and cut this way:
 1. **Fast setup, slow point.** Plain setup words run on without commas. The one word to remember stands alone, slower.
 2. **A short silence right before the main point**, about 0.5-0.6 s, two to four times a video. That gap makes people lean in. Never the same gap everywhere.
@@ -35,7 +40,7 @@ Afterwards run `engine3d/voice_rhythm.py`: it lengthens the pauses that came out
 that left the first Binondo cut with nearly the same 0.1-0.35 s gap everywhere, which is the "rushing" pattern. If the video gets too long, cut words, not breaths. Speech stays under 43.7 s, 30-35 s is better.
 
 ## Checklist before the voice is paid for
-- [ ] Breaths marked; 2-4 silences before the main points; the feeling changes 3-5 times
+- [ ] Cheerful tags and `!`; no `[slowly]`, `[pause]`, `[calm]` or `[sad]`
 - [ ] Four hook checks pass, and the first frame shows the tension
 - [ ] Every join is PERO or KAYA; no "tapos... tapos..."
 - [ ] A turn before 10 s and another near 20 s

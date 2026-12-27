@@ -2,6 +2,19 @@
 
 Use this every time ideas are asked for, before showing any list. Show the owner only the finished ideas.
 
+## 0. DEFAULT kind of idea (owner's order, Dec 27, 2026)
+**Educational geography in the style of the page's best Facebook posts.** Every idea starts here unless the owner asks
+for something else. The model is "Why do ALL ROADS lead to CUBAO?", far ahead of the rest on Facebook.
+1. Start from something **every Filipino has lived**: a trip, a city, the weather, a language, food, traffic, a relative abroad.
+2. Ask **"Why...?" (Bakit)** about it. The viewer has seen it all their life but never knew the reason.
+3. The **map gives the answer**: roads, mountains, water, distance, old borders. No map answer = not this kind.
+4. Teach one real thing, with a source, then add a second surprise.
+5. End with a question about the viewer's own place: "taga-saan ka?"
+
+Second choice: "Philippines against the world" what-ifs. They do better on TikTok than on Facebook.
+At least 4 of every 5 ideas offered are the default kind. Not this kind: politics, skits, far-away history with no link to daily life.
+One standout is a strong hint, not proof: check again when more posts are 48 h old, and use the page's newest numbers.
+
 ## 1. Read the ledger first (topics already made or refused)
 Whole world fits in PH; dig down from Manila; PH bigger than you think; hands to the Moon; can't escape Filipinos (OFW);
 roads to Cubao; Manila in Rome; Taal lake; Apolaki; Sierra Madre; Mayon in Manila; 100+ languages; typhoons;
@@ -11,7 +24,8 @@ coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age). **Refused
 undersea internet cables; Kuroshio; "lima" in other languages; Valeriepieris circle; Philippine Rise; all ice melted; PH is
 moving; Magellan; Verde Island Passage; Manila sinking; Baguio rain vs London; Pinatubo cooled the world; tigers of
 Palawan; islands once ruled from Manila; Manila paper; islands without people; Chocolate Hills under the sea; rhino of
-Kalinga; Saint Malo, Louisiana; coconut across the Pacific; nickel in batteries; British Manila.
+Kalinga; Saint Malo, Louisiana; coconut across the Pacific; nickel in batteries; British Manila; Tagaytay on the rim of a giant
+volcano; Quezon City not in Quezon; Metro Manila traffic between two waters; Bisaya in Davao; Ilocanos in Hawaii.
 Add each new topic here on the day it is made or refused.
 
 ## 2. Think through different lenses

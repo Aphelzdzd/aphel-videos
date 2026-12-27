@@ -39,12 +39,15 @@ doorlessai/explainer-video, SpaceZephyr/map-motion, NovaAutonomous/map-story-ski
 nispa/stickman-video.
 
 ## Topic: one big map question
+**Default (owner's order):** educational geography like the page's best Facebook posts: a "why" about something every
+Filipino has lived, answered by the map. See section 0 of `IDEAS.md`.
 **Asked for ideas, or choosing a topic? Follow `IDEAS.md` first**: used-topic ledger, 11 lenses, filter, three-layer hook.
 
 Pick a question a Filipino can answer *wrong* in one second, whose answer is **visible on the map**.
 - Strong shapes: can X fit in the Philippines / how big are we really / what is on the other side /
   what is closer than you think / what if we moved it.
-- Scale it to the whole country or the whole world. Small local trivia travels less.
+- Scale it to the whole country or the whole world. Trivia about one place travels less, unless everyone in
+  the country knows that place (Cubao, Tagaytay, EDSA).
 - Avoid as the main idea: gossip skits, politics, lists with no map. Humour is one line, not the topic.
 - Never repeat a topic already on the page.
 

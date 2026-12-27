@@ -34,12 +34,13 @@ almusal imports; buwaya; tambay; Marites; boga; Everest in the PH sea; 8 countri
 coastline vs USA; Japan closer than Manila; sea disappeared (Ice Age); Manila-Davao bus that rides ships; white sand of Boracay;
 phantom island San Juan; Lubang soldier until 1974; El Fraile the island-battleship; nuclear bomb lost in the Philippine Sea; silver dumped in Manila Bay;
 soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; Sunken Cemetery of Camiguin; fake cannons of Negros (1898);
-scripted battle of Manila (1898); Panay bought with a golden hat (legend). **Refused:** satellite detective; leprosy island;
+scripted battle of Manila (1898); Panay bought with a golden hat (legend);
+Mall of Asia was sea; Barracuda Lake hotter below; Irosin town inside a caldera. **Refused:** satellite detective; leprosy island;
 giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
 **Already offered, not made yet (do not offer again as new):** Pasig River flows backwards; 100 m waves hidden under the Sulu Sea; Candaba, a lake that turns into a watermelon farm;
 **list of 25 (Dec 27, land and water as the main character):** Vigan was an island; Luzon nearly cut in two at Quezon (12-14 km neck) and
-Mindanao too (14-16 km); Mall of Asia was sea; Barracuda Lake hotter below; Asik-Asik, waterfall with no river on top; Zambales was ocean floor;
-Irosin town inside a caldera; Bohol wall made by the 2013 quake; Hundred Islands loses an island at high tide; underground river with tides;
+Mindanao too (14-16 km); Asik-Asik, waterfall with no river on top; Zambales was ocean floor;
+Bohol wall made by the 2013 quake; Hundred Islands loses an island at high tide; underground river with tides;
 Palawan broke off from mainland Asia; reef on a hill in Bolinao; Sumilon sandbar that moves; Sitangkai town on the sea; Agusan Marsh floating houses;
 Ilocos sand dunes; Pinatubo lake is younger than 1991; Seven Lakes of San Pablo are steam-explosion craters; Metro Manila on volcanic ash;
 Lake Mainit bottom is below sea level; Sibuyan was never joined to any land; Negros, one island two languages; Bakhawan forest that made land;

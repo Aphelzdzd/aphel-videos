@@ -23,6 +23,9 @@ retell. Build on the `map-shorts` skill (research, facts, map, render); these ru
 ## Look: cinematic 3D first
 Use `engine3d/` (read its README) for every video. The flat map-shorts map is only the fallback; the owner found it
 too plain. Checklist, learned from top-rated open-source video skills (credits below):
+- **The real satellite map is the stage** (owner's order, Dec 27, 2026, after a cartoon-set edit was called ugly). 3D objects stand on
+  the map itself. Leave it only for what a map cannot show (under water, under the ground), with one clean cutaway, then come back.
+  No extra cartoon sets, confetti or toy props. One visible change at a time, calm camera, few speech bubbles.
 - No credit text on the picture; the small APHEL tag stays. Credits go in the caption.
 - Open on the globe and dive in. Big zoom-ins travel first, then dive; big zoom-outs rise first, then travel.
 - One visible change at a time. After a reveal, hold about 1 s so it can be read.

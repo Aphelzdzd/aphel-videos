@@ -41,7 +41,17 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `fake_cannons` | comedy: mat rolled and painted into a cannon, coconut pile, march, white flag, broom and slipper |
 | `scripted_battle` | warship against a walled fort, clapperboard, secret deal with a script page, calendar flip, news line that stops short, closing gate |
 | `island_for_hat` | golden hat over the map, crowded boats, beach crowds, trade by hand, balance scale with an island, old book, debate |
+| `moa_reclaimed` | **the owner's reference style**: land built step by step on the real coast (rock wall, sand spreading, roller, mall), two short cutaways |
+| `irosin_caldera` | real terrain cut open: eruption, magma chamber that empties, ground that drops, pit that fills, new volcano |
+| `barracuda_lake` | karst lake cutaway with real shapes: depth ruler, thermometer, fresh water over salt water, heat that stays below |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
+
+## photo.py: natural satellite close-ups
+`patch()` paints the sea neon and leaves dark shadows when the camera is near. For close-ups put `exec(open('photo.py').read())` in
+`patches.py` and use `photo('N',14,13,lon0,lat0,lon1,lat1,width,feather,...)`: real sea colours, water kept flat. `flat(name,polygon,grow)`
+flattens the ground inside a shape. Needs scipy. Land is drawn x6 too high; near mountains multiply the `.bin` heights by .3-.4
+(last lines of the `irosin_caldera` patches).
+- Speech bubbles before about 1.3 s float without Juan during the dive from space: start him off screen, first bubble at 1.3 s.
 
 ## kit.js: ready parts for scenes that are not on the map
 `import kit from './kit.js'; const X=kit(A)` gives: `world({wave,dry})` (sky, animated sea, lights; `mood(t,night,red)`),

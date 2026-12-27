@@ -77,6 +77,12 @@ flat Philippines; Sierra Madre as high as the Himalayas; West Valley Fault 100 k
 **True stories (Dec 27):** volcano and typhoon on the same day (Pinatubo, Yunya); islands left
 out of the 1898 treaty (Sibutu, Mapun); sardine trapped in Taal when the sea closed; Pantabangan town rises in drought; Batasan island sank in the
 2013 quake; Miangas lost in court 1928; Bacolor church window became the door. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+**25 geographic ideas (offered Dec 27, second list):** Laguna lake water pumped uphill at night (Kalayaan-Caliraya); Laguna de Bay was
+an arm of the sea; Bogo coast rose 1 m in 2025; Itbayat has no beach; Cagayan River bottleneck at Magapit; power barge carried 2 km inland
+(Mindoro 1994); Lake Buhi made by a collapsed volcano; salt water under Cebu; Tacloban at the end of a funnel bay; seashells in a Sagada
+cave; Binondo was an island; Dagupan sank in 1990; islands that import salt; eels born near the Marianas; why Mayon is a perfect cone;
+Palawan rarely shakes; Hamiguitan pygmy forest; Enchanted River cave; Surigao whirlpools; Calbiga cave; whale shark 2,500 km from
+Tubbataha; Tubbataha is a sunken volcano; water at the top of the Ifugao terraces; why Pansol is hot; Manila Trench.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

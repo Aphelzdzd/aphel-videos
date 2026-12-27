@@ -32,7 +32,20 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `reef_beach` | underwater reef with living polyps, coral breaking into sand, real satellite beach colours, volcano to coast. `patches.py` needs scipy |
 | `phantom_island` | old paper map that unrolls over the globe, year timeline, eraser, floating island with hills, cutaway of the real trench. Run its `antique.py` after `prep.py` (needs scipy) |
 | `lubang_1974` | history on the map with people: 3D jungle camp, extra stick people in costumes (`man`), plane dropping paper, year strip, candles for the dead |
+| `fort_battleship` | 3D fort-ship in the sea: rock that is blasted flat, concrete pour, turrets that fire, war sky, rusty present day |
+| `lost_bomb` | aircraft carrier and jet, sinking with a depth counter, spotlight on the seabed, claim circle against the true distance |
+| `silver_dump` | barge at night dropping crates with splashes, submarine, falling stack of crates, divers, crates raised by rope, coins |
+| `manila_mexico` | stone palace at night, Mexican plaza, jail, eyelid blink, TOTOO / ALAMAT cards for legend against fact |
+| `galleon_oregon` | galleon, cargo on a pier (silk, porcelain, beeswax), storm, beach wash-up, sea cave, ghost ship |
+| `sunken_cemetery` | volcano that grows with lava, land that sinks under the sea, underwater graves with coral and fish, big cross |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
+
+## kit.js: ready parts for scenes that are not on the map
+`import kit from './kit.js'; const X=kit(A)` gives: `world({wave,dry})` (sky, animated sea, lights; `mood(t,night,red)`),
+`deep()` (underwater with light rays and sand; `mood(t,dark,rise)`), `camJ(x,y,z,distance,yaw,pitch,t,shake)`,
+`man(scene,{limb,torso,hat})` with `.set(t,x,y,z,size,pose,face,opacity)`, `galleon`, `crate`, `puffs`, `boom`, `splash`, `pts`,
+`chip`, `arrow`, title colours `RD GR BL WT`, and `Q(t,x,y,pose,face,bubble,size)`: Juan at a screen place in pixels
+(x 165 or 905, y 1395 keeps his feet above the caption). `fort_battleship` and the five after it use it.
 
 ## story.js in short
 - `export const cfg={flags,lifts:[[name,patch]],icons,nest:{B:['D']}}`; `nest` says which close-up lies inside which.
@@ -54,6 +67,9 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 
 - Hide nothing behind Juan: put him on open sea beside the action, and keep 60 px between his feet and the caption.
 - Check every count said in the voice (islands, ferries) against the real route before paying for the voice.
+
+- Point lights and spotlights: start near 5-25. Above 60 they burn the ground white or yellow.
+- `w('Word')` with a word that is not in `words.json` stops the page: the sheet then times out after 30 s.
 
 Known limits: heights are exaggerated (land x6, sea x2.2) for looks, so never read a height off the picture.
 Outlines of tiny islands are simplified; pin them by coordinates.

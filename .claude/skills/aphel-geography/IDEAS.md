@@ -4,12 +4,13 @@ Use this every time ideas are asked for, before showing any list. Show the owner
 
 ## 0. DEFAULT kind of idea (owner's order, Dec 27, 2026)
 **Educational geography in the style of the page's best Facebook posts.** Every idea starts here unless the owner asks
-for something else. The model is "Why do ALL ROADS lead to CUBAO?", far ahead of the rest on Facebook.
+for something else. The model is "Why do ALL ROADS lead to CUBAO?", the best post on both Facebook and TikTok so far.
 1. Start from something **every Filipino has lived**: a trip, a city, the weather, a language, food, traffic, a relative abroad.
 2. Ask **"Why...?" (Bakit)** about it. The viewer has seen it all their life but never knew the reason.
 3. The **map gives the answer**: roads, mountains, water, distance, old borders. No map answer = not this kind.
 4. Teach one real thing, with a source, then add a second surprise.
-5. End with a question about the viewer's own place: "taga-saan ka?"
+5. End **inside the video** with a question about the viewer's own place that takes one or two words to answer. Choose the
+   question first, then build the story so that the viewer needs it. Better than a plain "taga-saan ka?": something to go and check.
 
 Second choice: "Philippines against the world" what-ifs. They do better on TikTok than on Facebook.
 At least 4 of every 5 ideas offered are the default kind. Not this kind: politics, skits, far-away history with no link to daily life.
@@ -27,7 +28,8 @@ Palawan; islands once ruled from Manila; Manila paper; islands without people; C
 Kalinga; Saint Malo, Louisiana; coconut across the Pacific; nickel in batteries; British Manila; Tagaytay on the rim of a giant
 volcano; Quezon City not in Quezon; Metro Manila traffic between two waters; Bisaya in Davao; Ilocanos in Hawaii;
 Christmas cold from Siberia; flights to America curve north; Bicol Express named in Manila;
-earthquakes every day; Chavacano in Zamboanga. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+earthquakes every day; Chavacano in Zamboanga; Kilometer Zero in Luneta;
+all ships to Cebu; highland vegetables from Benguet; most common barangay name; every town has the same plaza; plate letters by region. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
 
 ## 2. Think through different lenses

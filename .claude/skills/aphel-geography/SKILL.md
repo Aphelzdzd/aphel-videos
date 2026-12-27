@@ -85,7 +85,7 @@ Pick a question a Filipino can answer *wrong* in one second, whose answer is **v
 | 2-5 s | First proof already on the map. **Goal: at least 55 % still watching at 5 s.** |
 | 5-25 s | Guess -> reveal -> bigger reveal. One new number or place every 3-4 s, each shown as it is said. |
 | 25-33 s | The biggest twist, then one funny everyday comparison (Luneta to Alabang, EDSA, uwi galing trabaho). |
-| Last line | The punchline. No "follow for more". The question for comments goes in the caption. |
+| Last line | One short punchline, then **one question the viewer can answer in a word or two, said AND shown on screen** (owner's order, Dec 27, 2026): their barangay, KM number, plate letter, a choice of two. The video must have just taught them how to answer it. No "follow for more". Repeat the question in the caption. |
 
 Keep the final answer for the end, but give a real answer early too, so nobody feels tricked.
 

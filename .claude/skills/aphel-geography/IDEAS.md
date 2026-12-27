@@ -84,6 +84,12 @@ an arm of the sea; Bogo coast rose 1 m in 2025; Itbayat has no beach; Cagayan Ri
 cave; Binondo was an island; Dagupan sank in 1990; islands that import salt; eels born near the Marianas; why Mayon is a perfect cone;
 Palawan rarely shakes; Hamiguitan pygmy forest; Enchanted River cave; Surigao whirlpools; Calbiga cave; whale shark 2,500 km from
 Tubbataha; Tubbataha is a sunken volcano; water at the top of the Ifugao terraces; why Pansol is hot; Manila Trench.
+**25 ideas on what 18-25 year olds do (offered Dec 28):** Anawangin trees came after Pinatubo (local account); strawberry farm is not in Baguio and was a swamp;
+Baguio planned for 25,000 people; bald top of Mt. Pulag; Baler boards left by a film crew (disputed); Cloud 9 named after a chocolate; road to Buscalan;
+Marilaque over the Sierra Madre; Boracay Stations 1-3 were boat stops; La Union surf season; Ayala Avenue was a runway; Cebu IT Park was an airport;
+war tunnel under BGC; Clark almost as big as Singapore; a town inside the Philippine Arena; Makati-Pasig selfie capital (2014); call centre night shift;
+UP Diliman bigger than Monaco; college commute = once around the Earth; best-selling gin; iced coffee from Vietnam; samgyupsal pork from Brazil and Spain;
+milk tea from Taiwan; ukay-ukay illegal since 1966 (RA 4653); long-distance love, one lives in yesterday.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

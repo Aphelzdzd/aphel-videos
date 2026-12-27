@@ -31,8 +31,15 @@ Christmas cold from Siberia; flights to America curve north; Bicol Express named
 earthquakes every day; Chavacano in Zamboanga; Kilometer Zero in Luneta;
 all ships to Cebu; highland vegetables from Benguet; most common barangay name; every town has the same plaza; plate letters by region; where are C1-C4 if
 there is a C5; provinces split into Norte and Sur; dry Ilocos while Samar is wet; centre of the Philippines in Marinduque;
-why Tuguegarao is the hottest; "luwas" means downstream (origin not confirmed). **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
+why Tuguegarao is the hottest; "luwas" means downstream (origin not confirmed);
+first sunrise of the year (Pusan Point in January, Batanes in June by our own calculation); trains that once ran La Union-Bicol,
+Cebu and Panay; provinces with no sea; a pasalubong for every province; bitukang manok roads; what Divisoria divides. **Do not use:** "Batangas once supplied all the world's coffee" (disputed).
 Add each new topic here on the day it is made or refused.
+
+**Saved by the owner, make these next when asked** (saved is not yet a yes to make):
+- **"We have C5... but WHERE are C1, C2, C3 and C4?!"** Surprise: C4 is EDSA. Rings C1-C6 light up one by one, then roads R1-R10,
+  like a spider web. Question said and shown at the end: "Saan ka mas naiipit: EDSA o C5?" Source so far: Wikipedia, List of roads in
+  Metro Manila. Still to check: year and author of the plan; which parts of each ring really exist.
 
 ## 2. Think through different lenses
 The first ideas that come to mind are the common ones. Write 2 ideas for **each** lens, one obvious and one unlikely, then

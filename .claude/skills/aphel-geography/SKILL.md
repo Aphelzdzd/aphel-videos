@@ -131,6 +131,10 @@ its real word times in `work/<id>/words.json` (`[{"t","d","w"}]`), taken from a 
 - `check.py` passes; say plainly that the audio was not listened to.
 
 ## Posting and learning
+- **Thumbnail (owner's order, Dec 28, 2026):** same as on TikTok: the opening seconds of the video itself. Never make a separate new cover.
+  So the first frame must already work as a thumbnail: hook title plus the subject and Juan, not an empty map.
+  The Facebook posting tool has no thumbnail setting; Facebook picks a frame itself (usually the first, sometimes one at 30-70 % of
+  the video). After posting, look at the picture it chose (`full_picture`) and tell the owner if it is not the opening. Never delete or repost without a clear yes.
 - Followers are most active in the evening, Philippine time (about 7-9 PM): test it against other hours. Space posts out; do not dump several at once.
 - TikTok and Facebook behave differently: judge each on its own numbers and do not assume a TikTok winner
   works on Facebook.

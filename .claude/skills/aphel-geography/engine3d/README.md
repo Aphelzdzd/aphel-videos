@@ -32,6 +32,7 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `bus_ferry` | a road trip: bus on the real route, RoRo ferry with ramps, real-shape bridge, island strip, ticket. Run its `route.py` for `data/route.json` first |
 | `barkada_gitna` | cities as raised pieces of the real photo, population as height, rubber bands and a moving knot. `lib.js` = Juan on screen, stick friends, chat bubble, phone alert, pin |
 | `farthest_from_ex` | distance runs on the wide map, country coloured into zones, range circle |
+| `nasaan_c1_c4` | real city roads drawn on their true line (`rings.py`), cars on them, road signs as a scoreboard, a gap with barriers, a walking spider |
 | `mrt_philippines` | route that grows over land, 3D train on it, train in a tunnel under the sea floor, crowd in a line |
 | `reef_beach` | underwater reef with living polyps, coral breaking into sand, real satellite beach colours, volcano to coast. `patches.py` needs scipy |
 | `phantom_island` | old paper map that unrolls over the globe, year timeline, eraser, floating island with hills, cutaway of the real trench. Run its `antique.py` after `prep.py` (needs scipy) |

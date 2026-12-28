@@ -81,6 +81,8 @@ Pick a question a Filipino can answer *wrong* in one second, whose answer is **v
 
 ## Script (75-90 words)
 **Write and check every script with `STORY.md`** before paying for the voice; after posting, learn with its last section.
+**Justify every script (owner's order, Dec 29, 2026: "ijustify mo yung script palagi").** Always show it as a table: the line, why it is there, its source.
+A joke or an invented scene is marked as one. If a claim has no source, say so and offer a true wording before the voice is paid for.
 
 | Time | Job |
 |---|---|

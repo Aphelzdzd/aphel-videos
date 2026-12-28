@@ -47,6 +47,7 @@ that left the first Binondo cut with nearly the same 0.1-0.35 s gap everywhere, 
 - [ ] Last line works alone and leads back to the first
 - [ ] Send line written: "Ipapasa ito sa kaibigan na ___ dahil ___." Blank means the topic is too weak
 - [ ] 75-90 words, every fact in `FACTS.md`
+- [ ] Justification table ready: each line, why it is there, its source (show it to the owner every time)
 
 ## Learn from posts (48 h or older)
 1. Compare each post with **the page's own median**, never with other people's numbers. An outlier has 5x the median or more.

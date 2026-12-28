@@ -38,7 +38,7 @@ soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; 
 scripted battle of Manila (1898); Panay bought with a golden hat (legend);
 Mall of Asia was sea; Barracuda Lake hotter below; Irosin town inside a caldera;
 Binondo, an island where couples date; University Belt, 20+ schools in 1 km; student bar in Katipunan (Pop Up), a night that ends in "seen";
-middle of the barkada (San Juan, not Cubao); farthest place from your ex (four corners); an MRT for the whole Philippines. **Refused:** satellite detective; leprosy island;
+middle of the barkada (San Juan, not Cubao); farthest place from your ex (four corners); an MRT for the whole Philippines; where C1-C4 are (EDSA is C4, C3 is cut, ten R roads make a spider web). **Refused:** satellite detective; leprosy island;
 giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
 **Already offered, not made yet (do not offer again as new):** Pasig River flows backwards; 100 m waves hidden under the Sulu Sea; Candaba, a lake that turns into a watermelon farm;
 **list of 25 (Dec 27, land and water as the main character):** Vigan was an island; Luzon nearly cut in two at Quezon (12-14 km neck) and
@@ -104,7 +104,8 @@ Dumaguete as a student city; Scout streets of Morato (promised to commenters); P
 bowl; BGC was an army camp; Ortigas in three cities; Rockwell mall was a power plant; two malls that were horse tracks; SM Seaside Cebu on reclaimed land; SM Baguio and the old Pines Hotel;
 why the big malls line EDSA; pink beach of Zamboanga; El Nido cliffs came from the sea; sea of clouds on Pulag; Siquijor island of fire; Batanes beach of boulders; Manila dolomite
 beach from Cebu (political risk); bus to Mindanao by the western route (asked for in comments; no single through bus found); Iloilo River is an estuary.
-**For Facebook (proposed Dec 29):** the saved C1-C4 idea below. New fact: the Makati-San Juan link of C3 was never built (Wikipedia; check with a second source).
+**For Facebook:** the C1-C4 idea was approved and made on Dec 29.
+**Asked for by the owner on Dec 29 (script not approved yet):** the Aurum bar, same flow as the student bar with new women, Juan ghosted after a month. Checked: Aurum is a club *inside* The Pop Up Katipunan, opened Oct 2025 (its own TikTok, manilabarsandclubs.com), so "they left the Pop Up" is not true.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

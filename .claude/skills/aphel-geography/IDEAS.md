@@ -114,6 +114,10 @@ one motion that covers the whole country, and **the viewer's own province is the
 why Palawan (the pawnshop, Puerto Princesa 1985) is all over the country (do not say "every province"; map data incomplete); Cubao, Pasay or PITX: which one owns your bus (terminal rules changed often: check) **(MADE Dec 29; the owner chose only this one of the five)**; its follow-up, asked for by the owner: who started the bus companies at each terminal, with one fun fact each (**MADE Dec 29**);
 where is the Cubao of the Visayas and Mindanao; Dumaguete to Cubao by bus and ships (from a comment).
 **Made on Dec 29 (do not repeat):** the Aurum bar, same flow as the student bar with new women, Juan ghosted after a month. Checked: Aurum is a club *inside* The Pop Up Katipunan, opened Oct 2025 (its own TikTok, manilabarsandclubs.com), so "they left the Pop Up" is not true.
+**5 for teenagers on TikTok, tied to trends (offered Dec 29; not made yet):** what if your province were a country ("United States of Makati", "Ilocoslovakia" jokes, July-Aug 2026): Tarlac needs a visa to reach a beach;
+same school bell, different sunrise (classes resume Jan 4, 2027: sun up 5:50 in Davao City, 6:21 in Manila, 6:29 in Laoag, but both Davao and Laoag 5:21 in mid-June; our calculation);
+where an introvert should live ("in this town everybody goes out partying except me", Nov-Dec 2026); northern Luzon as a game map with three lanes and mountains as the jungle (no game logos or heroes; roads to be checked);
+land that did not exist in 2016 ("2026 is the new 2016"; our satellite map is from 2016).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

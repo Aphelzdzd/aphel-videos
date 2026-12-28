@@ -105,9 +105,14 @@ bowl; BGC was an army camp; Ortigas in three cities; Rockwell mall was a power p
 why the big malls line EDSA; pink beach of Zamboanga; El Nido cliffs came from the sea; sea of clouds on Pulag; Siquijor island of fire; Batanes beach of boulders; Manila dolomite
 beach from Cebu (political risk); bus to Mindanao by the western route (asked for in comments; no single through bus found); Iloilo River is an estuary.
 **For Facebook:** the C1-C4 idea was approved and made on Dec 29.
-**10 for Facebook, not roads (offered Dec 29; not made yet):** New Year travels the world and Kiribati has it at 6 PM our time; asteroid 2024 RW1 burned up off Cagayan in Sept 2024;
+**10 for Facebook, not roads (offered and REFUSED Dec 29: facts to watch, no place for the viewer in the story):** New Year travels the world and Kiribati has it at 6 PM our time; asteroid 2024 RW1 burned up off Cagayan in Sept 2024;
 total solar eclipse of April 20, 2042 (our calculation: total in Puerto Princesa, Boracay, Naga, Legazpi; Manila about 94 %); one pair of Philippine eagles needs a forest about as big as the City of Manila or more; Barcelona, Toledo and Valencia are all in the Philippines;
 where your flush goes (Manila Bay); 32 km Bataan-Cavite bridge; the subway being dug under Metro Manila; the space station crosses the country in about 4 minutes; all Filipinos in jeepneys, one line around the Earth.
+**What the two best Facebook videos share (read Dec 29 from numbers and comments):** something Filipinos already joke about or ask (Cubao signboard, digging a hole to the other side),
+one motion that covers the whole country, and **the viewer's own province is the answer**. Under Cubao most first comments simply name a home town or a bus. Offer only ideas that pass all three.
+**5 built on that (offered Dec 29; not made yet):** dig down from YOUR province: Brazil for most, **Bolivia** for Ilocos, Cordillera and Cagayan, **Paraguay** for most of Batanes (our calculation, Natural Earth 10m);
+why Palawan (the pawnshop, Puerto Princesa 1985) is all over the country (do not say "every province"; map data incomplete); Cubao, Pasay or PITX: which one owns your bus (terminal rules changed often: check);
+where is the Cubao of the Visayas and Mindanao; Dumaguete to Cubao by bus and ships (from a comment).
 **Made on Dec 29 (do not repeat):** the Aurum bar, same flow as the student bar with new women, Juan ghosted after a month. Checked: Aurum is a club *inside* The Pop Up Katipunan, opened Oct 2025 (its own TikTok, manilabarsandclubs.com), so "they left the Pop Up" is not true.
 Add each new topic here on the day it is made or refused.
 

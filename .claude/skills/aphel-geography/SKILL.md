@@ -20,6 +20,10 @@ retell. Build on the `map-shorts` skill (research, facts, map, render); these ru
 5. Keep the map credit line in every caption, and turn on the AI label (TikTok: `is_ai_generated`;
    Facebook: the owner does it by hand - remind them).
 
+6. **Every new video must pass `TIKTOK_RULES.md`** (owner's order, Dec 29, 2026, after TikTok removed the student bar video):
+   check the idea, the script (`tiktok_check.py`), the pictures, and once more before posting. Show the owner the result
+   with the script. No bars, drinking or drunk jokes, and never alcohol together with students.
+
 ## Look: cinematic 3D first
 Use `engine3d/` (read its README) for every video. The flat map-shorts map is only the fallback; the owner found it
 too plain. Checklist, learned from top-rated open-source video skills (credits below):
@@ -44,7 +48,7 @@ nispa/stickman-video.
 ## Topic: one big map question
 **Default (owner's order):** educational geography like the page's best Facebook posts: a "why" about something every
 Filipino has lived, answered by the map. See section 0 of `IDEAS.md`.
-**Asked for ideas, or choosing a topic? Follow `IDEAS.md` first**: used-topic ledger, 11 lenses, filter, three-layer hook.
+**Asked for ideas, or choosing a topic? Drop the red topics in `TIKTOK_RULES.md`, then follow `IDEAS.md`**: used-topic ledger, 11 lenses, filter, three-layer hook.
 
 Pick a question a Filipino can answer *wrong* in one second, whose answer is **visible on the map**.
 - Strong shapes: can X fit in the Philippines / how big are we really / what is on the other side /

@@ -22,13 +22,15 @@ First read `../aphel-geography/SKILL.md` (house rules) and `../aphel-geography/e
 Talk to the owner in short, simple Taglish. Send a one-line update at each big step.
 
 ## Steps
-1. **Topic.** Follow `../aphel-geography/IDEAS.md`. One surprising map question about the Philippines. If Windsor is connected, read recent posts on both
+1. **Topic.** Check it against `../aphel-geography/TIKTOK_RULES.md`; if it is on the red list, stop, say why and offer the safe angle.
+   Follow `../aphel-geography/IDEAS.md`. One surprising map question about the Philippines. If Windsor is connected, read recent posts on both
    pages so nothing is repeated and winners guide the pick; if not, say it was not checked.
 2. **Facts.** Two sources for every number; measure distances and sizes with map-shorts `geofacts.py` and
    `python ../aphel-geography/ph.py <place>`. Keep a `FACTS.md` with links in the project folder. A claim that cannot
    be confirmed is changed or cut. If the main claim is false, stop and say so with a better angle.
 3. **Script.** Follow `../aphel-geography/STORY.md` and pass its checklist. 75-90 words, Taglish, 30-36 s, following the timing table in the house rules. Write numbers as words
-   for the voice. Check every sentence against `FACTS.md` before paying for the voice.
+   for the voice. Check every sentence against `FACTS.md`, and run
+   `../aphel-geography/tiktok_check.py` on the script and caption, before paying for the voice.
 4. **Project.** `bash ../aphel-geography/engine3d/new.sh <scratch folder>/<id> <flag codes>`
 5. **Voice.** Check credits with `account_get_usage`; if they do not cover the script, stop and say so.
    `creative_generate_speech`: voice `M9umV91aYFeyuewSREwA`, model `eleven_v4`, tags and pauses as in "How James talks" in `STORY.md`,

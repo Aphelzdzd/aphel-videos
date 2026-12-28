@@ -142,6 +142,8 @@ show fewer and say so. A final list uses at least 5 different lenses, and at mos
 | Wrong belief | What did school or the usual map teach us wrongly? |
 
 ## 3. Kill weak ones
+**First kill every idea on the red list in `TIKTOK_RULES.md`** (alcohol and bars, gambling, smoking, fireworks or weapons with children,
+copyable dares, insults to a group).
 Keep an idea only if every answer is yes:
 1. A Filipino would guess **wrong** in one second.
 2. The answer can be **seen on a map** with the sound off.

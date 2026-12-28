@@ -40,6 +40,7 @@ Afterwards run `engine3d/voice_rhythm.py`: it lengthens the pauses that came out
 that left the first Binondo cut with nearly the same 0.1-0.35 s gap everywhere, which is the "rushing" pattern. If the video gets too long, cut words, not breaths. Speech stays under 43.7 s, 30-35 s is better.
 
 ## Checklist before the voice is paid for
+- [ ] `TIKTOK_RULES.md`: nothing red in the topic, words or planned pictures (`tiktok_check.py`)
 - [ ] Cheerful tags and `!`; no `[slowly]`, `[pause]`, `[calm]` or `[sad]`
 - [ ] Four hook checks pass, and the first frame shows the tension
 - [ ] Every join is PERO or KAYA; no "tapos... tapos..."

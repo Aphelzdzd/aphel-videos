@@ -99,6 +99,12 @@ surnames of 1849; karaoke; fluorescent lamp; see-through barong; jeepney; law on
 **17 more like "all roads lead to Cubao" (offered Dec 28; not measured yet; three were made):** farthest from a Jollibee; how far PHP 500 goes from Cubao;
 one hour from Cubao; Cubao ibabaw and ilalim; every Rizal Street; every "Crossing"; every basketball court; provinces with no SM; all jeepney routes at once;
 all fish lead to Navotas; all flights lead to NAIA; all trash; Christmas trip home as Cubao in reverse; EDSA cars in one line; sari-sari stores side by side; all roads joined; Metro Manila with no bridges.
+**25 for TikTok, places young Filipinos go (offered Dec 29):** Katipunan, Taft or U-Belt; Ateneo's old campus is now a mall; how many in Baguio are students; Colon Street in Cebu;
+Dumaguete as a student city; Scout streets of Morato (promised to commenters); Poblacion is the original Makati; Intramuros golf course was a moat; Luneta partly was sea; Antipolo view over a
+bowl; BGC was an army camp; Ortigas in three cities; Rockwell mall was a power plant; two malls that were horse tracks; SM Seaside Cebu on reclaimed land; SM Baguio and the old Pines Hotel;
+why the big malls line EDSA; pink beach of Zamboanga; El Nido cliffs came from the sea; sea of clouds on Pulag; Siquijor island of fire; Batanes beach of boulders; Manila dolomite
+beach from Cebu (political risk); bus to Mindanao by the western route (asked for in comments; no single through bus found); Iloilo River is an estuary.
+**For Facebook (proposed Dec 29):** the saved C1-C4 idea below. New fact: the Makati-San Juan link of C3 was never built (Wikipedia; check with a second source).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

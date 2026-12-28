@@ -105,6 +105,9 @@ bowl; BGC was an army camp; Ortigas in three cities; Rockwell mall was a power p
 why the big malls line EDSA; pink beach of Zamboanga; El Nido cliffs came from the sea; sea of clouds on Pulag; Siquijor island of fire; Batanes beach of boulders; Manila dolomite
 beach from Cebu (political risk); bus to Mindanao by the western route (asked for in comments; no single through bus found); Iloilo River is an estuary.
 **For Facebook:** the C1-C4 idea was approved and made on Dec 29.
+**10 for Facebook, not roads (offered Dec 29; not made yet):** New Year travels the world and Kiribati has it at 6 PM our time; asteroid 2024 RW1 burned up off Cagayan in Sept 2024;
+total solar eclipse of April 20, 2042 (our calculation: total in Puerto Princesa, Boracay, Naga, Legazpi; Manila about 94 %); one pair of Philippine eagles needs a forest about as big as the City of Manila or more; Barcelona, Toledo and Valencia are all in the Philippines;
+where your flush goes (Manila Bay); 32 km Bataan-Cavite bridge; the subway being dug under Metro Manila; the space station crosses the country in about 4 minutes; all Filipinos in jeepneys, one line around the Earth.
 **Made on Dec 29 (do not repeat):** the Aurum bar, same flow as the student bar with new women, Juan ghosted after a month. Checked: Aurum is a club *inside* The Pop Up Katipunan, opened Oct 2025 (its own TikTok, manilabarsandclubs.com), so "they left the Pop Up" is not true.
 Add each new topic here on the day it is made or refused.
 

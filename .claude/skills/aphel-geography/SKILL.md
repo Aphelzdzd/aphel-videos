@@ -138,5 +138,12 @@ its real word times in `work/<id>/words.json` (`[{"t","d","w"}]`), taken from a 
 - Followers are most active in the evening, Philippine time (about 7-9 PM): test it against other hours. Space posts out; do not dump several at once.
 - TikTok and Facebook behave differently: judge each on its own numbers and do not assume a TikTok winner
   works on Facebook.
+- **Different content for each platform (owner's order, Dec 29, 2026).** Do not offer one video for both unless the owner asks. First split,
+  from the pages' own numbers, to be checked again as posts get older:
+  - TikTok: places young Filipinos go and recognise (malls, schools, student hangouts, dates, beaches), and trips they have taken.
+  - Facebook: giant what-ifs, everyday roads and trips, and strange or hidden places (an island that never existed, a giant volcano).
+  - Weak on both: skits and politics.
+  - Facebook reels posted from late morning to noon, or as the 2nd or 3rd in a batch, often got almost no reach, so their topics are untested,
+    not bad. Evening posts were all shown. Suggest one Facebook reel at a time, in the evening, with hours between.
 - After 48 h read each post: % at 2 s and 5 s, finish rate, average watch time, shares. Below 55 % at 5 s ->
   fix the hook. Good at 5 s but low finish -> shorten the middle. Repeat what beats the page's median.

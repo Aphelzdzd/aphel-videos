@@ -12,7 +12,8 @@ for something else. The model is "Why do ALL ROADS lead to CUBAO?", the best pos
 5. End **inside the video** with a question about the viewer's own place that takes one or two words to answer. Choose the
    question first, then build the story so that the viewer needs it. Better than a plain "taga-saan ka?": something to go and check.
 
-Second choice: "Philippines against the world" what-ifs. They do better on TikTok than on Facebook.
+Second choice: "Philippines against the world" what-ifs. Newer numbers (Dec 29) show what-ifs strong on
+Facebook too; see the platform split at the end of `SKILL.md`.
 At least 4 of every 5 ideas offered are the default kind. Not this kind: politics, skits, far-away history with no link to daily life.
 One standout is a strong hint, not proof: check again when more posts are 48 h old, and use the page's newest numbers.
 

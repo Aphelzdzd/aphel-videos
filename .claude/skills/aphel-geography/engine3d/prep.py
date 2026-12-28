@@ -75,6 +75,7 @@ def clip(g,x0,y0,x1,y1):
 def patch(name,z,ze,lon0,lat0,lon1,lat1,gw,feather,ovs=()):
     box=(mx(lon0),my(lat1),mx(lon1),my(lat0)); sat=mosaic('sat',z,*box); W,H=sat.size
     e=elev(mosaic('ele',ze,*box).resize((W,H),Image.NEAREST) if ze!=z else mosaic('ele',z,*box))
+    if z-ze>1: e=blur(e,2**(z-ze))     # coarse heights stretched up: smooth away the square steps
     kmpp=40075*math.cos(math.radians((lat0+lat1)/2))*(box[2]-box[0])/W
     c,lm,sh=colour(sat,e,kmpp); a=np.ones((H,W),np.float32)
     if feather:

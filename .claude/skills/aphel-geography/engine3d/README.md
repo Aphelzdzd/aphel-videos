@@ -53,6 +53,7 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `binondo` | **real 3D city**: old Manila and back, a glowing island, night with lit windows, Jones Bridge, church, Chinatown arch, lantern street, couples |
 | `review_centers` | same real city and look as `university_belt`: two scoreboards (20+ schools, 40+ review centers), map pins that change colour inside a 300 m ring, Juan in a toga on the real street, lanyard swap, licence card, night ending. Needs `university_belt/geo.py` and `rc.py` for the pins. **Close to the ground (camera under 0.6 km) the map photo is blurry: use `street.py`**, which draws the real roads, lane lines, crossings and pavements as sharp shapes (owner's note, Dec 28, 2026) |
 | `bus_terminals` | provinces in terminal colours (one striped), bus fronts with signboards riding on lines (`drawBus`, `run`), viewer comment cards, three buses for the end question |
+| `bus_owners` | reusable 3D parts on the map (`prop`): post-war truck with bottles and riders, bus with any sign (`mkBus`), house with a yard and repair shop, terminal; people with caps, wrench, toga or hard hat; letter tiles that drop out of a name |
 | `university_belt` | **real 3D city**: campuses as raised colour blocks, 1 km circle with a counter, Intramuros walls, a building that flies to its new place, crowds on real streets, stall, dorm, jeep |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
 

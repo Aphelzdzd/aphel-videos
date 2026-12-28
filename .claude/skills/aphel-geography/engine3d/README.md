@@ -51,6 +51,7 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `irosin_caldera` | real terrain cut open: eruption, magma chamber that empties, ground that drops, pit that fills, new volcano |
 | `barracuda_lake` | karst lake cutaway with real shapes: depth ruler, thermometer, fresh water over salt water, heat that stays below |
 | `binondo` | **real 3D city**: old Manila and back, a glowing island, night with lit windows, Jones Bridge, church, Chinatown arch, lantern street, couples |
+| `review_centers` | same real city and look as `university_belt`: two scoreboards (20+ schools, 40+ review centers), map pins that change colour inside a 300 m ring, Juan in a toga on the real street, lanyard swap, licence card, night ending. Needs `university_belt/geo.py` and `rc.py` for the pins |
 | `university_belt` | **real 3D city**: campuses as raised colour blocks, 1 km circle with a counter, Intramuros walls, a building that flies to its new place, crowds on real streets, stall, dorm, jeep |
 | `japan_closer` | first version of the engine: distances. It brings its own older `scene.js` and `mix.py` |
 

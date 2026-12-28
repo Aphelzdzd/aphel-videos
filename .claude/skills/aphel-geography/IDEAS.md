@@ -38,7 +38,7 @@ soldier from Manila to Mexico in 1593 (legend); Manila galleon found in Oregon; 
 scripted battle of Manila (1898); Panay bought with a golden hat (legend);
 Mall of Asia was sea; Barracuda Lake hotter below; Irosin town inside a caldera;
 Binondo, an island where couples date; University Belt, 20+ schools in 1 km; student bar in Katipunan (Pop Up), a night that ends in "seen";
-middle of the barkada (San Juan, not Cubao); farthest place from your ex (four corners); an MRT for the whole Philippines; where C1-C4 are (EDSA is C4, C3 is cut, ten R roads make a spider web). **Refused:** satellite detective; leprosy island;
+middle of the barkada (San Juan, not Cubao); farthest place from your ex (four corners); an MRT for the whole Philippines; where C1-C4 are (EDSA is C4, C3 is cut, ten R roads make a spider web); more review centers than universities in U-Belt (from viewers' comments). **Refused:** satellite detective; leprosy island;
 giraffes of Calauit; Freedomland micronation; US warship on Tubbataha (all three: the owner wants stories about Filipinos, not foreign animals or ships).
 **Already offered, not made yet (do not offer again as new):** Pasig River flows backwards; 100 m waves hidden under the Sulu Sea; Candaba, a lake that turns into a watermelon farm;
 **list of 25 (Dec 27, land and water as the main character):** Vigan was an island; Luzon nearly cut in two at Quezon (12-14 km neck) and

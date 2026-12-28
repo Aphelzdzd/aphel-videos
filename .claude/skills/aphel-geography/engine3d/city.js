@@ -23,7 +23,7 @@ const V=new Float32Array(await(await fetch('data/cv.bin')).arrayBuffer()),B=new 
 for(const[n,s,o]of[['position',3,0],['w',2,3],['nn',2,5],['id',1,7],['cc',2,8]])B.setAttribute(n,new T.InterleavedBufferAttribute(I,s,o));B.setAttribute('col',new T.BufferAttribute(C8,4,true));
 const bm=new T.ShaderMaterial({side:T.DoubleSide,uniforms:U,vertexShader:`attribute vec2 w,nn,cc;attribute float id;attribute vec4 col;uniform float gr,gw,on;uniform vec2 gc;uniform vec4 hc[${NI}],cx,cy;varying vec2 vw;varying vec3 vc,vn;varying float vr,vg,vd,vH;varying vec4 vh;
 void main(){vh=hc[int(id+.5)];float a=clamp((gr*(1.+gw)-length(cc-gc)*gw*.40-col.a*.25)*3.,0.,1.);a=a*a*(3.-2.*a);a=max(a,clamp(vh.a-1.,0.,1.));vh.a=min(vh.a,1.)*step(.001,vh.a);float up=vh.a*.0;vec3 p=position;vg=a;p.y*=a*on*(1.+vh.a*.35);
- if(cx.w>.0&&length(cc-cx.xy)<cx.z)p.y=0.;if(cy.w>.0&&length(cc-cy.xy)<cy.z)p.y=0.;
+ if(cx.w>.0&&length(cc-cx.xy)<cx.z)p.y=-.02;if(cy.w>.0&&length(cc-cy.xy)<cy.z)p.y=-.02;
  vw=vec2(w.x,position.y*1000.);vH=w.y;vc=col.rgb;vr=col.a;vn=dot(nn,nn)<.1?vec3(0.,1.,0.):vec3(nn.x,0.,nn.y);vec4 q=modelViewMatrix*vec4(p,1.);vd=length(q.xyz);gl_Position=a*on<.004?vec4(2.,2.,2.,1.):projectionMatrix*q;}`,
 fragmentShader:`uniform float ni,dim,t;varying vec2 vw;varying vec3 vc,vn;varying float vr,vg,vd,vH;varying vec4 vh;${NO}
 void main(){vec3 L=normalize(vec3(-.45,.75,.52));float wall=1.-step(.5,vn.y),df=max(dot(vn,L),0.);vec3 c=vc;

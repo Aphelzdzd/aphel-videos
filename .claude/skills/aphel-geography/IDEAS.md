@@ -105,7 +105,7 @@ bowl; BGC was an army camp; Ortigas in three cities; Rockwell mall was a power p
 why the big malls line EDSA; pink beach of Zamboanga; El Nido cliffs came from the sea; sea of clouds on Pulag; Siquijor island of fire; Batanes beach of boulders; Manila dolomite
 beach from Cebu (political risk); bus to Mindanao by the western route (asked for in comments; no single through bus found); Iloilo River is an estuary.
 **For Facebook:** the C1-C4 idea was approved and made on Dec 29.
-**Asked for by the owner on Dec 29 (script not approved yet):** the Aurum bar, same flow as the student bar with new women, Juan ghosted after a month. Checked: Aurum is a club *inside* The Pop Up Katipunan, opened Oct 2025 (its own TikTok, manilabarsandclubs.com), so "they left the Pop Up" is not true.
+**Made on Dec 29 (do not repeat):** the Aurum bar, same flow as the student bar with new women, Juan ghosted after a month. Checked: Aurum is a club *inside* The Pop Up Katipunan, opened Oct 2025 (its own TikTok, manilabarsandclubs.com), so "they left the Pop Up" is not true.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

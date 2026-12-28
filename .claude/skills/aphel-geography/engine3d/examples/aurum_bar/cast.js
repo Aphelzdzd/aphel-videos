@@ -1,0 +1,7 @@
+export const A={
+ up:{style:'bangs',hair:'#120c0e',skin:'#a7663d',face:'heart',top:'#f4efe6',jacket:'#4a6f9e',trim:'#cfe0f5',lip:'#b4483f',lw:1.02,lf:1.12,nw:1.1,nh:.95,gap:63,ew:1.1,eh:1.25,open:.74,bt:8.5,arch:.8,freckles:1,smile:.9,iris:'#4a2412',ring:0},
+ dlsu:{style:'waves',hair:'#a56f36',skin:'#ecb68c',face:'diamond',top:'#0c5c3a',lip:'#c21f3c',lw:1.12,lf:1.25,nw:.86,nh:1.1,ny:52,my:96,gap:62,ew:1.12,eh:1.08,open:.58,lash:1.6,lid:'#6a3a1a',bt:8,arch:1.45,bc:'#5a3418',mole:[44,74],smile:.55,iris:'#8a6a2a'},
+ ust:{style:'pony',hair:'#33201a',skin:'#f6caa2',face:'round',top:'#f0b62c',letters:'',tie:'#ffffff',lip:'#d8727a',lw:.84,lf:.95,nw:.92,nh:.85,gap:66,ew:1.08,eh:1.0,open:.40,bt:7,arch:.5,browY:6,dimple:1,bw:.94,smile:.2,ring:0,iris:'#5a3420'},
+ feu:{style:'curls',hair:'#4a1a12',skin:'#7b4427',face:'oval',top:'#137a3e',band:'#ffcf2e',lip:'#8e2435',lw:1.26,lf:1.4,nw:1.28,nh:1.05,gap:64,ew:1.14,eh:1.2,open:.7,lash:1.5,lid:'#c79a2a',bt:9,arch:1.3,smile:1,iris:'#3e1e10'},
+ ateneo:{style:'bobb',hair:'#0e0b10',skin:'#fbd8b6',face:'soft',top:'#2348b8',collar:1,lip:'#d04a5e',lw:.8,lf:1.0,nw:.78,nh:.85,ny:48,my:84,mono:1,open:.72,slant:3,ew:1.14,eh:1.12,browY:5,gap:67,lash:.9,bt:6,arch:.7,smile:.8,iris:'#3a2016'},
+ mika:{style:'sleek',hair:'#5b2420',skin:'#cf8d5c',face:'full',top:'#f2f0f4',jacket:'#2a2130',trim:'#e8c050',lip:'#c8404e',lw:1.0,lf:1.12,nw:1.0,nh:.92,gap:63,ew:1.1,eh:1.22,open:.7,lash:1.2,bt:8,arch:1.1,dimple:1,mole:[-58,66],smile:.8,iris:'#7a4a24'}};

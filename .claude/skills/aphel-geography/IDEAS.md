@@ -141,6 +141,14 @@ Katipunan is the only underground LRT-2 station (reason not found yet; ground dr
 Baclaran from "baklad", fish traps (a viewer named its church as the old shoreline: check); Tutuban mall was the main train station.
 **4 for the student bar series (offered Dec 30, after TikTok put the bar video back; facts not checked yet):** where your PARENTS went out as students (Malate, Morato, Libis, then Katipunan and Poblacion now);
 Juan always arrives after the crowd has moved (Pop Up, Aurum, Morato); why Morato streets are named Scout (Boy Scouts lost in a 1963 plane crash: respectful tone); it is 2 AM, the LRT is closed, how does Juan get home.
+(Ayala runway, Pansol and Baguio for 25,000 had already been offered on Dec 28: search this file by the plain topic word before calling an idea new.)
+**30 for TikTok, nightlife, school and barkada (offered Dec 30; counts are our own, names in Overture data within 1 km of a point; read sources before a script):**
+Remedios Circle in Malate, nightlife spot that was a cemetery (Rappler, Philstar; closing year differs), about 1 km from DLSU; most bars by name: Morato 173, Remedios 159, Poblacion 148 (rough); "nasa library ako, Ma" against the real place;
+who goes home first from Katipunan; free places to hang out; videoke capital; getting home from the Philippine Arena; a UST and Ateneo couple on the LRT-2;
+ID lanyard territory map of U-Belt (top viewer joke; area nearest each campus); Ateneo at Padre Faura until 1952 was about 1.8 km from DLSU, now 12.3 km; one train, all schools (LRT-2); UAAP home court (MOA Arena: DLSU 3.8 km, UP 16.3; Araneta: Ateneo 3.4, DLSU 9.0);
+no classes on one side of a city border; schools inside the Intramuros walls; UPLB at the foot of Makiling; PUP students against a whole town; where examinees pray before the boards; print shops near UST (117); dorms near UST 90, DLSU 54;
+back to U-Belt on Jan 4; freshie from the province, first day; coldest campus; barkada trip that shrinks from far away to the nearest mall; Manila has a sea, so where can you swim; why Sunken Garden is sunken; White Lady of Balete Drive (legend);
+7-Eleven as the real hangout (15 near DLSU, 11 near UST); where to "accidentally" meet a crush from another school; why the Manila Bay sunset; Katipunan at 5 PM.
 **Read from TikTok numbers and comments Dec 30:** the leaders are named places everyone has been to, with one hidden fact the map can show. Viewers finish these far more often than hangout stories led by characters (bar, cafe, samgyupan).
 The student bar is the exception: it travelled by shares, but it is on the red list. The newest hangout posts were only hours old: check them again after 48 h.
 Add each new topic here on the day it is made or refused.

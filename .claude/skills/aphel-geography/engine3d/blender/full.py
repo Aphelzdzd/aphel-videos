@@ -13,8 +13,7 @@ IN,FL,ST=126,29,72; ITEM=FL+ST; WH=IN+5*ITEM; N=WH+456
 L=[('ceb','cebu',8,'5','OSMEÑA BLVD, CEBU','NAKAPARADANG MOTOR'),('bac','baclaran',10,'4','BACLARAN, PARAÑAQUE','PANINDA SA DAAN'),('ust','espana',8,'3','ESPAÑA, MAYNILA','POSTE + MOTOR'),('mak','edsa',8,'2','EDSA, MAKATI','LUMAPAD NA, MAY POSTE PA'),('ort','ortigas',14,'1','MRT ORTIGAS','HALIGI + ESCALATOR')]
 def big(im,s,x,y,z,k=1,fill='#ffd21f',st='#17120a',rot=0,al=1.):      # fat title with outline and drop shadow
     if k<=.02 or al<=.01: return
-    z=max(8,int(z*k)); f=an(z); q=ImageDraw.Draw(im); w=q.textlength(s,font=f); lw=max(3,int(z*.075))
-    if w>W*.93/ max(k,.01)*k and k<=1.001: z=int(z*W*.93/w); f=an(z); w=q.textlength(s,font=f)
+    q=ImageDraw.Draw(im); z=min(z,z*W*.90/q.textlength(s,font=an(z))); z=max(8,int(z*k)); f=an(z); w=q.textlength(s,font=f); lw=max(3,int(z*.075))
     c=Image.new('RGBA',(int(w+lw*4+20),int(z*1.6+lw*4)),(0,0,0,0)); d=ImageDraw.Draw(c); X,Y=c.width/2,c.height/2; d.text((X,Y+lw*1.3),s,font=f,fill=st,anchor='mm',stroke_width=lw,stroke_fill=st); d.text((X,Y),s,font=f,fill=fill,anchor='mm',stroke_width=lw,stroke_fill=st)
     if rot: c=c.rotate(rot,Image.BICUBIC,expand=True)
     if al<1: a=np.asarray(c).copy(); a[...,3]=(a[...,3]*al).astype('uint8'); c=Image.fromarray(a)
@@ -82,7 +81,7 @@ def why(n):
             if k>.02: pill(im,'     '+s,W/2,y,40,k,(255,255,255,245),'#14213d'); w=q.textlength('     '+s,font=ft(40)); x=W/2-w/2+16; q.line([(x-15,y+1),(x-3,y+14),(x+20,y-15)],fill=(24,150,74,255),width=10,joint='curve')
     if t>=11.35:
         big(im,'PAPAYAG KA BA?',W/2,235,200,back((t-11.4)/.25)*(1+.02*math.sin(t*5))); pill(im,'BAWASAN NG 1 LANE, LAPARAN ANG SIDEWALK',W/2,392,34,back((t-11.8)/.22),(20,33,61,245))
-        k=back((t-13.5)/.25); k2=back((t-13.8)/.25); pill(im,'PAYAG',290,1240,78,k*(1+.03*math.sin(t*6)),(24,150,74,255)); pill(im,'HINDI',790,1240,78,k2*(1+.03*math.sin(t*6+3)),(226,40,38,255)); pill(im,'O',540,1240,40,k2,(255,255,255,245),'#14213d')
+        k=back((t-13.5)/.25); k2=back((t-13.8)/.25); pill(im,'PAYAG',290,1297,72,k*(1+.03*math.sin(t*6)),(24,150,74,255)); pill(im,'HINDI',790,1297,72,k2*(1+.03*math.sin(t*6+3)),(226,40,38,255)); pill(im,'O',540,1297,40,k2,(255,255,255,245),'#14213d')
     note(im,'ILUSTRASYON'); return im
 def make(n):
     if n<IN: im=intro(n)

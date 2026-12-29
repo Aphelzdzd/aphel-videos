@@ -72,7 +72,7 @@ pre(t){st.t=t;let he=0;for(const k of C)if(t>=k[0])he=k[6];let cur=null;for(cons
  // 3
  if(act.has(TA)){const b=t>BY-.1;gr(bn,up(t,BA-.12,BY-.05));gr(bt,up(t,KE-.12,BY-.05));
   if(!b){pt(FM,TA,-.002,.075,.100,t<MO-.05?'stand':'give','happy',up(t,IM-.05),{})}
-  else{gr(fg,up(t,BY-.08));fg.position.copy(TA.c.lc(...TA.on(.045,.0)));const v=fg.fl.geometry.attributes.position;for(let i=0;i<v.count;i++){const x=v.getX(i);v.setZ(i,Math.sin(x*.09+t*7)*4*cl((x+42)/50))}v.needsUpdate=true;pt(FM,TA,-.035,.055,.106,[-25,-10,98,95,-14,-8,16,10,4,0],'ok',1,{turn:.1});pt(JT,TA,-.112,.095,.078,'up','happy',up(t,BY+.2),{turn:.4});}}
+  else{gr(fg,up(t,BY-.08));fg.position.copy(TA.c.lc(...TA.on(.045,.0)));const v=fg.fl.geometry.attributes.position;for(let i=0;i<v.count;i++){const x=v.getX(i);v.setZ(i,Math.sin(x*.09+t*7)*4*cl((x+42)/50))}v.needsUpdate=true;pt(FM,TA,-.035,.055,.106,[-25,-10,98,95,-14,-8,16,10,4,0],'ok',1,{turn:.1});pt(JT,TA,-.100,.095,.078,'up','happy',up(t,BY+.2),{turn:.4});}}
  // 2
  if(act.has(SR)){gr(fb,up(t,L2+.15));gr(bw,up(t,NO-.12)*(1+.02*Math.sin(t*6)));gr(pk,up(t,LU-.1));pt(H1,SR,.092,.075,.098,'give','happy',up(t,HI-.15),{turn:-.35});pt(H2,SR,.150,.080,.098,'up','happy',up(t,BE-.15),{turn:-.35});const k=cl((t-SA+.1)/.6);runC(CS,SR,t,k,(a,b,e,i)=>{const u=(a+t*.20)%1,an=(b*1.5+.75)*Math.PI,r=lerp(.40,.12,u);return[-Math.sin(an-Math.PI/2-1.57)*r*1.0,.06-Math.cos(an)*r*.0+Math.abs(Math.cos(an-1.57+1.57))*r*.85+.03,.0145*cl(u/.08)*cl((1-u)/.05)]})}
  // 1

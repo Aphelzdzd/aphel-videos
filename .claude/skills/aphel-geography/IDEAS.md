@@ -139,6 +139,8 @@ Most-liked comments under the U-Belt video are jokes about school ID lanyards: u
 Ayala Avenue and Paseo de Roxas were the runways of Nielson Field, opened 1937, tower still standing (year they became roads: 1949 or 1958, sources differ); why Espana floods (low ground, buried esteros; save for the rainy season);
 Katipunan is the only underground LRT-2 station (reason not found yet; ground drops toward Santolan and Marikina on our map); why Pansol pools are hot (foot of Mt. Makiling); Baguio was planned for about 25,000 people, 366,358 in 2020;
 Baclaran from "baklad", fish traps (a viewer named its church as the old shoreline: check); Tutuban mall was the main train station.
+**4 for the student bar series (offered Dec 30, after TikTok put the bar video back; facts not checked yet):** where your PARENTS went out as students (Malate, Morato, Libis, then Katipunan and Poblacion now);
+Juan always arrives after the crowd has moved (Pop Up, Aurum, Morato); why Morato streets are named Scout (Boy Scouts lost in a 1963 plane crash: respectful tone); it is 2 AM, the LRT is closed, how does Juan get home.
 **Read from TikTok numbers and comments Dec 30:** the leaders are named places everyone has been to, with one hidden fact the map can show. Viewers finish these far more often than hangout stories led by characters (bar, cafe, samgyupan).
 The student bar is the exception: it travelled by shares, but it is on the red list. The newest hangout posts were only hours old: check them again after 48 h.
 Add each new topic here on the day it is made or refused.

@@ -12,6 +12,8 @@ TikTok gave no exact reason, only "Community Guidelines". The likely one: the vi
 - Fiction and art are allowed, **unless** they give real-world access to regulated goods.
 
 "18+" and "drink responsibly" in the caption did not save it: a machine looks at the pictures first.
+**Update, Dec 30, 2026:** TikTok put the student bar video back, and the owner allows bar topics again. A machine can still remove the next one first, so for a bar topic:
+  clearly adult people, no glasses, bottles, drinking or drunk jokes, no "murang inuman" or prices, and the story is the place, the people or the trip home.
 
 ## Four results
 Not Allowed = removed. Age-Restricted = adults only. FYF Ineligible = stays up but is not recommended, so almost no views.

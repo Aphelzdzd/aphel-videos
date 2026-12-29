@@ -135,6 +135,12 @@ Study cafe MADE Dec 29 (`ms50_study_cafe.mp4`, TikTok Dec 29); food province MAD
 Cubao Expo was the Marikina Shoe Expo; UP Town Center stands where the UP Integrated School was; Maginhawa, a residential street that became a food street; 24-hour study cafes around UST (check hours).
 **3 witty student ideas (offered Dec 29; not made yet):** what "OTW na" means on the map (Malolos 32.3 km, Meycauayan 14.5, Monumento 5.3, D. Jose LRT 0.9 from UST, straight line; Dasmarinas is 31.7 km the other way), ends with the class cancelled; how far your last 100 pesos takes you from U-Belt (fares to be checked); the longest walk between two classes on one campus (UP Diliman, to be measured). 
 Most-liked comments under the U-Belt video are jokes about school ID lanyards: use them.
+**7 for TikTok, "a place you have stood on hides a secret" (offered Dec 30; not made yet; facts from search summaries only, read the sources before a script):**
+Ayala Avenue and Paseo de Roxas were the runways of Nielson Field, opened 1937, tower still standing (year they became roads: 1949 or 1958, sources differ); why Espana floods (low ground, buried esteros; save for the rainy season);
+Katipunan is the only underground LRT-2 station (reason not found yet; ground drops toward Santolan and Marikina on our map); why Pansol pools are hot (foot of Mt. Makiling); Baguio was planned for about 25,000 people, 366,358 in 2020;
+Baclaran from "baklad", fish traps (a viewer named its church as the old shoreline: check); Tutuban mall was the main train station.
+**Read from TikTok numbers and comments Dec 30:** the leaders are named places everyone has been to, with one hidden fact the map can show. Viewers finish these far more often than hangout stories led by characters (bar, cafe, samgyupan).
+The student bar is the exception: it travelled by shares, but it is on the red list. The newest hangout posts were only hours old: check them again after 48 h.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

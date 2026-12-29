@@ -54,7 +54,7 @@ pre(t){st.t=t;const act=new Set(seg.filter(s=>t>s[1]&&t<s[2]).map(s=>s[0]));
   {const k=up(t,DP-.05,L1-.1);ruler.visible=k>.02;ruler.scale.set(Math.max(.01,k)*(t>MT-.2&&t<MT+.4?1+.12*Math.sin((t-MT+.2)/.6*Math.PI):1),1,1)}
   const jz=t<L1?lerp(-19,12,cl(t/6.6)):lerp(-24,10,cl((t-ES-.4)/5.2));A1.M.jeep.position.set(0,0,jz+3.2);JS.position.set(3.75,-.03,jz-.7);
   if(t<DP-.35){const u=eo(cl((t+.02)/.25)),b=t>1.9;carry(JU,1,1);go(JU,A1,t,-.02-.10*u,1.25+.10*(1-u),b?'shrug':'shock',b?'sad':'wide',1,{turn:.35});hit=[.62,1.75,1.45]}
-  else if(t<L1+.6){carry(JU,1,1);go(JU,A1,t,0,4.15,t<MT?'point':'up','happy',up(t,DP-.3))}
+  else if(t<L1+.6){carry(JU,1,1);const u=sm((t-DP+.38)/.62);go(JU,A1,t,lerp(-.12,0,u),lerp(1.25,4.15,u),t<DP+.12?'walk':t<MT?'point':'up',t<DP?'ok':'happy',1,{turn:.35*(1-u)})}
   else{const[x,q]=lp1([[ES+.8,.05,-6.4],[PO+.2,.35,-4.4],[MO,.42,-2.7],[TG-.25,-.02,-.6],[TG+.55,-.24,1.0],[FB+.3,-.12,2.3]],t),sd=sm((t-TG+.35)/.3)*(1-sm((t-TG-1.1)/.3));carry(JU,1-sd,1);go(JU,A1,t,x,q,sd>.5?'up':'walk',t<PO-.1?'happy':sd>.5?'wide':'ok',1,{turn:.95*sd});WK.forEach((m,i)=>go(m,A1,t,lerp(.3,.1,cl((t-MO)/1.5))-.12*i,q-1.9-i*1.2,'walk','ok',t>ES+.8?1:0))}
  }else E1.set(0,0);
  // Ortigas

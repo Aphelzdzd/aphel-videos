@@ -35,13 +35,13 @@ def cap(im,s,y=1395):       # the script line, for reading along until the voice
     for i,r in enumerate(R): q.text((W/2,y+i*64),r,font=f,fill='#fff',anchor='mm',stroke_width=7,stroke_fill='#101828')
 F=lambda a:a/30
 c0,w0=F(IN),F(WH)
-CAP=[(0,2.75,'Saan sa Pilipinas maraming sidewalk ang may harang?'),(2.75,c0,'Ito ang top five!')]+[(c0+i*F(ITEM),c0+(i+1)*F(ITEM),s) for i,s in enumerate(('Lima, Osmeña Boulevard sa Cebu: nakaparadang mga motor!',"Apat, Baclaran: paninda, kaliwa't kanan!",'Tatlo, España: poste na, may motor pa!','Dalawa, EDSA: lumapad na, pero may mga poste pa rin!','At una, MRT Ortigas: haligi at escalator, makitid ang daan!'))]+[(w0+a,w0+b,s) for a,b,s in((0,1.6,'Pero bakit nga ba ganito?'),(1.6,3.4,'Pinalapad ang kalsada,'),(3.4,4.6,'pero naiwan ang poste!'),(4.6,7.65,"Noong 2018, mga isang libo't anim na raan 'yan, sa Metro Manila pa lang!"),(7.65,8.3,'Solusyon?'),(8.3,9.3,'Unahing ilipat ang poste,'),(9.3,11.35,'at bigyan ng pwesto ang motor at paninda!'),(11.35,15.3,'Kaya papayag ka bang bawasan ng isang lane ang kalsada, para lumapad ang sidewalk?'))]
+CAP=[(0,2.75,'Saan sa Pilipinas maraming sidewalk ang may harang?'),(9e3,9e4,'')]+[(c0+i*F(ITEM),c0+(i+1)*F(ITEM),s) for i,s in enumerate(('Lima, Osmeña Boulevard sa Cebu: nakaparadang mga motor!',"Apat, Baclaran: paninda, kaliwa't kanan!",'Tatlo, España: poste na, may motor pa!','Dalawa, EDSA: lumapad na, pero may mga poste pa rin!','At una, MRT Ortigas: kilala sa makitid na daan!'))]+[(w0+a,w0+b,s) for a,b,s in((0,1.6,'Pero bakit nga ba ganito?'),(1.6,3.4,'Pinalapad ang kalsada,'),(3.4,4.6,'pero naiwan ang poste!'),(4.6,7.65,"Noong 2018, mga isang libo't anim na raan 'yan, sa Metro Manila pa lang!"),(7.65,8.3,'Solusyon?'),(8.3,9.3,'Unahing ilipat ang poste,'),(9.3,11.35,'at bigyan ng pwesto ang motor at paninda!'),(11.35,15.3,'Kaya papayag ka bang bawasan ng isang lane ang kalsada, para lumapad ang sidewalk?'))]
 @functools.lru_cache(None)
 def PH(): return Image.open('../gis/out/P_big.png').convert('RGB')
 PX=lambda la,lo:((lo-116.0)/11.6,(lambda m:(m(21.6)-m(la))/(m(21.6)-m(4.0)))(lambda a:math.log(math.tan(math.pi/4+math.radians(a)/2))))
 PIN=[(14.5328,120.9945),(14.60775,120.99075),(14.5432,121.0193),(14.58745,121.05705),(10.31385,123.89195)]
 def intro(n):
-    t=n/30; M=PH(); mw,mh=M.size; cu,cv=PX(*PIN[4]); z=1.0*(1+.03*t)*math.exp(3.0*sm((t-3.25)/1.0)**1.3); u=sm((t-3.15)/.75); cx=.5+(cu-.5)*u; cy=.435+(cv-.47)*u; vw=.80/z; vh=vw*(H/W)*(mw/mh); y0=cy-vh*(.5-.05*(1-u)); x0=cx-vw/2; vv=max(0,min(1-vh,y0)); y0=vv if vh<1 else y0
+    t=n/30; M=PH(); mw,mh=M.size; cu,cv=PX(*PIN[4]); z=1.0*(1+.03*t)*math.exp(1.15*sm((t-3.2)/1.0)**1.2); u=sm((t-3.15)/.75); cx=.5+(cu-.5)*u; cy=.435+(cv-.47)*u; vw=.80/z; vh=vw*(H/W)*(mw/mh); y0=cy-vh*(.5-.05*(1-u)); x0=cx-vw/2; vv=max(0,min(1-vh,y0)); y0=vv if vh<1 else y0
     im=M.resize((W,H),Image.BICUBIC,(max(0,x0*mw),max(0,y0*mh),min(mw,(x0+vw)*mw),min(mh,(y0+vh)*mh))); S=lambda la,lo:(lambda p:((p[0]-x0)/vw*W,(p[1]-y0)/vh*H))(PX(la,lo)); q=ImageDraw.Draw(im,'RGBA')
     mn,cb=S(14.57,121.02),S(*PIN[4]); fade=1-sm((t-3.2)/.3)
     for i,(p,s,t0) in enumerate(((mn,'METRO MANILA',.0),(cb,'CEBU',.0))):
@@ -49,12 +49,13 @@ def intro(n):
         for j in range(3): r=((t*.9+j/3)%1); R_=34+110*r; q.ellipse((p[0]-R_,p[1]-R_,p[0]+R_,p[1]+R_),outline=(255,40,40,int(255*(1-r))),width=8)
         q.ellipse((p[0]-30,p[1]-30,p[0]+30,p[1]+30),fill=(226,30,34,255),outline=(255,255,255,255),width=7)
         if fade>.05 and t>.9+.45*i: 
-            kk=back((t-.9-.45*i)/.25); pill(im,s+(' ×4' if i==0 else ' ×1'),p[0]+(255 if i==0 else 175),p[1]+(0 if i==0 else 58),36,kk*fade,(20,33,61,245))
+            kk=back((t-.9-.45*i)/.25); pill(im,s+(' ×4' if i==0 else ' ×1'),p[0]+(255 if i==0 else 95),p[1]+(0 if i==0 else 78),36,kk*fade,(20,33,61,245))
     J=Image.open(f'out/in/{min(n,107):04d}.png'); J=J.resize((720,900),Image.LANCZOS); k=1-sm((t-3.1)/.45); jy=1920-880+int((1-k)*980)
     if k>.01: J=J.resize((int(J.width*.98),int(J.height*.98)),Image.LANCZOS); e=Image.new('L',(W,H),0); ImageDraw.Draw(e).ellipse((150,jy+820,470,jy+866),fill=120); im.paste((6,20,48),(0,0),e.filter(ImageFilter.GaussianBlur(14))); im.paste(J,(-70,jy),J)
     k=1+.05*math.exp(-t*7); a=1-sm((t-2.62)/.12)
     if a>.02: big(im,'SAAN MARAMING',W/2,262,142,k,'#ffffff',al=a); big(im,'SIDEWALK NA',W/2,416,170,k,al=a); big(im,'MAY HARANG?!',W/2,583,170,k,'#ff4a3d','#ffffff' if 0 else '#17120a',al=a)
     k=back((t-2.75)/.22)*(1-sm((t-3.95)/.2)); big(im,'TOP 5',W/2,400,300,k,rot=3)
+    if n>=IN-7: c=Image.open('out/fly_ceb/0000.jpg').convert('RGB'); u=(n-IN+8)/8; z=1.25-.25*u; c=c.resize((int(W*z),int(H*z)),Image.LANCZOS).crop((int(W*(z-1)/2),int(H*(z-1)/2),int(W*(z-1)/2)+W,int(H*(z-1)/2)+H)); im=Image.blend(im,c,sm(u))
     return im
 def item(i,n):
     c,d,s0,k,p,o=L[i]; e=1-(1-min(1,n/9))**3
@@ -87,7 +88,6 @@ def make(n):
     if n<IN: im=intro(n)
     elif n<WH: i,m=divmod(n-IN,ITEM); im=item(i,m)
     else: im=why(n-WH)
-    if n==IN or n==IN+1 or n==IN+2: im=Image.blend(im,Image.new('RGB',im.size,'white'),.5*(1-(n-IN)/3))
     t=n/30
     for a,b,s in CAP:
         if a<=t<b and a>0: cap(im,s,1395 if n>=IN else 1230)

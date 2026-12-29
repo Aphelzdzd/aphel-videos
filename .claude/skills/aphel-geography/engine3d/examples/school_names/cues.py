@@ -11,7 +11,7 @@ add('pop',3.3,.4); add('pop',w('WALANG!')-.05,.55); add('pop',w('Walang')-.08,.4
 flight(w('Eh')-.5); add('pop',w('Eh')+.42,.4); add('pop',w('HINDI!')-.05,.55); add('pop',w('Ha?')-.06,.5); school(w('HINDI'))
 flight(w('ANO?!')-.55); add('pop',w('ANO?!')+.24,.5); add('pop',w('Oo')-.02,.45); school(w('ANO'))
 flight(w('Sa')-.42); add('pop',w('PARANG')-.05,.45); school(w('PARANG',1))
-for k,s in((1,'TULO!'),(2,'PUTIK!'),(3,'SUSO!')): add('whoosh_fast',w('Sa',k)-.12,.55); school(w(s))
+for k,s in((1,'TULO!'),(2,'PUTIK!'),(3,'SUSO!')): add('whoosh_fast',w('Sa',k)-(.04 if k==1 else -.06),.55); school(w(s))
 flight(w('Sa',4)-.3); school(w('INUMAN'))
 add('whoosh_fast',w('Inuman')-.25,.5); add('shrink',w('Inuman')-.1,.4); add('stamp',w('baka')-.04,.4); add('stamp',w('kalabaw!')-.04,.4)
 for i in range(6): add('pop',(w('baka') if i%2==0 else w('kalabaw!'))+(i//2)*.12,.4)

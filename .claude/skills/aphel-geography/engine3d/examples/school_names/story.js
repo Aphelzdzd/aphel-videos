@@ -33,12 +33,13 @@ const hs=(()=>{const c=YA.lc(...off('cabading',0,.0)),p=[];for(let i=0;i<9;i++)p
 const cm=(id,x=0,z=.012)=>off(id,x,z),D1=.56,TI=50,HOP=5.2,mid=((a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2])(CP.inuman,CP.cabading);
 const go=(t,d,id,D=D1,ti=TI,he=0,dr=3,b=HOP,z=.012)=>[t,d,...cm(id,0,z),D,ti,he,dr,b];
 const C=[[-1,.05,12.2,121.9,2300,16,0,0],[.2,2.2,12.2,121.9,2120,16,0,0],[2.55,1.35,...cm('walang'),D1,TI,-6,3,.01],go(EH-.5,1.05,'hindi',D1,TI,5,-3),go(a1-.55,.9,'ano',D1,TI,-5,3),go(MK-.42,1.1,'parang',.66,TI,4,-3,HOP,.02),
- [BT-.10,.01,...cm('tulo'),4.2,40,-10,0],go(BT-.08,.75,'tulo',D1,TI,-3,3,0),[ZB-.10,.01,...cm('putik'),4.2,40,10,0],go(ZB-.08,.75,'putik',D1,TI,3,-3,0),[IL-.10,.01,...cm('suso'),4.2,40,-10,0],go(IL-.08,.75,'suso',D1,TI,-3,3,0),
+ [BT-.02,.01,...cm('tulo'),4.2,40,-10,0],go(BT+.00,.62,'tulo',D1,TI,-3,3,0),[ZB+.08,.01,...cm('putik'),4.2,40,10,0],go(ZB+.10,.62,'putik',D1,TI,3,-3,0),[IL+.08,.01,...cm('suso'),4.2,40,-10,0],go(IL+.10,.62,'suso',D1,TI,-3,3,0),
  go(AT-.30,1.15,'inuman',D1,TI,4,-3),[I2-.25,.8,...off('inuman',0,.03),.36,56,0,5],[MG-.15,1.25,mid[0]-.0010,mid[1]-.0022,3.35,22,0,0],go(CB-.30,.9,'cabading',D1,TI,-4,3,0),go(LA-.32,1.15,'bayag',.60,TI,4,-3),[IK-.40,1.35,14.0,121.9,2560,12,0,0,.01]];
-const cuts=[BT-.10,ZB-.10,IL-.10];
-const vis={walang:[2.4,EH+.75],hindi:[EH-.5,a1+.45],ano:[a1-.55,MK+.65],parang:[MK-.42,BT-.10],tulo:[BT-.10,ZB-.10],putik:[ZB-.10,IL-.10],suso:[IL-.10,AT+.8],antipolo:[AT-.30,LA+.80],bayag:[LA-.32,IK+.55]};
+const cuts=[BT-.02,ZB+.08,IL+.08];
+const vis={walang:[2.4,EH+.75],hindi:[EH-.5,a1+.45],ano:[a1-.55,MK+.65],parang:[MK-.42,BT-.02],tulo:[BT-.02,ZB+.08],putik:[ZB+.08,IL+.08],suso:[IL+.08,AT+.8],antipolo:[AT-.30,LA+.80],bayag:[LA-.32,IK+.55]};
+const QK={tulo:BT+.30,putik:ZB+.40,suso:IL+.40};
 const seg=t=>{let a=null;for(const s of SC){const q=s.t-.05;if(t>=q)a=s}return a},
- end={walang:EH-.42,hindi:a1-.48,ano:MK-.36,parang:BT-.12,tulo:ZB-.12,putik:IL-.12,suso:AT-.24,inuman:I2-.15,cabading:LA-.26,bayag:IK-.34};
+ end={walang:EH-.42,hindi:a1-.48,ano:MK-.36,parang:BT-.04,tulo:ZB+.07,putik:IL+.07,suso:AT-.20,inuman:I2-.15,cabading:LA-.26,bayag:IK-.34};
 const tag=(s,ll,k,hgt,city)=>{if(k<.02)return;const y=Y[city],[x,yy,v]=pr(y.wp(...ll,hgt));if(!v)return;const[x0,y0]=pr(y.wp(...ll,.02));g.save();g.globalAlpha=cl(k);g.strokeStyle='#ffd83c';g.lineWidth=6;g.beginPath();g.moveTo(x0,y0);g.lineTo(x,yy);g.stroke();g.fillStyle='#ffd83c';g.beginPath();g.arc(x0,y0,12,0,7);g.fill();g.restore();chip(s,x,yy,k,40)};
 const pin=(x,y,k,c,s,o={})=>{if(k<.02)return;g.save();g.translate(x,y);g.scale(k,k);g.fillStyle=c;g.strokeStyle='#fff';g.lineWidth=6;g.beginPath();g.moveTo(0,0);g.bezierCurveTo(-14,-22,-27,-31,-27,-49);g.arc(0,-49,27,Math.PI,0);g.bezierCurveTo(27,-31,14,-22,0,0);g.fill();g.stroke();g.fillStyle='#fff';g.font='400 32px Anton';g.textAlign='center';g.textBaseline='middle';g.fillText(s,0,-47);g.restore()};
 // where the ten name tags sit on the national map (pixels from the pin)
@@ -66,14 +67,15 @@ pre(t){st.t=t;let he=0;for(const k of C)if(t>=k[0])he=k[6];
  if(Y.bayag.G.visible){const k=up(LA+.75,IK-.15);f(J.bayag,'bayag',-.060,.100,hp*Math.max(.01,k),t<BY?'think':'shock',{f:t<BY?'ok':'wide',op:k>.03?1:0,turn:.35});f(SB,'bayag',.062,.100,hp*Math.max(.01,up(BY-.1,IK-.15)),'up',{op:t>BY-.1?1:0,turn:-.3})}else no(J.bayag,SB)},
 post(t){const sy=(k,s,m,a,b,dx=0)=>Z[k].say(s,m.pos,t>a&&t<b?back((t-a)/.2)*cl((b-t)/.1):0,dx);
  if(t<2.95){const k=cl((2.95-t)/.3);nat(t,false,k);A.hook('10 REAL SCHOOLS,','JOKE ANG NAME?!',t,2.75,{s1:142,s2:168,y:345});return}
- for(const c of cuts)A.flash(t,c+.02,.55);
+ for(const c of cuts)if(t>=c)A.flash(t,c+.03,.4);
  if(t<w2)sy('walang','Saan ka nag-aral?',J.walang,3.3,w1-.05,40),sy('walang','WALANG!',SW,w1-.05,w('Walang')+.15,-30),sy('walang','Walang ANO?',J.walang,w('Walang')-.08,w2-.02,30);
  sy('hindi','Eh ikaw?',J.hindi,EH+.42,h1-.05,30);sy('hindi','HINDI!',SH,h1-.05,HA+.1,-30);sy('hindi','Ha?!',J.hindi,HA-.06,h2-.02,30);
  sy('ano','ANO?!',J.ano,a1+.24,OO+.3,30);sy('ano','Oo!',SA,OO-.02,a2-.05,-30);sy('parang','PARANG school?',J.parang,p1-.05,p2-.08,40);
- const s=seg(t);let cur=null;if(s&&t<end[s.id]){cur=s;const b=end[s.id],c={fill:['#fff',s.c.clone().lerp(new T.Color(1,1,1),.45).getStyle(),s.c.getStyle()],exc:s.c.clone().multiplyScalar(.32).getStyle(),st:'#10131f'};big(s.s,t,s.t-.05,b,350,{sz:s.s.length>7?195:215,...c});big(s.s2,t,s.t+(s.id=='bayag'?.40:.18),b,510,{sz:s.s2.length>18?92:104,rot:-.03,...WT});const k=win(t,s.t+.2,b,.22,.15);chip(s.pl,W/2,628,k,36);
+ for(const q of SC)if(QK[q.id])chip(q.pl,W/2,628,win(t,QK[q.id],end[q.id],.2,.08),40);
+ const s=seg(t);let cur=null;if(s&&t<end[s.id]){cur=s;const b=end[s.id],c={fill:['#fff',s.c.clone().lerp(new T.Color(1,1,1),.45).getStyle(),s.c.getStyle()],exc:s.c.clone().multiplyScalar(.32).getStyle(),st:'#10131f'};big(s.s,t,s.t-.05,b,350,{sz:s.s.length>7?195:215,...c});big(s.s2,t,s.t+(s.id=='bayag'?.40:QK[s.id]?-.02:.18),b,510,{sz:s.s2.length>18?92:104,rot:-.03,...WT});if(!QK[s.id])chip(s.pl,W/2,628,win(t,s.t+.2,b,.22,.15),36);
   if(!(s.id=='cabading'&&t>AP-.12))tag(s.s+(s.id=='bayag'?' NHS':s.id=='putik'?' CS':' ES'),s.ll,win(t,s.t+.02,b,.25,.15),.062,s.city)}
- if(t>I2-.1&&t<MG-.05){big('NOON…',t,I2-.08,BK-.05,330,{sz:200,...WT});big('BAKA',t,BK-.04,KB-.05,330,{sz:230});big('AT KALABAW!',t,KB-.04,MG-.05,330,{sz:200});chip('INUMAN NG MGA HAYOP',W/2,560,win(t,w('dati')-.05,MG-.05,.22),40);chip('ilustrasyon ng kwento',W/2,1392,win(t,I2+.2,MG-.05,.2),28,'rgba(8,12,30,.72)','rgba(255,255,255,.35)')}
- if(t>MG-.05&&t<CB-.05){big('1 KM LANG!',t,KM-.30,CB-.06,330,{sz:215});tag('INUMAN ES',CP.inuman,win(t,MG+.35,CB-.05,.2),.16,'antipolo');tag('CABADING ES',CP.cabading,win(t,KM+.05,CB-.05,.2),.16,'antipolo');const m=pr(YA.wp(...mid,.10));chip('~1 KM',m[0],m[1]+72,win(t,KM+.1,CB-.05,.2),44,'#e8202c','#ffffff')}
+ if(t>I2-.1&&t<MG-.05){big('NOON…',t,I2-.08,BK-.05,330,{sz:200,...WT});big('BAKA',t,BK-.04,KB-.05,330,{sz:230});big('AT KALABAW!',t,KB-.04,MG-.05,380,{sz:180});chip('INUMAN NG MGA HAYOP',W/2,560,win(t,w('dati')-.05,MG-.05,.22),40);chip('ilustrasyon ng kwento',W/2,1392,win(t,I2+.2,MG-.05,.2),28,'rgba(8,12,30,.72)','rgba(255,255,255,.35)')}
+ if(t>MG-.05&&t<CB-.05){big('1 KM LANG!',t,KM-.30,CB-.06,375,{sz:200});tag('INUMAN ES',CP.inuman,win(t,MG+.35,CB-.05,.2),.16,'antipolo');tag('CABADING ES',CP.cabading,win(t,KM+.05,CB-.05,.2),.16,'antipolo');const m=pr(YA.wp(...mid,.10));chip('~1 KM',m[0],m[1]+72,win(t,KM+.1,CB-.05,.2),44,'#e8202c','#ffffff')}
  if(t>AP-.1&&t<LA-.1){const m=FM[1].pos,[x,y]=m?pr(m):[540,1100];chip('PAMILYA CABADING',540,y-85,win(t,AP+.02,LA-.26,.2),40,'#7c0717','#ffe27a')}
  // counter
  const n=s?SC.indexOf(s)+1:0;if(n&&t<IK-.3){const k=back((t-s.t+.02)/.25);g.save();g.translate(900,168);g.scale(.85+.15*k,.85+.15*k);g.fillStyle='#e8202c';g.strokeStyle='#fff';g.lineWidth=5;rr(-88,-38,176,76,38);g.fill();g.stroke();g.fillStyle='#fff';g.font='400 46px Anton';g.textAlign='center';g.textBaseline='middle';g.fillText(`${n} / 10`,0,3);g.restore()}

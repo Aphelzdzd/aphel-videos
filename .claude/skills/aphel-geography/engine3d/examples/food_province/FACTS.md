@@ -1,4 +1,4 @@
-# Which food owns your province (rendered Dec 29, 2026; final check pending, video and sources not in the repository yet)
+# Which food owns your province (`ms51_food_province.mp4`, 39 s, made Dec 29, 2026)
 Own count, Overture Maps, Dec 2026: places with the word in the name, confidence .5 or more, not marked closed, one per about 100 m. Provinces from the skill's own outlines.
 - Lomi: 393 of 798 in Batangas (49 %)
 - Batchoy: 335 in all; Iloilo 88, Cebu 52, Negros Occidental 37

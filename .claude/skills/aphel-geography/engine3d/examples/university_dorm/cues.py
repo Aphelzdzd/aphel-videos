@@ -1,0 +1,18 @@
+BREATH=[w('DORM'),w('UST!'),w('shampoo!'),w('Salle!'),w('noodles'),w('Ateneo!'),w('late'),w('UP!',1),w('JEEP!'),w('Biyernes'),w('NANAY!')]
+#--
+add('stamp',.03,.5); add('pop',w('UST')-.02,.4); add('pop',w('La')-.02,.4); add('pop',w('Ateneo')-.02,.4); add('pop',w('UP!')-.02,.4); add('riser',w('sino')-.5,.22)
+add('whoosh_long',w('UST!')-.3,.45); add('stamp',w('UST!')-.05,.5)
+for i in range(16): add('pop',w('80')-.33+i*.08,.18)
+add('ding',w('paligid!'),.38); add('whoosh_fast',w('Pero')-.3,.4); add('grow',w('Pero')-.02,.35)
+for i in range(6): add('pop',w('anim')-.2+i*.07,.26)
+add('grow',w('iisa')-.1,.4); add('stamp',w('shampoo!')-.05,.5)
+add('whoosh_long',w('La',1)-.32,.44); add('stamp',w('La',1)-.05,.5); add('grow',w('Pataas')+.1,.45); add('whoosh_fast',w('Ganda')-.6,.35); add('ding',w('view')-.05,.35); add('pop',w('noodles')-.12,.45); add('stamp',w('noodles')-.03,.45)
+add('whoosh_long',w('Ateneo!')-.32,.44); add('stamp',w('Ateneo!')-.05,.5); add('pop',w('loob')+.2,.35); add('pop',w('Ilang')-.05,.35)
+for i in range(7): add('pop',w('Ilang')+.15+i*.24,.15)
+add('stamp',w('late')-.1,.5)
+add('whoosh_long',w('UP!',1)-.32,.44); add('stamp',w('UP!',1)-.05,.5); add('ding',w('May'),.32); add('grow',w('laki')-.25,.35); add('whoosh_fast',w('sasakay')-.4,.4); add('pop',w('sasakay')-.2,.35); add('stamp',w('JEEP!')-.2,.5)
+add('whoosh_long',w('Pero',1)+.05,.42); add('ding',w('Biyernes')-.1,.4)
+for i in range(4): add('pop',w('pare-pareho')-.08+i*.08,.3); add('pop',w('Bitbit')-.1+i*.08,.25)
+add('stamp',w('labada')-.05,.4); add('whoosh_long',w('pauwi')-.35,.45); add('ding',w('probinsya!')+.25,.35)
+add('whoosh_long',w('Kaya')-.3,.42); add('riser',w('NANAY!')-.95,.28); add('pop',w('luto')-.15,.35); add('boom',w('NANAY!')+.02,.45); add('stamp',w('NANAY!')-.05,.5); add('ding',w('NANAY!')+.25,.42)
+add('whoosh_fast',w('Ikaw')-.12,.42); add('pop',w('dorm',2)-.04,.42); add('pop',w('condo')-.04,.42); add('pop',w('uwian?')-.04,.42); add('ding',w('uwian?')+.55,.4)

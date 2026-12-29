@@ -120,7 +120,8 @@ where an introvert should live ("in this town everybody goes out partying except
 land that did not exist in 2016 ("2026 is the new 2016"; our satellite map is from 2016).
 **The five trend ideas above were REFUSED the same day.** For TikTok the owner wants the shape of the Pop Up bar, Aurum and review center videos: **one real, named place where students go**, one habit per school,
 a Juan story, a turn on the map, and a question; best when viewers' comments asked for it. Without alcohol (`TIKTOK_RULES.md`).
-**5 student places (offered Dec 29; not made yet):** Hepa Lane against Fusion Alley (viewers named Hepa Lane; R. Papa St. near FEU, vendors cleared in 2017, Philstar; Fusion Alley on I. Delos Reyes St. near UST, open as of Aug 2026, The Flame, with noise and waste complaints);
+**Fusion Alley MADE Dec 29 (`ms48_fusion_alley.mp4`, TikTok): three vlogger types, honest food reviews, "hindi lahat masarap".**
+**5 student places (offered Dec 29; only Fusion Alley made):** Hepa Lane against Fusion Alley (viewers named Hepa Lane; R. Papa St. near FEU, vendors cleared in 2017, Philstar; Fusion Alley on I. Delos Reyes St. near UST, open as of Aug 2026, The Flame, with noise and waste complaints);
 Cubao Expo was the Marikina Shoe Expo; UP Town Center stands where the UP Integrated School was; Maginhawa, a residential street that became a food street; 24-hour study cafes around UST (check hours).
 Most-liked comments under the U-Belt video are jokes about school ID lanyards: use them.
 Add each new topic here on the day it is made or refused.

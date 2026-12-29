@@ -34,6 +34,7 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `farthest_from_ex` | distance runs on the wide map, country coloured into zones, range circle |
 | `nasaan_c1_c4` | real city roads drawn on their true line (`rings.py`), cars on them, road signs as a scoreboard, a gap with barriers, a walking spider |
 | `aurum_bar` | gold club, woman turning into a ghost, 30-day counter, one sign dropping inside another on the map, DJ, ticket. Needs `student_bar/toon.js`; map part + people part joined by `join.py` |
+| `fusion_alley` | food street: stalls popping up along a real street at 4 PM with bulbs and a crowd, night alley backdrop (`alley.html`), nine foods (`foods.js`), three vloggers with cap, shades that slide, headset, ring lights, shopping bags, take counter, price tags. Its `city.js` hides houses along a line (`cx`-`cy`) instead of two circles. Needs `street.py` centred on the street; map part + people part joined by `join.py` |
 | `mrt_philippines` | route that grows over land, 3D train on it, train in a tunnel under the sea floor, crowd in a line |
 | `reef_beach` | underwater reef with living polyps, coral breaking into sand, real satellite beach colours, volcano to coast. `patches.py` needs scipy |
 | `phantom_island` | old paper map that unrolls over the globe, year timeline, eraser, floating island with hills, cutaway of the real trench. Run its `antique.py` after `prep.py` (needs scipy) |

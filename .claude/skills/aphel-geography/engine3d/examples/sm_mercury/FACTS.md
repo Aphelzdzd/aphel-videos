@@ -1,4 +1,4 @@
-# Why is there no Mercury Drug in SM malls? (script and video approved Dec 29, 2026; voice not made yet)
+# Why is there no Mercury Drug in SM malls? (script and video approved Dec 29, 2026; voice made Dec 29, one take, James)
 The three Philstar pages (2002 column, Watson 2002, December 2026 numbers) were opened and read on Dec 29, 2026. The other rows are search excerpts.
 | Fact | Source |
 |---|---|

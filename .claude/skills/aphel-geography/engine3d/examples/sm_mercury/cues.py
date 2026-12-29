@@ -3,7 +3,7 @@ BREATH=[w('SHOEMART!'),w('91'),w('WALANG'),w('patunay!'),w('UPA!'),w('Kasosyo'),
 add('stamp',.03,.5); add('stamp',w('SHOEMART!')-.04,.6); add('ding',w('SHOEMART!')+.15,.4)
 add('whoosh_long',w('SHOEMART!')+.35,.4); add('grow',w('Isang')-.25,.4); add('pop',w('sapatos')-.05,.4); add('stamp',w('1958!')-.05,.55)
 add('whoosh_long',w('Ngayon')-.3,.45)
-for i in range(16): add('pop',w('Ngayon')+.55+i*.055,.20)
+for i in range(16): add('pop',w('Ngayon')+.38+i*.05,.20)
 add('stamp',w('91')-.1,.5); add('ding',w('mall')+.1,.4)
 add('whoosh_long',w('Pero',0)-.32,.42); add('boom',w('WALANG')+.02,.5); add('stamp',w('Mercury')-.05,.5); add('glitch',w('Mercury')+.12,.35); add('stamp',w('SM?!')-.05,.45)
 add('whoosh_long',w('May')-.3,.42); add('pop',w('alamat')-.05,.45); add('stamp',w('pinaalis')-.05,.5); add('whoosh_fast',w('pinaalis')+.15,.4); add('pop',w('Henry')-.05,.35)

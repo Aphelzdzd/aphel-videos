@@ -1,4 +1,4 @@
-# Study cafe near UST (MADE Dec 29, 2026: `ms50_study_cafe.mp4`, not posted yet)
+# Study cafe near UST (MADE Dec 29, 2026: `ms50_study_cafe.mp4`, TikTok Dec 29)
 Owner's flow: hook, pins of cafes popular with students, Juan says he will study but is holding hands (Juan and the UST girl), background, why students like it, fun fact, closing question.
 - **213 cafes within 1 km of UST:** own count, Overture Maps, Dec 2026 (some may be closed or missing). Script says "mahigit dalawandaan"
 - **Pins:** Coffeepages P. Noval 14.60884, 120.98724; Springboard Cafe 14.60608, 120.98869; Midnight Coffee 14.60779, 120.9873; Coffee Project Espana 14.60614, 120.98909; Yeoubi Cafe 14.61142, 120.98785. Named as student spots in Vista Residences blog, corner.inc, TikTok posts. Not a ranking

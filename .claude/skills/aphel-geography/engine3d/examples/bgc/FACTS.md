@@ -1,4 +1,4 @@
-# BGC, "Lugar ng mayayaman" (MADE Dec 29, 2026: `ms52_bgc_mayayaman.mp4`, not posted yet)
+# BGC, "Lugar ng mayayaman" (MADE Dec 29, 2026: `ms52_bgc_mayayaman.mp4`, TikTok Dec 29, Facebook planned Dec 30)
 Owner's flow: hook + pin on the map, three kinds of people in their own frame (RK, Nepo Baby, Sir), background of the place, fun facts, closing question.
 - **Three people are invented.** Sir is never called corrupt, has no name or position and looks like nobody real; no joke about his size. No real brands on the bags
 - **Army camp before:** Fort McKinley, later Fort Bonifacio. https://en.wikipedia.org/wiki/Fort_Bonifacio

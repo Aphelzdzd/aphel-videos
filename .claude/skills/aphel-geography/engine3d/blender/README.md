@@ -8,3 +8,11 @@ Owner's order (Dec 30, 2026): when a video shows a street, build it in Blender s
 5. The story loads `out/<street>_<group>.bin/.jpg` as plain pictures (see `strip()` in `../examples/sidewalk/story.js`), scale `RM=.0015` km per metre, along the real road. Things that move (jeep, bus, falling column) are their own group.
 
 Rules: made-up shop names only, no real brands or plate numbers; write "ilustrasyon" on the picture. A real place gets its real map around it, but the street itself is not an exact copy: say so.
+
+## Juan, version 2 (real walking figure)
+Owner's order (Dec 30, 2026): Juan must look presentable and his moves must be realistic.
+- `juan.py`: one soft 3D figure (salakot, red polo, blue shorts, watch, white shoes, bayong). `Juan()` builds him, `pose({...})` bends him: hips, back, head, hands to a point in the world, feet on the ground.
+- `act.py <street> <outdir> 0 87 1 720 4`: he walks up, avoids the obstacle and walks on. `Path` lays the footprints once, so no foot slides. Moves so far: turn sideways with the bag held high (`cebu`), duck (`baclaran`), lean round the post (`espana`), side steps with the back to the wall (`edsa`), stop and scratch the head (`ortigas`).
+- The street is rendered once (`bg.png`); each frame renders only the box around Juan and his shadow. `put.py` joins them with a soft edge and a slow push-in. About 10 minutes for 435 frames at 720 px wide on 4 cores.
+- Newer streets: `cebu.py`, `baclaran.py`, `edsa.py` (shared pieces in `street2.py`). `still.py <street> out.png` makes one picture.
+- He stays on the sidewalk in every move; he never steps down to the road.

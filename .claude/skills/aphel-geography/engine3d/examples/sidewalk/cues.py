@@ -1,0 +1,15 @@
+BREATH=[0.05]+[w('Level'),w('Final'),w('haligi!'),w('escalator!'),w('Ikaw,')]
+#--
+add('boom',.02,.45); add('stamp',.05,.5); add('ding',.30,.25); add('pop',1.9,.3)
+add('whoosh_fast',w('Dapat,')-.42,.4); add('grow',w('Dapat,')-.05,.35); add('ding',w('1.20')-.05,.4); add('pop',w('metro'),.35)
+add('whoosh_long',w('Level')-.35,.45); add('stamp',w('Level')-.05,.45); add('stamp',w('España!')-.08,.5); add('whoosh_long',w('España!')+.62,.4)
+for i in range(3): add('stamp',w('poste!')-.12+i*.15,.36)
+add('pop',w('motor!')-.15,.45); add('pop',w('motor!')-.03,.4); add('pop',w('motor!')+.2,.35); add('whoosh_fast',w('Tagilid')-.3,.38); add('grow',w('Tagilid')-.1,.4)
+add('whoosh_long',w('Final')-.4,.45); add('riser',w('Final')-.2,.25); add('stamp',w('Final')-.05,.5); add('stamp',w('Ortigas')-.08,.45); add('whoosh_long',w('haligi!')-.85,.42)
+add('boom',w('haligi!')+.01,.42)
+for i in (.16,.32): add('stamp',w('haligi!')+i,.42)
+add('riser',w('escalator!')-.75,.25); add('boom',w('escalator!')+.01,.5); add('stamp',w('escalator!')+.01,.5); add('whoosh_fast',w('Isa-isa')-.25,.35)
+for i in range(6): add('pop',w('Isa-isa')+i*.24,.24)
+add('whoosh_long',w('Ikaw,')-.45,.45); add('ding',w('Ikaw,')+.35,.35)
+for i in range(7): add('pop',w('saan')+.05+i*.13,.28)
+add('stamp',w('pinakamahirap')-.02,.45); add('ding',w('lakaran?')+.45,.4)

@@ -127,3 +127,5 @@ Known limits: heights are exaggerated (land x6, sea x2.2) for looks, so never re
 Outlines of tiny islands are simplified; pin them by coordinates.
 
 `python3 seafix.py . C N Q` (from the project folder) gives the close-up patches N and Q the sea of the wide patch C, so no square shows. Run once, after `prep.py`.
+
+**Street scenes:** build the street in Blender (`blender/README.md`, example `examples/sidewalk/`) and stand it on the 3D map.

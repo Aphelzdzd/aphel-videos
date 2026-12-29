@@ -16,3 +16,9 @@ Owner's order (Dec 30, 2026): Juan must look presentable and his moves must be r
 - The street is rendered once (`bg.png`); each frame renders only the box around Juan and his shadow. `put.py` joins them with a soft edge and a slow push-in. About 10 minutes for 435 frames at 720 px wide on 4 cores.
 - Newer streets: `cebu.py`, `baclaran.py`, `edsa.py` (shared pieces in `street2.py`). `still.py <street> out.png` makes one picture.
 - He stays on the sidewalk in every move; he never steps down to the road.
+
+## A whole video from these pieces (sidewalk Top 5, Dec 30, 2026)
+- `ph_map.py` draws the whole Philippines from above. `intro.py` is Juan alone on a clear background, for the opening.
+- `fly.py <city> <outdir> 30 540 4`: the real city (every building footprint) in Blender light; the camera drops to the named road, painted yellow, with a red pin. It reads `<city>_cv.bin`, `_cc.bin`, `_ct.jpg`, `_city.json` made by the city builder; set `CITY_DATA`.
+- `why.py`: reason, count, solution and question on one small street that changes in front of Juan.
+- `full.py` joins all of it with titles and captions, `sfx.py` makes music and effects. Send this version without the voice first, so the owner can correct it before any credits are used.

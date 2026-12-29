@@ -1,5 +1,5 @@
-# Why is there no Mercury Drug in SM malls? (RESEARCH AND SCRIPT ONLY, not approved, no voice yet)
-Read as search excerpts; the full pages could not be opened from this session. Open the Philstar column before the voice is made.
+# Why is there no Mercury Drug in SM malls? (script and video approved Dec 29, 2026; voice not made yet)
+The three Philstar pages (2002 column, Watson 2002, December 2026 numbers) were opened and read on Dec 29, 2026. The other rows are search excerpts.
 | Fact | Source |
 |---|---|
 | SM = Shoemart, opened 1958 on Carriedo Street, Quiapo; first supermall SM City North EDSA, 1985 | https://en.wikipedia.org/wiki/SM_Quiapo , https://en.wikipedia.org/wiki/SM_Prime |
@@ -14,3 +14,6 @@ Read as search excerpts; the full pages could not be opened from this session. O
 Careful: 3.8 million are visits, one person can count more than once. Only SM's side is on record; Mercury Drug's side was not found.
 No Mercury Drug inside an SM mall was found, but no official list was checked: say so in the caption ("kung may alam kang meron, sabihin mo").
 No prices, promos or "punta na kayo". `tiktok_check.py` flags the word "drug" (brand name).
+
+Her exact words: "The only reason why there is no Mercury Drug in the SM malls is that we could not agree on the rental rates in the malls."
+Pins: 91 names in `malls.py` (75 / 8 / 8, same as SM Prime), checked against open map data; good for a country map, not for directions.

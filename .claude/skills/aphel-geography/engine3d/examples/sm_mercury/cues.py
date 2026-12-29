@@ -1,0 +1,17 @@
+BREATH=[w('SHOEMART!'),w('91'),w('WALANG'),w('patunay!'),w('UPA!'),w('Kasosyo'),w('3.8'),w('AIRCON!')]
+#--
+add('stamp',.03,.5); add('stamp',w('SHOEMART!')-.04,.6); add('ding',w('SHOEMART!')+.15,.4)
+add('whoosh_long',w('SHOEMART!')+.35,.4); add('grow',w('Isang')-.25,.4); add('pop',w('sapatos')-.05,.4); add('stamp',w('1958!')-.05,.55)
+add('whoosh_long',w('Ngayon')-.3,.45)
+for i in range(16): add('pop',w('Ngayon')+.55+i*.055,.20)
+add('stamp',w('91')-.1,.5); add('ding',w('mall')+.1,.4)
+add('whoosh_long',w('Pero',0)-.32,.42); add('boom',w('WALANG')+.02,.5); add('stamp',w('Mercury')-.05,.5); add('glitch',w('Mercury')+.12,.35); add('stamp',w('SM?!')-.05,.45)
+add('whoosh_long',w('May')-.3,.42); add('pop',w('alamat')-.05,.45); add('stamp',w('pinaalis')-.05,.5); add('whoosh_fast',w('pinaalis')+.15,.4); add('pop',w('Henry')-.05,.35)
+add('stamp',w('patunay!')-.05,.6)
+add('whoosh_long',w('Sabi')-.28,.4); add('pop',w('magkaibigan')-.1,.45); add('ding',w('magkaibigan')+.15,.42)
+add('whoosh_fast',w('Hindi')-.08,.4); add('boom',w('UPA!'),.5); add('stamp',w('UPA!')-.05,.55)
+add('ding',w('Fun')-.02,.5); add('grow',w('Watsons')-.12,.45); add('stamp',w('Kasosyo')-.05,.55); add('ding',w('Kasosyo')+.18,.4)
+add('whoosh_fast',w('Pero',2)-.12,.4); add('riser',w('3.8')-.9,.25); add('stamp',w('3.8')-.08,.55); add('ding',w('bisita'),.4)
+add('whoosh_long',w('Mas')-.22,.42); add('pop',w('marami')-.05,.4); add('stamp',w('taga-Quezon')-.1,.5)
+add('whoosh_long',w('Kasi')-.28,.4); add('pop',w('passport')-.08,.5); add('pop',w('lisensya')-.08,.5); add('shrink',w('libreng')-.1,.35); add('stamp',w('AIRCON!')-.05,.55); add('ding',w('AIRCON!')+.1,.4)
+add('whoosh_long',w('Ikaw')-.34,.45); add('stamp',w('anong')-.05,.45); add('stamp',w('pinakamalapit')-.05,.45); add('ding',w('inyo?')+.25,.45)

@@ -1,0 +1,22 @@
+BREATH=[w('PANGIT!'),w('KILIKILI!'),w('SAKSAK!'),w('MATABA!'),w('PAA!'),w('HITA'),w('Ikaw')]
+#--
+add('stamp',.03,.5); add('whoosh_long',2.5,.5)
+for i in range(5): add('pop',.22+i*.13,.35)
+def flight(t): add('whoosh_long',t,.42)
+def brgy(t,b=0):
+    add('stamp',t-.05,.55); add('ding',t+.18,.42)
+    for i in range(7): add('pop',t+.02+i*.06,.22)
+    if b: add('boom',t,.5)
+add('pop',w('Taga-saan')-.05,.45); brgy(w('PANGIT!'),1); add('whoosh_fast',w('Galing')-.12,.45); add('stamp',w('“pangi”')-.05,.45); add('stamp',w('hindi',1)-.05,.5); add('pop',w('daan')-.1,.4); add('pop',w('sapa!')-.05,.45)
+flight(w('Sa',2)-.3); brgy(w('KILIKILI!')); add('pop',w('KILIKILI!')+.28,.5)
+add('grow',w('Puno')-.05,.5); add('stamp',w('Puno')-.04,.5); add('ding',w('pahingahan')-.02,.4)
+for i in range(3): add('pop',w('pahingahan')-.3+i*.16,.4)
+flight(w('Sa',3)-.3); brgy(w('SAKSAK!'),0); add('pop',w('Kalma!')-.03,.5)
+add('grow',w('Palma')-.05,.5); add('stamp',w('Palma')-.04,.5); add('pop',w('pambubong')-.45,.45); add('stamp',w('pambubong')+.28,.5)
+flight(w('Sa',4)-.28); brgy(w('MATABA!')); add('pop',w('Hindi')-.02,.45)
+add('whoosh_fast',w('ISDA')-.24,.6); add('stamp',w('ISDA')-.05,.5); add('ding',w('nila!'),.4)
+flight(w('At')-.24); add('riser',w('PAA!')-1.0,.28); brgy(w('PAA!'),1); add('whoosh_fast',w('Tinanong')-.08,.4); add('stamp',w('gaano')-.05,.4); add('stamp',w('hanggang')-.04,.5)
+add('whoosh_fast',w('Sa',5)-.12,.45); add('stamp',w('HITA')-.05,.55); add('ding',w('HITA')+.12,.5)
+add('whoosh_long',w('Ikaw')-.34,.5); add('stamp',w('Ikaw')-.03,.5)
+for i in range(5): add('pop',w('Ikaw')+.30+i*.09,.38)
+add('stamp',w('May')-.03,.45); add('ding',w('inyo?')+.40,.5)

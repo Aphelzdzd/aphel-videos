@@ -1,4 +1,4 @@
-# Why do these barangays have funny names? (RESEARCH ONLY, not approved, no voice yet)
+# Why do these barangays have funny names? 
 Main source: "Historical Data" papers, reports by public school teachers (early 1950s), National Library of the Philippines scans.
 They record what the old people said, so say "daw" / "ayon sa lumang tala", never as proven history.
 
@@ -16,7 +16,7 @@ No record found: Ano (San Carlos, Pangasinan; only a light Spot.ph story about t
 Hindi and Ano are already in `school_names`. Facebook only (Masuso).
 
 ## Second list (owner, Dec 29: keep Pangit, change the rest to weirder names)
-Chosen: Pangit + Kilikili, Saksak, Mataba, Dila.
+Made (`ms54_barangay_names.mp4`): Pangit + Kilikili, Saksak, Mataba, Paa. Dila was approved first, but the real terrain shows many narrow ridges and no clear tongue shape, so the spare Paa took its place.
 | Barangay | What the paper says | Scan |
 |---|---|---|
 | Kilikili, Calbayog, Samar | A tree called kilikili, resting point of travelers because drinking water was near | https://nlpdl.nlp.gov.ph/HD01/p42/cmd42/cmd4/b20/jpg/1.jpg |
@@ -28,3 +28,13 @@ Spare: Paa, Hilongos, Leyte (river as deep as the "paa") https://nlpdl.nlp.gov.p
 Pisipis, Lopez, Quezon (ipis ate the food) https://nlpdl.nlp.gov.ph/HD01/p39/cm17/b46/jpg/1.jpg; Walay, Padre Burgos, Quezon (from "hiwalay") https://nlpdl.nlp.gov.ph/HD01/p39/cm24/b11/jpg/1.jpg;
 Manoc-manoc, Malay (Boracay), a rock like a chicken https://nlpdl.nlp.gov.ph/HD01/p14/m18/b6/jpg/1.jpg; Magsusunog, Pamplona, Negros Oriental (yearly cogon fires) https://nlpdl.nlp.gov.ph/HD01/p31/cmd4/b4/jpg/1.jpg;
 Nagpatayan, Banna, Ilocos Norte (killings; too dark for the main list) https://nlpdl.nlp.gov.ph/HD01/p19/cm3/b11/jpg/1.jpg.
+
+## Used for Paa
+The paper says a stranger crossed the river and the people asked how deep it was; the answer was "lap-deep", "Taga Paa". The barrio dates from 1895. In Cebuano *paa* is the thigh
+(https://en.wiktionary.org/wiki/paa; Wolff 1972 in https://acd.clld.org/cognatesets/30397). PhilAtlas spells it Pa-a: https://www.philatlas.com/visayas/r08/leyte/hilongos/pa-a.html.
+The video leaves out who the stranger was. A big river really passes beside the village on the map.
+
+## Positions (PhilAtlas; Pa-a from Overture)
+Pangit 15.7291, 120.8259; Kilikili 12.1217, 124.5725; Saksak 10.1723, 123.5772 (barangay hall 10.17528, 123.57541); Mataba 12.5396, 123.2468; Pa-a 10.4139, 124.7774.
+The coloured houses are those about 170-200 m around the village centre. This is not the official boundary. The two paths at Pangit are an illustration of the story; the creek is real.
+Facebook only: `tiktok_check.py` flags "pangit" (a place name here).

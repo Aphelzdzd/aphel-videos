@@ -1,4 +1,4 @@
-# Top 5 made-in-the-Philippines brands (RESEARCH AND SCRIPT ONLY, waiting for the owner's yes, no voice yet)
+# Top 5 made-in-the-Philippines brands
 The order is our own pick, not an official ranking: say so in the caption. "Read" = the page itself was opened on Dec 29, 2026; the rest are search excerpts.
 | Fact | Source |
 |---|---|
@@ -14,3 +14,6 @@ The order is our own pick, not an official ranking: say so in the caption. "Read
 | Bench: Ben Chan, 1987. Mang Inasal: Edgar Sia II, Iloilo City, 2003 (now under Jollibee). Goldilocks: the Leelin sisters and family | https://en.wikipedia.org/wiki/Mang_Inasal , https://en.wikipedia.org/wiki/Goldilocks_Bakeshop |
 
 Not used, not sure: Penshoppe founder, Goldilocks opening year, "biggest snack brand", smuggled soy food (called a legend by one source).
+
+Branch bars in the video (both mid-2025): Jollibee 1,293 (Wikipedia list, May 2025), McDonald's 800th store (Preprints.org, 202611.1773).
+Dots on the map: Overture Maps places, December 2026, one dot per place, so fewer than the real number of Potato Corner stores.

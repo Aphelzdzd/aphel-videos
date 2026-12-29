@@ -22,6 +22,8 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 5. `bash sheet.sh 0,1.8,3 5,7,9`, look, fix, look again. Then `bash render.sh`, then `bash check.sh` and look at
    `final.jpg`. One render at a time. Globe scenes: about 5-8 minutes for 33 s.
 
+**Never let the 10 m satellite photo fill a close view (owner's order, Dec 30, 2026: it looks blurry).** Run `flat.py <name> <folder with building, segment, water, land_use parquet> <west> <south> <east> <north> <height px>` for the area around every 3D city and use that picture instead of an `L_` photo. In `data/meta.json` list the bigger map before the smaller one, name each one under its parent in `cfg.nest`, and flatten the relief of the map below it near the edges.
+
 ## Examples (`examples/`)
 | Name | Use it for |
 |---|---|

@@ -14,3 +14,5 @@ Version 2 (Dec 30, 2026): the owner asked for only the top universities and the 
 
 ## Build notes
 `cam(t)` in the story (free close-up camera, called after the map camera) is in the engine now. Order: getall.sh with places.json, `prep_city.py <ust|dlsu|admu|upd>` (four at once), `patches.py`, `geo15.py`, `mix.py`, `render.sh`.
+
+**Version 2 (owner: "medyo nagba-blur"):** the satellite photo (10 m per pixel) looked blurry around the 3D city in close views, and the square edge of the city showed. Fix: `flat.py` draws a sharp map of real streets, houses and water for the whole metro (M3 2.2 m per pixel, M5 5 m per pixel for the wider area, M4 the home province); the 3D cities stand directly on it, no `L_` photos. The UP city now covers the whole campus. Put a clean lawn (`yard`) under models, because street shadows look blurry there.

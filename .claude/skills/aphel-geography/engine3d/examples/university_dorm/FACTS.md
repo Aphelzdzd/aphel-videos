@@ -1,13 +1,10 @@
-# Facts: every university on one line, and the dorm nearest to all
-Script stage (Dec 30, 2026). No voice, no video yet.
+# Facts: dorm battle, UST, La Salle, Ateneo and UP
+Version 2 (Dec 30, 2026): the owner asked for only the top universities and the dorm as the focus. Script stage: no voice, no video yet.
 
-- **List:** Wikipedia, "List of colleges and universities in Metro Manila" (read Dec 30, 2026; the page calls itself partial). Every name on it that
-  is a university is in ours: 22 with a campus in the City of Manila, 24 more elsewhere in Metro Manila, 46 in all. Main campus once; branches not counted.
-  Order on the line: DLSU, PWU, PCU, St. Paul, UP Manila, Adamson, TUP, PNU, PLM, LPU, Mapua, UdM, FEATI, FEU, UST, NU, University of Manila, UE, CEU, San Beda, Arellano, PUP.
-  Before drawing: fix UM / UE / CEU order with the final points, then use the drawn order in the voice and the picture.
-- Left out: colleges (Letran, Benilde, Miriam...). Perpetual Help College of Manila (Sampaloc) belongs to a university system but its map name says college.
-- **Line:** about 12 km (11.7) for the 22; about 99 km for the 46. Straight lines, own route (nearest neighbour and 2-opt), not a road trip.
-- **Nearest to all 46:** the point with the smallest average straight-line distance is 14.5997, 120.9942, by Mendiola in U-Belt; average 5.6 km. For the 22 alone it is near SM Manila: so always say Metro Manila here.
-- **Dorms:** 94 places named dorm, boarding house or bedspace within 1 km of 14.6040, 120.9900 (Overture Maps, Dec 2026, own count; some may be closed or missing). Never name one.
-- "Anim sa kwarto": six-bed rooms exist in rental listings; the shampoo is a joke. Juan and the roommates are invented.
-- MLQU: 790 EDSA, South Triangle, Quezon City since 2016 (Wikipedia, Philstar 2016).
+- **Why these four:** called the "Big Four" (Wikipedia, Metro Manila). Say it is that nickname, not our own ranking.
+- **UST:** 85 places named dorm, boarding house or bedspace within 1 km (Overture Maps, Dec 2026, own count). Six-bed rooms exist in listings; the shampoo is a joke.
+- **La Salle:** about 160 places with condo, tower or residences in the name within 1 km, 41 dorms without the seamen's ones (same count; includes offices and rentals, so say "ang daming condo", never the number).
+- **Ateneo:** Cervini, Eliazo, University Dormitory North and South, International Residence Hall, all on campus (Wikipedia; Ateneo University Residence Halls). Four to a room in 2023.
+- **UP Diliman:** residence halls on campus; 493 ha; the only university in Metro Manila with its own jeepney routes, Ikot and Toki (Wikipedia).
+- **Friday trip home:** illustration. Draw only a few sample provinces. Nobody "wins": the joke answer is Nanay's cooking.
+- Jokes are about dorm life, never about the students of one school. Do not name or show a real private dorm or condo.

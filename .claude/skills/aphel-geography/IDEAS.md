@@ -154,6 +154,7 @@ then 24 more in Metro Manila (46 in all, about 98 km), then the spot nearest to 
 City of Manila: DLSU, PWU, PCU, St. Paul, UP Manila, Adamson, TUP, PNU, PLM, LPU, Mapua, UdM, FEATI, FEU, UST, NU, University of Manila, UE, CEU, San Beda, Arellano, PUP.
 Rest: UP Diliman, Ateneo, Trinity, New Era, St. Paul QC, MLQU, QCU, AMA, MCU, UCC, DLS Araneta, City of Malabon, OLFU, PLV, PLMar, UA&P, PLP, JRU, RTU, UMak, City University of Pasay, TCU, Perpetual DALTA, PLMun.
 List checked against the Wikipedia page on Dec 30 (a partial list): all 46 match and none is missing. The official CHED list was NOT read (its PDF link on chedro-ncr.com redirects to an unrelated site: do not open). Script: `engine3d/examples/university_dorm`. Colleges (Letran, Benilde, Miriam, San Sebastian...) are left out on purpose.
+**Changed by the owner the same day:** only the top universities (UST, La Salle, Ateneo, UP) and the dorm as the focus. New script in the same folder; the 46-school version is kept there as v1.
 **Read from TikTok numbers and comments Dec 30:** the leaders are named places everyone has been to, with one hidden fact the map can show. Viewers finish these far more often than hangout stories led by characters (bar, cafe, samgyupan).
 The student bar is the exception: it travelled by shares, but it is on the red list. The newest hangout posts were only hours old: check them again after 48 h.
 Add each new topic here on the day it is made or refused.

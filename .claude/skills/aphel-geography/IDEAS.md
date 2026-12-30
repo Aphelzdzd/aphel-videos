@@ -289,6 +289,15 @@ Dito Street 107 m and Doon Street 101 m, 30 m apart, both start at M. Delos Reye
 Spare with a clear theme: Village East, Cainta, streets named after cars (BMW, Ferrari, Pajero, Corolla).
 **Owner refused that table (too explained, not funny) and sent the page's own ms53 school names reel as the model: "parang ganto lang".** So: `engine3d/examples/school_names` format, ten names, a short joking talk where the street name IS the answer, a 1/10 counter, one short "pala" fact only where it is funny, about 45 s, no origin lectures. Offered order: Teka (Makati, among tree-named streets such as Yakal, Kamagong, Dungon), Walang Walang, Paramdam, then a quick three (Pakiusap, Manahimik, Biglang Liko), Cheese Whiz, and the owner's top 3 last: Tsismosa, Dito and Doon, Batugan.
 
+**MADE Dec 30, 2026 (not posted, waiting for the owner): ms69 ten street names that sound like a joke** (`ms69_kalye_names.mp4`, `engine3d/examples/street_names`).
+**10 for PUP students (offered Dec 30, 2026; ideas only, nothing chosen; mostly search summaries, one blog and Wikipedia, so read the sources before a script; counts are ours, names in Overture 2026-12-16.0 from the campus centre):**
+(P1) the PUP main building is shaped like a three-bladed propeller from above and was first meant to be a tenement (Urban Roamer; PUP page by search summary: housing or military tenement, sources differ; a nine-storey replacement was announced in 2022);
+(P2) the Mabini house moved three times and ended inside the campus (Nagtahan, 1930s next door, 1960 across the Pasig, PUP in 2008 to 2010 by source); (P3) one PUP unit was 12 pesos since 1979, one jeep ride is 14 since Sep 28, 2026 (tuition free by law since 2017; student fare is lower: say regular fare);
+(P4) PUP started near U-Belt (Lepanto, now S.H. Loyola Street) and moved to Santa Mesa between about 1968 and 1971 (dates differ); (P5) the PNR stop beside PUP closed and is being torn down for the NSCR: what is left, LRT-2 Pureza about 0.7 km straight line, and the river ferry (check if it runs);
+(P6) thesis season: 18 print and bookbinding shops within 500 m, 53 within 1 km; (P7) what 100 pesos buys around Teresa Street (prices not checked); (P8) if every PUP student came on the same day: about 107,000 (Inquirer) against 55,000 seats of the Philippine Arena;
+(P9) a war started about 1.5 km from the campus, 1899 (San Juan Bridge or Sociego Street: historians differ; respectful); (P10) "Iskolar ka ng PUP, pero saang PUP?": 20+ campuses, the farthest from Santa Mesa.
+Already offered before, so only with a new angle: PUP students against a whole town, PUP and its train stop, old names of PUP.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

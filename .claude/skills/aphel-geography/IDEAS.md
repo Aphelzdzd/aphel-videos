@@ -184,6 +184,11 @@ The three lists above got the answer "relatable for students and Gen Z": **pure 
 **13 for Gen Z on TikTok (offered Dec 30, 2026, fourth batch):** the streets of Sampaloc named after the Noli and Fili (measured in Overture Maps: Ibarra crosses Maria Clara and also crosses Simoun, who is the same man; Sisa and Basilio both have streets, no Crispin Street found there);
 Maginhawa and its neighbours, dozens of streets that begin with "Ma-" (Malihim, Mapang-akit, Mayaman, Maalalahanin); your friends as volcanoes (Pinatubo quiet for about 500 years; calm tone, no jokes about victims); the parcel that goes to Laguna first (Shopee's SPX hub in Calamba);
 barkada trips that never happen; the solar system in Bel-Air, Makati; where BINI members come from (three not confirmed; no real faces); going home after a concert; drawing with a run (GPS art); one LRT-1 station, one food; first hike; ukay map; how to say "gala" in every language.
+(Read the WHOLE of section 1 before offering: on Dec 30 about ten ideas in these batches repeated older entries, such as Espana, one train all schools, city border, barkada trip.)
+**12 more for Gen Z (offered Dec 30, 2026, fifth batch):** Barangay Sawi is in Boac, Marinduque, the heart-shaped island (PhilAtlas, Wikipedia), told as a love story through real place names (Tagpuan, Pag-ibig, Bitin, Sawi);
+the banknotes as a tour, P20 to P1,000 = P1,870 and about 1,770 km in straight lines (own measure; draw no real banknote; old and polymer designs differ); a street with your name, viewers comment theirs;
+a 5 km dating radius in Manila and in Batanes (adults only); the University Series novels on the real campuses (titles only); the route of the Bapor Tabo; AP places you memorised but cannot find; final boss of commuting (Recto to Doroteo Jose);
+can you read a jeep signboard; where your high school class is now; the accents of your classmates (kind); the lagusnilad under Manila City Hall.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

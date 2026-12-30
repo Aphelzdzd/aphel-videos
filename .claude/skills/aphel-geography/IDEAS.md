@@ -180,6 +180,10 @@ why Luzon's east coast has almost no big city; farthest from the sea, about 100 
 Caloocan is in two pieces; a barangay with more people than some provinces (Bagong Silang, 261,729 in 2020; split into six in 2024); Davao City against Metro Manila; Pateros against NAIA; Cotabato City is not in Cotabato;
 Cebu City and Baguio do not vote for governor (neutral, no names); Masbate, Luzon or Visayas; which region is Palawan in; one island, four provinces (Panay); two islands almost touching (San Juanico);
 Mount Arayat alone on the plain; Baguio cold, La Union hot; why the windmills are in Bangui; why so many towns are saints; what your province's shape looks like.
+The three lists above got the answer "relatable for students and Gen Z": **pure map trivia (capitals, regions, borders) is for Facebook, not for TikTok.** A TikTok idea needs both: a thing Gen Z does, jokes about or studied, AND a fact the Philippine map shows.
+**13 for Gen Z on TikTok (offered Dec 30, 2026, fourth batch):** the streets of Sampaloc named after the Noli and Fili (measured in Overture Maps: Ibarra crosses Maria Clara and also crosses Simoun, who is the same man; Sisa and Basilio both have streets, no Crispin Street found there);
+Maginhawa and its neighbours, dozens of streets that begin with "Ma-" (Malihim, Mapang-akit, Mayaman, Maalalahanin); your friends as volcanoes (Pinatubo quiet for about 500 years; calm tone, no jokes about victims); the parcel that goes to Laguna first (Shopee's SPX hub in Calamba);
+barkada trips that never happen; the solar system in Bel-Air, Makati; where BINI members come from (three not confirmed; no real faces); going home after a concert; drawing with a run (GPS art); one LRT-1 station, one food; first hike; ukay map; how to say "gala" in every language.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

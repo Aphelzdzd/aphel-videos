@@ -198,6 +198,12 @@ Robinsons Manila stands on Ateneo's old campus, with the Jesuit bell at the mall
 three free hours between classes, which mall each school goes to (FEU to Isetann Recto about 220 m, UP Manila to Robinsons Manila about 340 m, Adamson to SM Manila about 530 m); schools that grow upward (UST 23 floors, La Salle 21, UP Diliman's tallest 7);
 neighbour of Malacanang (San Beda and CEU about 700 m, no politics); laundry shops that live on students (UST about 70, La Salle 57, UP Diliman 11, to be checked by hand); state universities with free tuition (count differs 108 to 114);
 student towns outside Manila, Baguio first; the student's survival map of Recto (books, uniform, thesis binding; never fake papers); where the student bar crowd is now (adults only, no drinks shown).
+**CHOSEN by the owner Dec 30, flow stage (no voice, no video yet):**
+(1) *What happened to Hepa Lane* - owner's order: hook question, introduce it as a food street, why it disappeared, Happy Lane, removed again, Fusion Alley now, "naabutan mo ba ang Hepa Lane?".
+Checked: R. Papa St. beside FEU; stalls removed about Oct 12, 2017 after COMPLAINTS of students allegedly getting hepatitis (GMA, Oct 13), not proven; one vendor there 25 years; back on **Oct 18, 2017, six days later, not years**, as "Happy Lane" (Manila Today, GMA photo);
+not allowed back without permits (Philstar, Oct 20; Manila Standard). Fusion Alley, I. Delos Reyes St., is about 270 m away (own measure).
+(2) *Schools in the City of Manila with free tuition* - ends by asking if they want more. Seven: PUP, EARIST, TUP, PNU, UP Manila (state), PLM, Universidad de Manila (city). Say: first degree, must pass admission and keep the rules (RA 10931, amended Sept 2026 by RA 12325).
+PLM took 3,000 of more than 70,000 applicants for 2026-27 (Tribune, Sept 29, 2026). Still to check: Universidad de Manila's present rule and residency.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

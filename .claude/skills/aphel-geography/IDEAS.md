@@ -204,6 +204,9 @@ Checked: R. Papa St. beside FEU; stalls removed about Oct 12, 2017 after COMPLAI
 not allowed back without permits (Philstar, Oct 20; Manila Standard). Fusion Alley, I. Delos Reyes St., is about 270 m away (own measure).
 (2) *Schools in the City of Manila with free tuition* - ends by asking if they want more. Seven: PUP, EARIST, TUP, PNU, UP Manila (state), PLM, Universidad de Manila (city). Say: first degree, must pass admission and keep the rules (RA 10931, amended Sept 2026 by RA 12325).
 PLM took 3,000 of more than 70,000 applicants for 2026-27 (Tribune, Sept 29, 2026). Still to check: Universidad de Manila's present rule and residency.
+**MADE Dec 30 (not posted, waiting for the owner): ms63 Hepa Lane** (food street beside FEU, removed 2017, back as Happy Lane, gone again, now Fusion Alley).
+**FLOW SENT Dec 30 (no yes yet, no voice): ms64 top 5 free-tuition universities in Manila**, ranked by the best passing rate found in an undergraduate board exam: UP Manila, PLM, PNU, PUP, TUP. Medicine and law left out because free tuition is for undergraduates. Say on screen that different exams are not directly comparable.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

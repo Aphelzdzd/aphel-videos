@@ -298,6 +298,9 @@ Spare with a clear theme: Village East, Cainta, streets named after cars (BMW, F
 (P9) a war started about 1.5 km from the campus, 1899 (San Juan Bridge or Sociego Street: historians differ; respectful); (P10) "Iskolar ka ng PUP, pero saang PUP?": 20+ campuses, the farthest from Santa Mesa.
 Already offered before, so only with a new angle: PUP students against a whole town, PUP and its train stop, old names of PUP.
 
+**5 not about PUP (offered Dec 30, 2026, after "iba huwag muna pup"; not chosen yet; search summaries only):** (N1) punny shop names on the map (examples in Interaksyon, May 2025: Lord of the Wings, 7-Evelyn, Sana Mall; find the real places first); (N2) dishes named after places they are not from (lumpiang Shanghai, pancit canton: Rappler, Inquirer; Java rice and Spanish bread not checked);
+(N3) streets with two names, Buendia or Gil Puyat, Vito Cruz or Pablo Ocampo, Forbes or Lacson (Wikipedia list of renamed streets; Inquirer); (N4) towns named like your tita, Carmen, Rosario, Dolores, Esperanza (count not checked); (N5) shortest and longest barangay names (not checked).
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

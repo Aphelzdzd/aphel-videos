@@ -220,6 +220,14 @@ Not found on the map: Esmiringhoy, Nagbago.
 (3) names that are not where they say: Ateneo de Manila is in Quezon City, SM Sta. Mesa in Dona Imelda, QC, SM Fairview in Greater Lagro, University of Makati in West Rembo, Taguig (still run by Makati as of Aug 2023; neutral tone, no politics);
 (4) how many UPs are there: a trip to sea, mountain and volcano campuses (8 constituent universities; one UP page also names Tacloban: check; campus totals differ 17 to 23);
 (5) lanyard territory of U-Belt with review centers (offered twice before; still the most-liked wish of viewers).
+**6 more for the same TikTok slots, numbers 6-11 (offered Dec 30; not chosen yet; search summaries only, read the sources before a script):**
+(6) Rizal High School in Pasig was once the biggest secondary school in the world (Guinness, 1993-2005, 19,738 pupils; then City Montessori, Lucknow);
+(7) the first McDonald's in the Philippines is in U-Belt: Morayta (now Nicanor Reyes St.), 1981, still there; second in Cubao the same year; first branches of other chains not checked;
+(8) Talim, an island in the middle of Laguna Lake, 24 barangays (17 Binangonan, 7 Cardona), 40,018 people in 2020, on the rim of an old caldera (Wikipedia; bridge or none: check);
+(9) who is the person in your station's name: Blumentritt was Rizal's friend from Bohemia (that he never came here: check); Boni and Shaw: check;
+(10) why the floor moves at concerts at MOA (viewers say so; no Philippine source found; Ullevi, Gothenburg 1985, soft clay, and Seattle are documented; calm tone, no claim of danger);
+(11) places to stroll that were cemeteries: Paco Park, Remedios Circle (respectful; Remedios offered before).
+**Dropped after the check:** "no towers near NAIA" (there are many; limits vary by zone); Sta. Lucia against Robinsons Metro East (the border is disputed).
 
 Add each new topic here on the day it is made or refused.
 

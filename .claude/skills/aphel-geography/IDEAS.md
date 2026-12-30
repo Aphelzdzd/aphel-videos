@@ -234,6 +234,9 @@ Not found on the map: Esmiringhoy, Nagbago.
 (U3) ghost story of every campus: UP Diliman, UP Los Banos, Ateneo, La Salle (Rappler, Inquirer, Philstar); never use the ones built on a suicide or a real victim;
 (U4) UST (1611) or San Carlos in Cebu (claims 1595): who is older; most historians and NHCP side with UST; show both claims, no insult to either;
 (U5) a viewer's joke under the U-Belt video: moved to a dorm in Pedro Gil for a school on Taft, then went back to a U-Belt school (never show the name).
+**CHOSEN by the owner Dec 30, flow stage (no script, no voice yet): (U1) things you must not do at your university.** Three campuses with a written source, no invented ones: UST (do not leave through the Arch of the Centuries; the cure is a bath in the fountain: Wikipedia, UST Quadricentennial page, found by search; the Rector called it an urban legend, Varsitarian),
+UP Diliman (no picture with the Oblation; the Sunken Garden sinks every year, no study proves it: up.edu.ph), UP Los Banos (Mariang Banga: jar on her head instead of in her right hand means delayed: student blogs, Candy). For all schools: no trips before graduation (never mention the real accidents behind it).
+Not found: FEU, PUP, La Salle, Ateneo, Mapua, Adamson, Silliman: ask the viewers, that is part 2. Ending joke: Juan is delayed, but because he never went to class.
 
 Add each new topic here on the day it is made or refused.
 

@@ -1,0 +1,19 @@
+// shared parts: Juan on screen, cards, pins, stick friends, city pieces
+export default function(A,X){const{T,S,P,W,H,cl,lerp,sm,eo,back,win,lam,g,txt,rr,pr,cam,RAD,orientAt}=A,{V3,man,canvasTex,chip}=X;
+const QM=(t,x,y,p,f,b,k=.075)=>[t,()=>{const v=V3(x/W*2-1,1-y/H*2,.5).unproject(cam).sub(cam.position).normalize();return v.multiplyScalar(cam.near*3).add(cam.position).toArray()},0,p,f,0,b,,,k];
+const add=(p,G,m,x=0,y=0,z=0,rx=0,ry=0,rz=0,ro)=>{const q=new T.Mesh(G,m);q.position.set(x,y,z);q.rotation.set(rx,ry,rz);q.frustumCulled=false;if(ro)q.renderOrder=ro;p.add(q);return q};
+const L=(c,e=.3)=>{const m=lam(c,e);m.transparent=false;return m};
+const loc=(la0,lo0)=>{const G=new T.Group;S.add(G);orientAt(G,la0,lo0,0);const kx=111.32*Math.cos(la0*RAD);return{G,lc:(la,lo,h=0)=>V3((lo-lo0)*kx,h,-(la-la0)*110.6),kx}};
+// chat bubble: white with a small tail, at a screen place
+const chat=(s,x,y,a,{c='#fff',f='#10131f',sz=46,side=0}={})=>{if(a<.02)return;g.save();g.globalAlpha=cl(a);g.font=`900 ${sz}px MontI`;const q=g.measureText(s).width+60,X0=cl(x,q/2+34,W-q/2-34);g.translate(X0,y);g.scale(a,a);g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=18;g.shadowOffsetY=6;g.fillStyle=c;rr(-q/2,-sz*.9,q,sz*1.8,sz*.6);g.fill();g.beginPath();g.moveTo(x-X0-18,sz*.8);g.lineTo(x-X0+18,sz*.8);g.lineTo(x-X0+side,sz*1.55);g.fill();g.shadowColor='transparent';g.fillStyle=f;g.textAlign='center';g.textBaseline='middle';g.fillText(s,0,3);g.restore()};
+// phone notification card
+const note=(a,y,ttl,msg,ic,sub='ngayon')=>{if(a<.02)return;g.save();g.globalAlpha=cl(a*1.5);g.translate(0,(1-a)*-260);g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=36;g.shadowOffsetY=10;g.fillStyle='rgba(247,249,253,.97)';rr(70,y,W-190,216,44);g.fill();g.shadowColor='transparent';g.fillStyle=ic;rr(104,y+40,136,136,34);g.fill();
+ g.save();g.translate(172,y+110);g.fillStyle='#fff';g.beginPath();g.moveTo(0,44);g.bezierCurveTo(-62,-2,-44,-50,-14,-46);g.bezierCurveTo(-4,-44,0,-34,0,-30);g.bezierCurveTo(0,-34,4,-44,14,-46);g.bezierCurveTo(44,-50,62,-2,0,44);g.fill();g.strokeStyle=ic;g.lineWidth=9;g.lineJoin='round';g.beginPath();g.moveTo(2,-34);g.lineTo(-11,-12);g.lineTo(10,2);g.lineTo(-4,30);g.stroke();g.restore();
+ g.textBaseline='middle';g.textAlign='left';g.fillStyle='#68708a';g.font='800 34px Mont';g.fillText(ttl,274,y+64);g.textAlign='right';g.font='700 28px Mont';g.fillText(sub,W-160,y+64);g.textAlign='left';g.fillStyle='#10131f';let sz=58;g.font=`900 ${sz}px Mont`;while(g.measureText(msg).width>W-460){sz-=2;g.font=`900 ${sz}px Mont`}g.fillText(msg,274,y+138);g.restore()};
+// map pin, 1 unit tall, tip at the origin
+const pin=(par,c,ring=0xffffff)=>{const o=new T.Group,m=lam(c,.45);add(o,new T.ConeGeometry(.24,.62,28),m,0,.32,0,Math.PI,0,0,33);add(o,new T.SphereGeometry(.29,28,20),m,0,.74,0,0,0,0,33);add(o,new T.SphereGeometry(.13,20,14),lam(ring,.7),0,.78,.19,0,0,0,34);par.add(o);return o};
+// friends: small stick people with different hair and clothes
+const pal=(par,o={})=>{const m=man(par,{limb:o.limb??0xd9a066,torso:o.torso??0x2f9bff,hat:o.hat||''}),q=(Ge,c,x,y,z,sx=1,sy=1,sz=1,e=.25,pa=m.hd)=>{const a=lam(c,e);m.mats.push(a);const r=add(pa,Ge,a,x,y,z);r.scale.set(sx,sy,sz);return r};
+ if(o.hair)q(new T.SphereGeometry(.30,28,18,0,6.3,0,1.3),o.hair,0,.035,-.03,1,1,1,.12);if(o.long)q(new T.CapsuleGeometry(.17,.42,6,14),o.hair,0,-.14,-.2,1.2,1,.55,.12);if(o.bun)q(new T.SphereGeometry(.12,16,12),o.hair,0,.34,-.06,1,1,1,.12);if(o.skirt)q(new T.CylinderGeometry(.13,.36,.5,28),o.skirt,0,-.18,0,1,1,1,.3,m.hip);if(o.bag)q(new T.BoxGeometry(.34,.42,.16),o.bag,0,.36,-.2,1,1,1,.3,m.hip);
+ m.mats.forEach(q=>{if(q.emissiveIntensity!=null&&q.emissive)q.emissiveIntensity=q.color&&q.color.r+q.color.g+q.color.b>2.6?.8:o.em??.6});m.o.traverse(z=>z.renderOrder=35);m.sh.renderOrder=24;m.put=(t,v,h,p,f='happy',op=1,ry=0,bob=0)=>m.set(t,v.x,v.y,v.z,h/1.65,p,f,op,ry,bob);return m};
+return{QM,add,L,loc,chat,note,pin,pal}}

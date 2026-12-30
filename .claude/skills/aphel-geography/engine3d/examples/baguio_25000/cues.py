@@ -1,0 +1,20 @@
+BREATH=[w('May'),w('Dati'),w('Pero'),w('Kaya'),w('Fun'),w('Pero',1),w('At',1),w('Ikaw')]
+#--
+add('stamp',.03,.5); add('whoosh_long',w('Umakyat')+.1,.4); add('boom',w('naipit')-.03,.36); add('pop',w('naipit')+.18,.3); add('pop',w('naipit')+.36,.3); add('pop',w('naipit')+.54,.3)
+add('whoosh_fast',w('May')-.2,.42); add('stamp',w('dahilan')-.12,.42)
+add('whoosh_fast',w('Pinlano')-.2,.42); add('grow',w('Pinlano')-.02,.42); add('riser',w('25,000')-.6,.26); add('stamp',w('25,000')+.30,.46)
+add('whoosh_fast',w('Dati')-.2,.4); 
+for i in range(7): add('pop',w('dalawampung')-.25+i*.13,.28)
+add('ding',w('bahay')+.42,.36)
+add('whoosh_fast',w('Kafagway')-.2,.4); add('stamp',w('Kafagway')-.02,.42); add('pop',w('lugar')-.08,.32); add('ding',w('Ibaloi!')-.02,.34)
+add('whoosh_fast',w('Pero')-.2,.42); add('grow',w('init')-.05,.4); add('stamp',w('Maynila!')-.05,.36)
+add('whoosh_fast',w('Kaya')-.2,.4); add('riser',w('nagpagawa')-.05,.30); add('whoosh_long',w('paakyat')-.1,.42); add('ding',w('lamig!')-.02,.42)
+add('whoosh_fast',w('Fun')-.2,.4); add('ding',w('Fun')-.02,.36); add('pop',w('Lake')-.05,.32); add('stamp',w('gawa')-.05,.44); add('drag',w('gawa')+.05,.34); add('grow',w('tao!')+.25,.4)
+add('whoosh_fast',w('At')-.2,.4); add('grow',w('Session')-.05,.42); add('pop',w('papunta')-.05,.34); add('stamp',w('session')-.02,.44); add('stamp',w('session')+.36,.32)
+add('whoosh_fast',w('Pero',1)-.2,.42); add('riser',w('368,000')-.7,.30); add('boom',w('368,000')-.02,.40); add('ding',w('nakatira!')-.05,.38)
+add('whoosh_fast',w('Halos')-.2,.4)
+for i in range(8): add('pop',w('labinlimang')-.12+i*.145,.28)
+add('stamp',w('plano!')-.08,.48)
+add('whoosh_fast',w('At',1)-.2,.4); add('whoosh_long',w('2025')-.1,.42); add('grow',w('1.1 milyon')-.1,.44); add('ding',w('turista')-.05,.4)
+add('whoosh_fast',w('Kaya',1)-.2,.4); add('stamp',w('siksikan')-.05,.46); add('pop',w('siksikan')+.2,.3); add('pop',w('siksikan')+.36,.3)
+add('whoosh_fast',w('Ikaw')-.2,.42); add('pop',w('sino')-.15,.36); add('pop',w('gusto'),.34); add('pop',w('kasama')-.15,.34); add('stamp',w('kasama')-.1,.36); add('ding',w('Baguio?')+.2,.42)

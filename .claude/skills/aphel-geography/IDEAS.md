@@ -158,6 +158,11 @@ List checked against the Wikipedia page on Dec 30 (a partial list): all 46 match
 **Changed by the owner the same day:** only the top universities (UST, La Salle, Ateneo, UP) and the dorm as the focus. New script in the same folder; the 46-school version is kept there as v1.
 **Read from TikTok numbers and comments Dec 30:** the leaders are named places everyone has been to, with one hidden fact the map can show. Viewers finish these far more often than hangout stories led by characters (bar, cafe, samgyupan).
 The student bar is the exception: it travelled by shares, but it is on the red list. The newest hangout posts were only hours old: check them again after 48 h.
+**Made Dec 29-30, 2026:** ms58 top 10 biggest malls (from a link the owner sent) - ms59 top 5 SM malls and what the land was before -
+ms60 SM Seaside Cebu was once sea - **ms61 the old train from La Union to Bicol (Facebook, educational)** -
+**ms62 Baguio was planned for only 25,000 people (TikTok, relatable)**. The last two had been offered before and are now used.
+Owner's order for that pair: look at the own page and at popular Philippine geography, reuse only the TOPIC, remake it in our own words, pictures and
+fact check; Facebook = educational, TikTok = a hook people have lived (stuck in traffic in Baguio). Every line has its own visible scene.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

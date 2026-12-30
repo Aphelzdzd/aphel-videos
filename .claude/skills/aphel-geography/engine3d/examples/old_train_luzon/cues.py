@@ -1,0 +1,22 @@
+BREATH=[w('Nagsimula'),w('Noong'),w('Mahigit'),w('Pero'),w('Inayos'),w('Sa'),w('Pero',1),w('Eh')]
+#--
+add('stamp',.03,.5); add('whoosh_long',w('La')-.1,.42); add('ding',w('Bicol!')-.02,.36)
+add('whoosh_fast',w('Nagsimula')-.2,.42); add('stamp',w('1892!')-.05,.48)
+add('whoosh_fast',w('Maynila')-.2,.4); add('grow',w('Maynila')+.1,.36); add('ding',w('Dagupan!')+.2,.38)
+add('whoosh_fast',w('Noong')-.2,.4); add('stamp',w('1929')-.05,.42); add('grow',w('San')-.1,.36); add('ding',w('Union!'),.36)
+add('whoosh_fast',w('At')-.2,.4); add('stamp',w('1938')-.05,.42); add('whoosh_long',w('Legazpi')-.2,.42); add('ding',w('Mayon!')-.05,.42)
+add('whoosh_fast',w('Mahigit')-.2,.42); add('riser',w('Mahigit')+.2,.28); add('stamp',w('kilometro'),.46)
+add('whoosh_fast',w('Parang')-.2,.4); add('grow',w('Parang')+.1,.38); add('ding',w('Hong')+.1,.4)
+add('whoosh_fast',w('Pero')-.2,.42); add('whoosh_long',w('dumating'),.42); add('boom',w('Winasak')+.02,.55); add('boom',w('riles')-.03,.45); add('boom',w('tulay!')-.08,.55)
+add('whoosh_fast',w('Inayos')-.2,.4); add('grow',w('Inayos')-.02,.44); add('ding',w('ulit')+.1,.36)
+add('whoosh_fast',w('pero')-.2,.4); add('grow',w('highway')-.15,.40); 
+for i in range(5): add('pop',w('highway')+i*.14,.28)
+add('stamp',w('pinondohan!')-.3,.42)
+add('whoosh_fast',w('Sa')-.2,.4); add('boom',w('bumagsak')+.25,.44); add('drag',w('bumagsak')+.1,.4); add('stamp',w('tulay!',1)-.02,.46)
+add('whoosh_fast',w('Sa',1)-.2,.4); add('whoosh_long',w('Bicol'),.5); add('stamp',w('sinira')-.05,.44); add('glitch',w('bagyo')+.05,.36)
+add('whoosh_fast',w('Kaya')-.2,.4); add('shrink',w('paunti')-.05,.46); add('stamp',w('tren!')-.06,.42)
+add('whoosh_fast',w('Pero',1)-.2,.42); add('ding',w('teka')-.05,.36); add('pop',w('bagong')-.05,.36); add('stamp',w('ginagawa!')-.1,.44)
+add('whoosh_fast',w('Clark')-.2,.4); add('grow',w('Clark'),.40); add('ding',w('Calamba!')+.25,.42)
+add('whoosh_fast',w('Eh')-.2,.42)
+for i in range(6): add('pop',w('Eh')+.05+i*.16,.28)
+add('stamp',w('tren',1)-.05,.42); add('ding',w('bayan')-.05,.42)

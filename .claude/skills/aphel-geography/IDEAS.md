@@ -267,6 +267,15 @@ Facebook: (15) what your ZIP code says (Manila 1000, Davao City 8000; pattern no
 (19) Sinulog, Ati-Atihan (Jan 17, 2027) and Dinagyang (Jan 24 by the fourth-Sunday rule), one Santo Nino: post BEFORE Jan 17; (20) Boston (Davao Oriental), New Washington (Aklan), Alcala (Pangasinan) are in the Philippines; (21) where each Metro Manila city got its name; (22) every bridge over the Pasig River (not checked);
 (23) old amusement parks and what stands there now (nothing confirmed yet; Payanig land has an ownership dispute: neutral).
 Checked and dropped: missing avenue numbers in BGC (1st to 11th are all on the map).
+**19 more for TikTok only (offered Dec 30, 2026, right after the 23; not chosen yet; search summaries, read the sources before a script; street names read from Overture Maps 2026-12-16.0 in and around Metro Manila, one map source only):**
+(A1) ten street names that sound like a joke: Pogi (Cavite), Maganda, Malambing, Mayaman, Matapang, Kamote, Pizza, Pangako (leave out cigarette and drink brands); (A2) Ferrari, Lamborghini, Porsche, Audi, Mercedes and Jaguar Streets within about 200 m of each other in Cavite; (A3) Paris, New York, Moscow and Cairo side by side in Cavite;
+(A4) Dangwa flower market is named after a bus company from Benguet (which Dangwa founded it: sources differ); (A5) Manila City Hall looks like a coffin from above (others say a Templar shield; no proof it was meant); (A6) Rizal was not shot at the monument but about 100 m away, and his remains are under it;
+(A7) Araneta Coliseum was the largest covered coliseum in the world, 1960-63; (A8) the Beatles (1966) and Babe Ruth (1934) at Rizal Memorial, near La Salle (stadium and ballpark are two venues); (A9) Isla de Convalecencia, an island in the Pasig River under Ayala Bridge (home for children and the elderly: respectful);
+(A10) the Tenement court in Taguig, first in a FIBA list in Dec 2022, LeBron James visited in Aug 2015 (no drawn faces); (A11) how many Ateneos (nine) and La Salles (sixteen): Wikipedia, check official lists; (A12) the "stairway to heaven" footbridge in Kamuning, 9 m, 2018, replaced by one of 5.3 m (Inquirer, 2026);
+(A13) why Manila barangays are numbers (897, or 896 in 2022; the reason not found); (A14) why La Loma is the lechon capital (Mang Tomas, 1949 to 1954 by source; skip the cockpit); (A15) the American war cemetery beside BGC, about 17,000 graves, most US dead of WWII in one cemetery (respectful, no jokes);
+(A16) People's Park in the Sky was an unfinished mansion for a state visit that never came (no politics); (A17) old names of malls: SM Sta. Mesa was SM Centerpoint until 2005, near where Manila, QC and San Juan meet (others not checked); (A18) who were Taft, Jones and Harrison (Shaw and Lawton not found here);
+(A19) Marikina's giant shoes, 5.5 m, back on show at City Hall since June 2026 (no longer the record).
+Dropped: the giant relief map in Luneta (removed in 2023, legal dispute).
 
 Add each new topic here on the day it is made or refused.
 

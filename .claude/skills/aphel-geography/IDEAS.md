@@ -301,6 +301,8 @@ Already offered before, so only with a new angle: PUP students against a whole t
 **5 not about PUP (offered Dec 30, 2026, after "iba huwag muna pup"; not chosen yet; search summaries only):** (N1) punny shop names on the map (examples in Interaksyon, May 2025: Lord of the Wings, 7-Evelyn, Sana Mall; find the real places first); (N2) dishes named after places they are not from (lumpiang Shanghai, pancit canton: Rappler, Inquirer; Java rice and Spanish bread not checked);
 (N3) streets with two names, Buendia or Gil Puyat, Vito Cruz or Pablo Ocampo, Forbes or Lacson (Wikipedia list of renamed streets; Inquirer); (N4) towns named like your tita, Carmen, Rosario, Dolores, Esperanza (count not checked); (N5) shortest and longest barangay names (not checked).
 
+**TikTok schedule (Dec 31, 2026):** ms64, ms57, ms63, ms60, ms66, ms67, ms68 and ms69 are all in TikTok's OWN scheduler, 8 AM and 8 PM from Dec 31 to Jan 3 (owner's screenshot). Do not post them from here. The owner wants TikTok videos scheduled in TikTok itself: give a ready order (video, topic, caption, time) for the owner's local chat.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

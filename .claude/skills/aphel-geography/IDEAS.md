@@ -189,6 +189,11 @@ barkada trips that never happen; the solar system in Bel-Air, Makati; where BINI
 the banknotes as a tour, P20 to P1,000 = P1,870 and about 1,770 km in straight lines (own measure; draw no real banknote; old and polymer designs differ); a street with your name, viewers comment theirs;
 a 5 km dating radius in Manila and in Batanes (adults only); the University Series novels on the real campuses (titles only); the route of the Bapor Tabo; AP places you memorised but cannot find; final boss of commuting (Recto to Doroteo Jose);
 can you read a jeep signboard; where your high school class is now; the accents of your classmates (kind); the lagusnilad under Manila City Hall.
+**The owner refused all five batches of Dec 30 ("ang papangit").** Long lists of guesses do not work. Read the page's own TikTok numbers and comments FIRST, then offer five or fewer, each with the proof from viewers.
+**What the comments ask for (read Dec 30):** the top comments under U-Belt are about ID lanyards; the school names video drew many viewers naming their own school; the Irosin video became a roll call of people from that town; the MOA line that works is "every time you are at X, you are standing on Y".
+**5 built on that (offered Dec 30, sixth batch):** lanyard war in U-Belt, territories by nearest campus, review centers join; school names part 2 from viewers' comments
+(on the map: Palo Alto in Calamba, Partida in Norzagaray, Maasim in San Ildefonso, Yamot in Candelaria, Tinago in several provinces, College in Salcedo, Puro in Magsingal; leave out rude ones);
+Robinsons Manila stands on Ateneo's old campus, with the Jesuit bell at the mall entrance (Wikipedia, closing year differs 1976 or 1977); Tagaytay is the northern rim of Taal caldera, 25 by 30 km (calm tone); UPLB and Los Banos at the foot of Makiling as a roll call.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

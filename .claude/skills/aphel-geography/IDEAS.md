@@ -276,6 +276,11 @@ Checked and dropped: missing avenue numbers in BGC (1st to 11th are all on the m
 (A16) People's Park in the Sky was an unfinished mansion for a state visit that never came (no politics); (A17) old names of malls: SM Sta. Mesa was SM Centerpoint until 2005, near where Manila, QC and San Juan meet (others not checked); (A18) who were Taft, Jones and Harrison (Shaw and Lawton not found here);
 (A19) Marikina's giant shoes, 5.5 m, back on show at City Hall since June 2026 (no longer the record).
 Dropped: the giant relief map in Luneta (removed in 2023, legal dispute).
+**CHOSEN by the owner Dec 30, flow stage (no script, no voice yet): (A1) street names that sound like a joke, "find the funniest".** All 52,000+ street names of the country read in Overture Maps 2026-12-16.0 (map names are typed in by volunteers, so each one needs a second source or a street photo before the script):
+Dito Street and Doon Street, Valenzuela, 30 m apart (both also on Moovit; Doon St in a 2014 official schedule); Tsismosa Street, Santa Cruz, Laguna (also StreetDir); Biglang Awa Street, Caloocan (Biglang-Awa is a known area in property listings); Biglang Liko Street, Silang, Cavite;
+Calle Pogi and Calle Sexy, Camarines Norte, about 150 m apart; Mapang-akit Street (BIR list) and Mahiyain Street, Quezon City; Paramdam Street, Taytay, Rizal; Pakiusap Street, Caloocan; Batugan Street, Camarines Sur; Walang Walang Street, Panabo, Davao del Norte; Cheese Whiz Street, Davao City, near JL Kraft Avenue.
+Spare: Teka (Makati), Manahimik (Taguig), Mataba (QC), Kantoboy (Malolos), Bitin Road (Sagada), Magpahinga (Infanta, Quezon), Hello Kitty and Talikod (Davao City), Honeymoon Road (Bacoor), Pandesal (Mariveles), Pogi in ten or more places. Left out: Bangag, Patay, cigarette brands; Marites is only a person's name.
+Flow offered: a love story of two adults told only with street signs, Juan drives from one to the next.
 
 Add each new topic here on the day it is made or refused.
 

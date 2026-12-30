@@ -242,6 +242,13 @@ Not found: FEU, PUP, La Salle, Ateneo, Mapua, Adamson, Silliman: ask the viewers
 (T2) every time you have coffee in Tagaytay you sit on the rim of a giant old volcano (Tagaytay Ridge = northern rim of Taal caldera: Wikipedia, Phivolcs in Inquirer; size 25-30 km is from secondary sources; calm tone, a UP geologist and Phivolcs differ on the risk);
 (T3) lanyard war of U-Belt with review centers (fourth time offered; still the most-liked comment on the page; colours of the lanyards need a source: Varsitarian and FEU Advocate have lanyard articles);
 (T4) not only MOA was sea: Roxas Boulevard, CCP, Star City, Quirino Grandstand (Wikipedia; Baclaran Church as old shoreline is only a viewer's claim).
+T1-T4 were passed over by the owner ("iba pa"): do not offer them again as new.
+**5 more for the same slots (offered Dec 30, second batch; not chosen yet; search summaries only, read the sources before a script):**
+(V1) "Live in MANILA" concerts are almost never in the City of Manila: MOA Arena is in Pasay, Araneta in Quezon City, Philippine Arena in Bulacan (Santa Maria or Bocaue: sources differ); the airport called Manila too. Say "karamihan": Rizal Memorial and Quirino Grandstand are in Manila;
+(V2) there is SM North, SM South(mall) and SM East Ortigas, so where is SM West? (North EDSA 1985, Southmall 1995, East Ortigas 2016). From the middle of the three, west is Manila Bay and MOA (own measure). No official reason was found: tell it as a joke, never as SM's plan;
+(V3) every bus says LAWTON but the plaza has been Liwasang Bonifacio since the 1960s or 70s (1963 or 1971: sources differ); General Lawton caught Geronimo in America and was killed by the men of General Licerio Geronimo in San Mateo (Philstar, Wikipedia);
+(V4) LRT-1, LRT-2, MRT-3: where are MRT-1 and MRT-2? One shared count of lines; LRT-2 may officially be MRT-2 (only a Wikipedia talk page: check);
+(V5) you flew to Boracay but Boracay has no airport (Caticlan, then about 10 minutes by boat); Coron town is on Busuanga, not on Coron Island (check).
 Finished videos never posted on TikTok (checked Dec 30 in the video list): ms43 C1-C4, ms46 bus terminals, ms47 bus owners, ms51 lomi, ms55, ms56, ms58, ms59, ms61, ms62 Baguio, ms65.
 
 Add each new topic here on the day it is made or refused.

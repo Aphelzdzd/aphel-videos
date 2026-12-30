@@ -307,6 +307,10 @@ Already offered before, so only with a new angle: PUP students against a whole t
 (F3) what time do you wake up for a 7 AM class, rings of alarm clocks around U-Belt (Inquirer has students up at 3 and 4 AM from Binangonan and Bacoor; Dasmarinas 31 km, Calamba 48 km, straight line; earlier version was a race of roads); (F4) "diyan lang" in Manila against "diyan lang" in the province; (F5) eight stations left to say hi to your crush on the LRT-2, Recto to Katipunan (adults, kind);
 (F6) Fairview and Alabang, one Metro Manila but a long-distance relationship, 35 km straight line (earlier version was Taft and Katipunan).
 
+**F1-F6 above were called boring the same day.** The owner's order: look at the page's own TikTok engagement and do that. Read Dec 31 (likes, comments, shares and saves per view): the two student bar videos lead, then Irosin, University Belt and Cubao, then school names and Binondo. What they share: **a real named place, MY school or town in it, a joke accurate enough to send to a friend.** General situations without a named place or school are weak.
+Offered from that (not chosen yet): (E1) lanyard war of U-Belt, one joke per school and the review centers as final boss (the most-liked comment on the page asks for it; lanyard colours need a source); (E2) what kind of partner comes from each university (adults, kind jokes, no bar); (E3) where the crowd went after the Pop Up: Morato, BGC (asked for in comments; alcohol rules apply, no drinks shown);
+(E4) San Pablo, a whole city among seven crater lakes, as the next Irosin (roll call of people from there; facts to be read).
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

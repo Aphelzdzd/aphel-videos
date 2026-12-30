@@ -315,9 +315,10 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 
 **MADE Dec 31, 2026: "Bakit dalawa ang Caloocan?" (ms71)**, not posted yet, example `two_caloocans` (Facebook, educational; topic from a news explainer reel the owner sent, own words and own maps only). Checked: Novaliches joined Caloocan in 1903 (Act 942); Quezon City 1939 (CA 502) took Balintawak, La Loma and others; QC became the capital in 1948 (RA 333) and its boundary moved north, final in RA 392 (June 18, 1949), taking Baesa, San Bartolome, Bagbag, Pasong Putik and others. Measured on Overture boundaries: gap 1.78 km at the nearest point (through Valenzuela), North = 39 of 52 km2, about three quarters. House Bill 4450 (2002) wanted to join the two again; no law found. The exact place of the 1896 Cry is disputed: say only that Balintawak was part of Caloocan then.
 
-**Flows sent to the owner Dec 31, 2026 (not made yet), both from news explainer reels the owner sent; own words and own maps only:**
+**REFUSED by the owner Dec 31, 2026, do not offer again:**
 - "May butas sa gitna ng Makati?!": Manila South Cemetery, 25 ha (measured 25.2), belongs to Manila (San Andres), about 950 m from the rest of Manila on Overture boundaries. Land from Hacienda San Pedro de Macati; Zobel v. City of Manila (G.R. 22201, Jan 12, 1925): sellers sued for the first two installments and the city was held liable. President Quirino was buried there until 2016.
-- "Project 1 hanggang 8, nasaan ang Project 5?!": PHHC housing numbers in Quezon City; Project 5 was the Bagong Barangay housing in Pandacan, Manila (named so in Rubio v. PHHC, 1990). Other sources tie Project 5 to Barangay E. Rodriguez, so say it with care. "Jeproks" as "project" reversed is the common story but disputed.
+
+**MADE Dec 31, 2026: "Project 1 hanggang 8, nasaan ang Project 5?!" (ms72)**, not posted yet, example `qc_projects`. PHHC numbered housing; Project 5 is Bagong Barangay in Pandacan, Manila (Pante, Radar, Rubio v. PHHC 1990); Wikipedia puts it in Barangay E. Rodriguez, so the caption says so. Golf course is 23% of Project 6 (measured), not half. "Jeproks" is told only as what Mike Hanopol said.
 
 Add each new topic here on the day it is made or refused.
 

@@ -163,6 +163,13 @@ ms60 SM Seaside Cebu was once sea - **ms61 the old train from La Union to Bicol 
 **ms62 Baguio was planned for only 25,000 people (TikTok, relatable)**. The last two had been offered before and are now used.
 Owner's order for that pair: look at the own page and at popular Philippine geography, reuse only the TOPIC, remake it in our own words, pictures and
 fact check; Facebook = educational, TikTok = a hook people have lived (stuck in traffic in Baguio). Every line has its own visible scene.
+**30 for students on TikTok (offered Dec 30, 2026; not made yet, most facts still to be checked):** why Espana floods (old swamp, lost branches of Estero de San Miguel);
+flood at UST while UP is dry, same rain; which schools left Intramuros (UST 1927, Ateneo 1932, Letran stayed); UST Main Building made to sway in quakes; UST as a prison camp 1942-45;
+UP Sunken Garden is a natural basin once planned as a lake; Ikot and Toki; is U-Belt smaller than UP Diliman; Katipunan on the edge of a cliff; UPLB at the foot of an inactive volcano;
+campuses that feel like a vacation; schools you cannot go home from; Cebu's own university belt; Mindanao campus beside an ancient lake; the biggest campus;
+which road out for a 7 AM class (race by province); asleep on the jeep or train, where do you wake up; one LRT-2 line, how many schools; "malapit na ako"; PUP and its train stop; dorm or commute, where the line falls;
+OJT in Makati or BGC; class suspended across the street (city borders); one storm, different signal; why school opening went back to June; streets with new names nobody uses (Morayta, Buendia);
+why every field trip goes the same way; where board-exam takers pray; countries inside your school bag; long-distance love inside Metro Manila (Taft-Katipunan).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

@@ -170,6 +170,11 @@ campuses that feel like a vacation; schools you cannot go home from; Cebu's own 
 which road out for a 7 AM class (race by province); asleep on the jeep or train, where do you wake up; one LRT-2 line, how many schools; "malapit na ako"; PUP and its train stop; dorm or commute, where the line falls;
 OJT in Makati or BGC; class suspended across the street (city borders); one storm, different signal; why school opening went back to June; streets with new names nobody uses (Morayta, Buendia);
 why every field trip goes the same way; where board-exam takers pray; countries inside your school bag; long-distance love inside Metro Manila (Taft-Katipunan).
+**30 more for students (offered Dec 30, 2026, second batch; none fact-checked yet):** first night in the dorm; the box mama sends from the province; group project, where are the other four; classroom as an archipelago;
+late from near or from far; asleep one hour in class = 107,000 km around the Sun; mascots and where they really live (tamaraw, Mindoro); UAAP rivals on the map; UST older than Harvard; graduation at PICC, once sea;
+one entrance exam, whole country; where graduates go to work; 7-Elevens, print shops, milk tea and karinderya near each campus (count from the map); one Quiapo street, one thing sold; Recto second-hand books;
+northernmost and southernmost school; school by boat; highest school; Gabaldon schoolhouses; most common school name; a state university in every province; tricycle looks by province;
+"antok na ako" in every language; kwek-kwek or tokneneng, names by province; black shoes from Marikina; uniforms from Taytay; nearest sea to your campus; walk between two classes; where students nap between classes; one phone signal, places without it.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

@@ -228,6 +228,12 @@ Not found on the map: Esmiringhoy, Nagbago.
 (10) why the floor moves at concerts at MOA (viewers say so; no Philippine source found; Ullevi, Gothenburg 1985, soft clay, and Seattle are documented; calm tone, no claim of danger);
 (11) places to stroll that were cemeteries: Paco Park, Remedios Circle (respectful; Remedios offered before).
 **Dropped after the check:** "no towers near NAIA" (there are many; limits vary by zone); Sta. Lucia against Robinsons Metro East (the border is disputed).
+**5 for university students, same TikTok slots (offered Dec 30, after "topic na related sa universidad na studyante"; not chosen yet; search summaries only):**
+(U1) things you must not do at your university: UST, do not walk out of the Arch of the Centuries before you graduate (the Rector called it an urban legend: Varsitarian; UST The Flame, Nov 2023); UP Diliman, no picture with the Oblation (up.edu.ph "Tales from UP Diliman: Fact or Fiction?"); other schools still to be found;
+(U2) from a pushcart beside La Salle to the whole country: Ate Rica's Bacsilog, 2006, Agno; branch count differs by source and year (70 to over 180); not an ad;
+(U3) ghost story of every campus: UP Diliman, UP Los Banos, Ateneo, La Salle (Rappler, Inquirer, Philstar); never use the ones built on a suicide or a real victim;
+(U4) UST (1611) or San Carlos in Cebu (claims 1595): who is older; most historians and NHCP side with UST; show both claims, no insult to either;
+(U5) a viewer's joke under the U-Belt video: moved to a dorm in Pedro Gil for a school on Taft, then went back to a U-Belt school (never show the name).
 
 Add each new topic here on the day it is made or refused.
 

@@ -281,6 +281,8 @@ Dito Street and Doon Street, Valenzuela, 30 m apart (both also on Moovit; Doon S
 Calle Pogi and Calle Sexy, Camarines Norte, about 150 m apart; Mapang-akit Street (BIR list) and Mahiyain Street, Quezon City; Paramdam Street, Taytay, Rizal; Pakiusap Street, Caloocan; Batugan Street, Camarines Sur; Walang Walang Street, Panabo, Davao del Norte; Cheese Whiz Street, Davao City, near JL Kraft Avenue.
 Spare: Teka (Makati), Manahimik (Taguig), Mataba (QC), Kantoboy (Malolos), Bitin Road (Sagada), Magpahinga (Infanta, Quezon), Hello Kitty and Talikod (Davao City), Honeymoon Road (Bacoor), Pandesal (Mariveles), Pogi in ten or more places. Left out: Bangag, Patay, cigarette brands; Marites is only a person's name.
 Flow offered: a love story of two adults told only with street signs, Juan drives from one to the next.
+**The owner chose the top 3 instead, same day: 1 Batugan, 2 Dito and Doon, 3 Tsismosa.** Flow sent: road trip countdown 10 to 1, top 3 the longest. Read on the map (own measure): Batugan Street, 1.1 km, off Siruma Road in Siruma, Camarines Sur, near the municipal hall, the hospital and two schools (joke: named "lazy", yet the busiest place in town; kind tone; meaning in Bikol not checked);
+Dito Street 107 m and Doon Street 101 m, 30 m apart, both start at M. Delos Reyes Street; Tsismosa Street 149 m, off Zamora Street, Santa Cruz, Laguna. No source found for Batugan outside the map yet.
 
 Add each new topic here on the day it is made or refused.
 

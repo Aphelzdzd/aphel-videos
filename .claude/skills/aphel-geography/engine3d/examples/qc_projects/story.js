@@ -1,5 +1,5 @@
 import kit from './kit.js';import lib from './lib.js';
-// NASAAN ANG PROJECT 5: the eight government housing Projects as raised blocks full of toy houses on the real map. One stop each; number 5 is missing in Quezon City and is found in Pandacan, Manila.
+// BAKIT MAY PROJECT 1 TO 8: the eight government housing Projects as raised blocks full of toy houses on the real map. One stop each; number 5 is missing in Quezon City and is found in Pandacan, Manila.
 export const cfg={flags:['ph'],lifts:[],nest:{B:['M'],M:['K'],K:['L'],L:['N'],N:['O']}};
 export default async function(A){const X=kit(A),Y=lib(A,X),{T,S,P,W,H,cl,lerp,sm,eo,back,win,words,lam,st,g,txt,rr,big,pr,flash,cam,ground,RAD,orientAt,tex}=A,{V3,chip,GR,BL,WT,RD,canvasTex}=X,{pal}=Y,PI=Math.PI;
 const N=s=>s.toLowerCase().replace(/[^a-z0-9ñ'.-]/g,''),l=(i,s,n=0)=>{const q=words.filter(x=>x.l==i&&(s==null||N(x.w).startsWith(N(s))));if(!q[n])throw Error('no word '+i+' '+s);return q[n].t};
@@ -40,10 +40,10 @@ const mI=(G1,c,e=.34)=>{const m=new T.InstancedMesh(G1,new T.MeshLambertMaterial
 IR.material.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\ntotalEmissiveRadiance+=vColor.rgb*.40;')};
 const dm=new T.Object3D,houses=(t,gr)=>{const z=cl(st.d/9,1,1.75);HS.forEach((h,i)=>{const u=gr[h.k]||0,k=u<=0?0:Math.max(0,back(cl((u*1.35-h.o)/.35)));dm.position.set(h.x,PC[h.k].h+.002,-h.y);dm.rotation.set(0,h.a,0);dm.scale.setScalar(Math.max(1e-5,h.s*k*z));dm.updateMatrix();for(const m of[IW,IR,ID,IN])m.setMatrixAt(i,dm.matrix)});for(const m of[IW,IR,ID,IN])m.instanceMatrix.needsUpdate=true};
 // ---------- time marks
-const T4=l(0,'4'),T6=l(0,'6'),TQ=l(0,'Quezon'),TE=l(1),T5=l(1,'5'),TM_=l(2),TPB=l(2,'pabahay'),TGB=l(2,'gobyerno'),TPK=l(2,'pagkatapos'),TGI=l(2,'giyera'),TNU=l(2,'numero'),A1=l(3),TRX=l(3,'Roxas'),TDI=l(3,'Dito'),A2=l(4),TW2=l(4,'2'),TW3=l(4,'3'),TMK=l(4,'magkatabi'),TAN=l(4,'Anonas'),A4=l(5),TKC=l(5,'katabi'),TCU=l(5,'Cubao'),TPM=l(5,'pinakamalaki'),A5=l(6),TTK=l(6,'teka'),TWA=l(6,'wala'),AP=l(7),TPN=l(7,'Pandacan'),TMN=l(7,'Maynila'),AB=l(8),TBI=l(8,'binilang'),THI=l(8,'hindi'),TQC=l(8,'QC'),A6=l(9),TGF=l(9,'golf'),TLO=l(9,'loob'),A7=l(10),TVT=l(10,'Veterans'),TMZ=l(10,'Muñoz'),A8=l(11),TBH=l(11,'Bahay'),TTR=l(11,'Toro'),TPH=l(11,'pinakahuli'),AL=l(12),TJ=l(13,'jeproks'),TBG=l(13,'baligtad'),TPJ=l(13,'project'),TSB=l(13,'sabi'),TKU=l(13,'kumanta'),AQ=l(14),TAQ=l(14,'anong');
+const T1=l(0,'1'),T8=l(0,'8'),HW=i=>T1-.08+(i-1)*(T8+.22-T1)/7,TM_=l(2),TPB=l(2,'pabahay'),TGB=l(2,'gobyerno'),TPK=l(2,'pagkatapos'),TGI=l(2,'giyera'),TNU=l(2,'numero'),A1=l(3),TRX=l(3,'Roxas'),TDI=l(3,'Dito'),A2=l(4),TW2=l(4,'2'),TW3=l(4,'3'),TMK=l(4,'magkatabi'),TAN=l(4,'Anonas'),A4=l(5),TKC=l(5,'katabi'),TCU=l(5,'Cubao'),TPM=l(5,'pinakamalaki'),A5=l(6),TTK=l(6,'teka'),TWA=l(6,'wala'),AP=l(7),TPN=l(7,'Pandacan'),TMN=l(7,'Maynila'),AB=l(8),TBI=l(8,'binilang'),THI=l(8,'hindi'),TQC=l(8,'QC'),A6=l(9),TGF=l(9,'golf'),TLO=l(9,'loob'),A7=l(10),TVT=l(10,'Veterans'),TMZ=l(10,'Muñoz'),A8=l(11),TBH=l(11,'Bahay'),TTR=l(11,'Toro'),TPH=l(11,'pinakahuli'),AL=l(12),TJ=l(13,'jeproks'),TBG=l(13,'baligtad'),TPJ=l(13,'project'),TSB=l(13,'sabi'),TKU=l(13,'kumanta'),AQ=l(14),TAQ=l(14,'anong');
 // ---------- camera: [start, move seconds, t => [x km, y km, distance, tilt, heading]]
 const FL=TWA+.5;
-const SHOT=[[-1,.1,t=>[.72,.55,17.8-.6*t,36,2.6*Math.sin(t*.7)-2]],[TE-.1,.7,t=>[1.5,.35,13-.7*(t-TE),40,2+2*(t-TE)]],
+const SHOT=[[-1,.1,t=>[.72,.55,17.8-.6*t,36,2.6*Math.sin(t*.7)-2]],
  [TM_-.2,.8,t=>[-1.95,-1.50,3.55-.12*(t-TM_),50,-8+2.6*(t-TM_)]],[TNU-.15,.5,t=>[-1.95,-1.50,3.15,50,2]],
  [A1-.12,.7,t=>[-1.92,-1.45,4.75-.14*(t-A1),46,6-3*(t-A1)]],[A2-.22,.95,t=>[2.5,-.98,4.7-.16*(t-A2),46,-6+2.6*(t-A2)]],
  [A4-.15,.75,t=>[2.82,-2.15,7.7-.12*(t-A4),44,5-1.8*(t-A4)]],[TPM-.2,.7,t=>[2.86,-2.05,8.1-.25*(t-TPM),42,0]],
@@ -77,7 +77,7 @@ const LK=[];for(let i=1;i<8;i++){const m=new T.Mesh(new T.CylinderGeometry(.055,
 const link=(i,u,h)=>{const m=LK[i-1],a=V3(C0[i][0],h,-C0[i][1]),b=V3(C0[i+1][0],h,-C0[i+1][1]);m.visible=u>.02;if(!m.visible)return;const e=a.clone().lerp(b,cl(u)),d=e.clone().sub(a),n=d.length();m.position.copy(a).add(e).multiplyScalar(.5);m.quaternion.setFromUnitVectors(V3(0,1,0),d.normalize());m.scale.set(1,n,1)};
 // ---------- Juan
 const J=(x,y,h)=>()=>wp(x,y,h).toArray(),z0=(t,a,k)=>k*back((t-a+.02)/.3);
-const K=[[0,J(-.05,-4.45,.4),0,'shrug','shock',0,'',0,0,t=>1.42*(1+.02*Math.sin(t*5))],[TE-.02,J(-1.7,-1.9,.3),0,'think','flat',0,'',0,0,()=>1.05],
+const K=[[0,J(-.05,-4.45,.4),0,'shrug','shock',0,'',0,0,t=>1.42*(1+.02*Math.sin(t*5))],[T1-.05,J(-.05,-4.45,.4),0,'cheer','happy',0,'',0,0,t=>1.42*(1+.02*Math.sin(t*5))],
  [TM_-.05,J(-2.42,-2.24,.0),0,'point','happy',0,'',0,0,t=>z0(t,TM_+.3,.27)],[TNU-.05,J(-2.42,-2.24,.0),0,'cheer','happy',0,'',0,0,()=>.27],
  [A1-.08,J(0,0,0),0,'','happy',0],[TDI-.05,J(-1.36,-2.22,.02),0,'cheer','happy',0,'',0,0,t=>z0(t,TDI,.36)],[A2-.15,J(0,0,0),0,'','happy',0],
  [TKC,J(2.0,-3.62,.05),0,'point','happy',0,'',0,0,t=>z0(t,TKC,.54)],[TPM-.03,J(2.0,-3.62,.05),0,'cheer','happy',0,'',0,0,()=>.62],
@@ -99,7 +99,7 @@ const tile=(s,x,y,a,c,w0,rot=0)=>{if(a<.02)return;g.save();g.translate(x,y);g.ro
 const hop=(t,a,h)=>{const u=(t-a)/.5;return u<0||u>1?0:Math.sin(PI*u)*h};
 // ---------- every frame
 const pre=t=>{const B=cl(.026*st.d,.05,.55),o=Array.from({length:9},()=>({h:0})),gr=Array(9).fill(0),ol=Array.from({length:9},()=>[0]);let D=.35,gf=0,q2=0,q3=0,qc=0;const on=(i,h,y=0,gl=0,k=.62,c=COL[i])=>{o[i]={h,y,c,k};ol[i]=[1,h+y,gl]};
- if(t<TM_-.08){const g4=t>T4-.05&&t<T6-.08,g6=t>T6-.05&&t<TE-.1,lo=t>TE?.55:1;for(const i of[1,2,3,4,6,7,8]){const y=i==4?hop(t,T4-.05,1.5):i==6?hop(t,T6-.05,1.5):0;on(i,B*lo*(1+.35*Math.sin(cl((t+.05)/.5)*PI)),y+.05*Math.abs(Math.sin(t*2.4+i)),i==4&&g4||i==6&&g6?1:.25,t>TE?.72:.62,t>TE&&i!=4&&i!=6?0x7f8bb0:COL[i]);gr[i]=1}D=.42}
+ if(t<TM_-.08){for(const i of[1,2,3,4,6,7,8]){on(i,B*(1+.35*Math.sin(cl((t+.05)/.5)*PI)),hop(t,HW(i),1.3)+.05*Math.abs(Math.sin(t*2.4+i)),t>HW(i)?1:.25);gr[i]=1}D=.42}
  else if(t<A1-.1){D=.30}
  else if(t<A2-.15){const u=eo((t-A1+.08)/.45);on(1,.13*u,hop(t,TDI-.05,.10),1);gr[1]=cl((t-A1)/1.1);D=.42}
  else if(t<A4-.1){on(2,.13*back((t-TW2+.1)/.35)*(t>TW2-.1),hop(t,TMK-.05,.12),1);on(3,.13*back((t-TW3+.1)/.35)*(t>TW3-.1),hop(t,TMK+.12,.12),1);gr[2]=cl((t-TW2)/.7);gr[3]=cl((t-TW3)/.7);D=.42}
@@ -131,10 +131,10 @@ const pre=t=>{const B=cl(.026*st.d,.05,.55),o=Array.from({length:9},()=>({h:0}))
  for(let i=1;i<8;i++)link(i,t>AB+.2&&t<A6-.15?cl((t-AB-.22-(i-1)*.13)/.16):0,.75)};
 const Q4=i=>({1:1,8:1}[i]?0:0);
 const post=t=>{
- // hook: the title is there from frame 0
- if(t<TE-.05){const k=cl((TE-.05-t)/.15),z=lerp(1.12,1,eo((t+.08)/.2));txt('NASAAN ANG',W/2,300,200,{f:'Anton',wt:400,sc:z,al:k,rot:-.03,ex:20,fill:['#fff','#ffe9e9'],st:'#d3122a',exc:'#7c0717',lw:.17,max:960});txt('PROJECT 5?!',W/2,505,232,{f:'Anton',wt:400,sc:z*(1+.015*Math.sin(t*9)),al:k,rot:-.03,ex:20,fill:['#fff7ad','#ffd21f','#ff9d00'],st:'#17120a',exc:'#7a4a00',lw:.13,max:970})}
- if(t<TM_-.1){const o=st.o||[];for(const i of[8,6,7,1,2,3,4]){const hit=i==4&&t>T4-.05&&t<T6-.08||i==6&&t>T6-.05&&t<TE-.1,gy=t>TE&&i!=4&&i!=6,dx=i==2?-.35:i==3?.40:0,dy=i==3?.25:0;badge(String(i),C0[i][0]+dx,C0[i][1]+dy,(PC[i].h||.4)+.1,(t<TM_-.25?1:cl((TM_-.1-t)/.15))*(hit?1.35:1),(i==4||i==6?92:78),gy?'#59658c':hx(COL[i]),gy?.75:1)}
-  const w=1+.10*Math.sin(t*8);badge('?',1.45,-.05,.25,w*(t>T5-.05?1.55*back((t-T5+.05)/.35):t>TE?1.25:1),92,'#d3122a');if(t>TE-.02&&t<TM_-.15){big('NASAAN ANG',t,TE,TM_-.15,320,{sz:176,...WT});big('PROJECT 5?!',t,T5-.45,TM_-.15,505,{sz:214,...RD})}}
+ // hook: the title is there from frame 0, then the numbers jump one after another
+ if(t<TM_-.1){const k=cl((TM_-.1-t)/.15),z=lerp(1.12,1,eo((t+.08)/.2));txt('BAKIT MAY',W/2,300,200,{f:'Anton',wt:400,sc:z,al:k,rot:-.03,ex:20,fill:['#fff','#ffe9e9'],st:'#d3122a',exc:'#7c0717',lw:.17,max:960});txt('PROJECT 1 TO 8?!',W/2,505,218,{f:'Anton',wt:400,sc:z*(1+.015*Math.sin(t*9)),al:k,rot:-.03,ex:20,fill:['#fff7ad','#ffd21f','#ff9d00'],st:'#17120a',exc:'#7a4a00',lw:.13,max:985});
+  for(const i of[8,6,7,1,2,3,4]){const u=cl((t-HW(i))/.5),dx=i==2?-.35:i==3?.40:0,dy=i==3?.25:0;badge(String(i),C0[i][0]+dx,C0[i][1]+dy,(PC[i].h||.4)+.1,k*(1+.42*Math.sin(PI*u)),i==4||i==6?92:78,hx(COL[i]))}
+  badge('?',1.45,-.05,.25,k*(1+.05*Math.sin(t*8)+.42*Math.sin(PI*cl((t-HW(5))/.5))),84,'#d3122a')}
  strip(t);
  // houses for people after the war
  big('PABAHAY',t,TPB-.06,TPK-.08,300,{sz:216});{const k=up(t,TGB-.08,TPK-.08);if(k>.02)chipB('NG GOBYERNO',W/2,470,k,86)}big('PAGKATAPOS NG',t,TPK-.05,TNU-.2,300,{sz:166,...WT});big('GIYERA',t,TGI-.06,TNU-.2,480,{sz:210,...RD});big('MAY NUMERO!',t,TNU-.15,A1-.1,320,{sz:196,...BL});

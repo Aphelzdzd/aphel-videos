@@ -2,8 +2,8 @@ l=lambda n,x=None:[a['t'] for a in W if a['l']==n and (x is None or a['w'].strip
 BREATH=[l(3),l(7),l(12)]
 #--
 add('stamp',.05,.5); add('whoosh_long',0,.4)
-for q in (l(0,'4'),l(0,'6')): add('pop',q-.05,.5); add('stamp',q+.4,.3)
-add('whoosh_fast',l(1)-.2,.4); add('riser',l(1)-.05,.22); add('stamp',l(1,'5')-.05,.55); add('boom',l(1,'5'),.45)
+for i in range(8): add('pop',l(0,'1')-.08+i*(l(0,'8')+.22-l(0,'1'))/7,.45)
+add('riser',l(0)+.2,.2); add('stamp',l(0,'8')-.03,.45)
 add('whoosh_long',l(2)-.3,.4)
 for i in range(8): add('pop',l(2,'pabahay')-.05+i*(l(2,'giyera')+.2-l(2,'pabahay'))/7,.4)
 add('stamp',l(2,'gobyerno')-.08,.3); add('stamp',l(2,'giyera')-.05,.35); add('stamp',l(2,'numero')-.12,.45)

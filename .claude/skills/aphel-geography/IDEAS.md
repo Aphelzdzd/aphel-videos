@@ -318,7 +318,7 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 **REFUSED by the owner Dec 31, 2026, do not offer again:**
 - "May butas sa gitna ng Makati?!": Manila South Cemetery, 25 ha (measured 25.2), belongs to Manila (San Andres), about 950 m from the rest of Manila on Overture boundaries. Land from Hacienda San Pedro de Macati; Zobel v. City of Manila (G.R. 22201, Jan 12, 1925): sellers sued for the first two installments and the city was held liable. President Quirino was buried there until 2016.
 
-**MADE Dec 31, 2026: "Project 1 hanggang 8, nasaan ang Project 5?!" (ms72)**, not posted yet, example `qc_projects`. PHHC numbered housing; Project 5 is Bagong Barangay in Pandacan, Manila (Pante, Radar, Rubio v. PHHC 1990); Wikipedia puts it in Barangay E. Rodriguez, so the caption says so. Golf course is 23% of Project 6 (measured), not half. "Jeproks" is told only as what Mike Hanopol said.
+**MADE Dec 31, 2026: "Bakit may Project 1 to 8?!" (ms72)** (the owner had the opening changed: do not give away the missing Project 5 at the start), not posted yet, example `qc_projects`. PHHC numbered housing; Project 5 is Bagong Barangay in Pandacan, Manila (Pante, Radar, Rubio v. PHHC 1990); Wikipedia puts it in Barangay E. Rodriguez, so the caption says so. Golf course is 23% of Project 6 (measured), not half. "Jeproks" is told only as what Mike Hanopol said.
 
 Add each new topic here on the day it is made or refused.
 

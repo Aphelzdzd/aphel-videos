@@ -1,4 +1,4 @@
-# Project 1 hanggang 8, nasaan ang Project 5 (ms72)
+# Bakit may Project 1 to 8 (ms72)
 
 Topic from a news explainer reel the owner sent; own words, own maps, no footage used.
 
@@ -19,4 +19,5 @@ Conflict: Wikipedia (Quezon City) puts Project 5 in Barangay E. Rodriguez. The c
 Not confirmed: the book was read only in search extracts. Shapes are today's barangays; Project 5 is an approximate outline.
 How it was built: `geo.py` (shapes, house places), `mapn.py N|O` (sharp drawn maps), `gen.py` writes `story.js`. Reuse for any "numbered places" topic.
 Trap: flat close maps (N, O) over a map with hills show a torn edge; flatten the heights of the map under them.
-Voice: James, one take. No likeness of the singer.
+Opening changed at the owner's request (first cut asked "nasaan ang Project 5?!" at once). `splice.py` put one new James line in place of the first two; the missing Project 5 is now the twist in the middle.
+Voice: James, one take plus the new opening line. No likeness of the singer.

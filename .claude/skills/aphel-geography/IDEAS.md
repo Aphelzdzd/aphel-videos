@@ -211,6 +211,8 @@ PLM took 3,000 of more than 70,000 applicants for 2026-27 (Tribune, Sept 29, 202
 (1) there is an MRT-3 and an MRT-7, where are 4, 5 and 6 (checked: MRT-4 Ortigas-Taytay still in design, MRT-7 not open yet, planned for 2027; 5 and 6 still to be read); (2) is C4 EDSA or Navotas (viewers argued about it); (3) every expressway, where it starts and ends;
 (4) one road from Laoag to Zamboanga City, AH26 (length differs by source: 3,380 to 3,858 km); (5) EDSA was once Highway 54 (a viewer; not checked); (6) Avenida, Alabang and other terminals left out of the bus video (viewers); (7) school names part 2 and (8) barangay names part 2 (viewers; leave out rude ones);
 (9) which San Fernando, the same town name in many provinces; (10) old names of provinces (checked: Tayabas became Quezon; Ambos Camarines was split, year differs); (11) dig down from YOUR province (offered before, Dec 29); (12) the Traslacion route, about 6 km (Manila Bulletin, Dec 2026; respectful, no jokes).
+**CHOSEN by the owner Dec 30, flow stage (no voice, no video yet): school names part 2 (ms66)**, ten names from viewers' TikTok comments, each found on the map (Overture): College ES, Salcedo, Eastern Samar; Gaya-Gaya ES, San Jose del Monte; Buhay ES, Siniloan; Pahinga Norte ES, Candelaria, Quezon; Masaya ES, Rosario, Batangas;
+Maasim ES, San Ildefonso, Bulacan; Tinago ES, Dauis, Bohol; Talon-Talon ES, Zamboanga City (local story: people jumped across the swamp); Moonwalk NHS, Paranaque (subdivision named after Apollo 11); Sigma ES, Capiz (Datu Sikma in the story). Not found: Esmiringhoy, Nagbago. Left out: names that are body words, insults or slang.
 
 Add each new topic here on the day it is made or refused.
 

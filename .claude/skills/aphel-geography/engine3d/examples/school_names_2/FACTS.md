@@ -19,3 +19,4 @@ Sigma Central ES (Sigma, Capiz; ID 115766, TeacherPH).
 - Eastern Samar State University, Salcedo campus: about 660 m from College ES. This is NOT given as the reason for the name.
 - Sigma: "named after the legendary Datu Sikma" (Wikipedia, marked citation needed; blogs tell other versions). Said with "daw".
 - Voice times: the generator gave no word times for this voice, so `align.py` matched every phrase to the pauses in the audio; words inside a phrase are estimated by length.
+- maps.json must hold more frames than the film: [[0,2000]] stops a render at 66 s (happened here); use [[0,4000]].

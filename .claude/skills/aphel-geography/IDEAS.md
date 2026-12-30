@@ -234,9 +234,15 @@ Not found on the map: Esmiringhoy, Nagbago.
 (U3) ghost story of every campus: UP Diliman, UP Los Banos, Ateneo, La Salle (Rappler, Inquirer, Philstar); never use the ones built on a suicide or a real victim;
 (U4) UST (1611) or San Carlos in Cebu (claims 1595): who is older; most historians and NHCP side with UST; show both claims, no insult to either;
 (U5) a viewer's joke under the U-Belt video: moved to a dorm in Pedro Gil for a school on Taft, then went back to a U-Belt school (never show the name).
-**CHOSEN by the owner Dec 30, voice recorded, final video made as ms67 (not posted yet; owner: say "Alam n'yo ba" before every fun fact; `examples/university_bawal`): (U1) things you must not do at your university.** Three campuses with a written source, no invented ones: UST (do not leave through the Arch of the Centuries; the cure is a bath in the fountain: Wikipedia, UST Quadricentennial page, found by search; the Rector called it an urban legend, Varsitarian),
+**CHOSEN by the owner Dec 30, voice recorded, final video made as ms67 (scheduled for TikTok Jan 2, 8 PM; owner: say "Alam n'yo ba" before every fun fact; `examples/university_bawal`): (U1) things you must not do at your university.** Three campuses with a written source, no invented ones: UST (do not leave through the Arch of the Centuries; the cure is a bath in the fountain: Wikipedia, UST Quadricentennial page, found by search; the Rector called it an urban legend, Varsitarian),
 UP Diliman (no picture with the Oblation; the Sunken Garden sinks every year, no study proves it: up.edu.ph), UP Los Banos (Mariang Banga: jar on her head instead of in her right hand means delayed: student blogs, Candy). For all schools: no trips before graduation (never mention the real accidents behind it).
 Not found: FEU, PUP, La Salle, Ateneo, Mapua, Adamson, Silliman: ask the viewers, that is part 2. Ending joke: Juan is delayed, but because he never went to class.
+**4 for TikTok, Jan 3-4, 2027 (offered Dec 30, after ms67; not chosen yet; search summaries plus Wikipedia, read the sources again before a script):**
+(T1) who is the PERSON in your school's name (new): Adamson = George Lucas Adamson, Greek chemist, 1932 (Wikipedia, Greek Reporter; brothers or cousins: sources differ); La Salle = saint born in Reims, France, 1651; San Beda = Bede of England; UST = Thomas Aquinas of Italy; Arellano = first Filipino Chief Justice; Mapua not checked yet. The map flies from the school to each person's home;
+(T2) every time you have coffee in Tagaytay you sit on the rim of a giant old volcano (Tagaytay Ridge = northern rim of Taal caldera: Wikipedia, Phivolcs in Inquirer; size 25-30 km is from secondary sources; calm tone, a UP geologist and Phivolcs differ on the risk);
+(T3) lanyard war of U-Belt with review centers (fourth time offered; still the most-liked comment on the page; colours of the lanyards need a source: Varsitarian and FEU Advocate have lanyard articles);
+(T4) not only MOA was sea: Roxas Boulevard, CCP, Star City, Quirino Grandstand (Wikipedia; Baclaran Church as old shoreline is only a viewer's claim).
+Finished videos never posted on TikTok (checked Dec 30 in the video list): ms43 C1-C4, ms46 bus terminals, ms47 bus owners, ms51 lomi, ms55, ms56, ms58, ms59, ms61, ms62 Baguio, ms65.
 
 Add each new topic here on the day it is made or refused.
 

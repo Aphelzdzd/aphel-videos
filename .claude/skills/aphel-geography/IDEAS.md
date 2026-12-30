@@ -320,7 +320,7 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 
 **MADE Dec 31, 2026: "Bakit may Project 1 to 8?!" (ms72)** (the owner had the opening changed: do not give away the missing Project 5 at the start), scheduled on Facebook for Jan 6, 2027, 8 AM, example `qc_projects`. PHHC numbered housing; Project 5 is Bagong Barangay in Pandacan, Manila (Pante, Radar, Rubio v. PHHC 1990); Wikipedia puts it in Barangay E. Rodriguez, so the caption says so. Golf course is 23% of Project 6 (measured), not half. "Jeproks" is told only as what Mike Hanopol said.
 
-**Flow sent to the owner Dec 31, 2026 (not made yet, needs a yes): "Top 5 pinakamataas na bundok, akala mo Pulag ang number 2?!"**
+**MADE Dec 31, 2026: "Ano ang pinakamataas na bundok sa Pilipinas?!" (ms73)** (the owner asked for a question as the hook), not posted yet, needs a yes. Example `top5_mountains`: real mountains grow out of the map.
 - Usual ranking: Apo 2,954 m; Dulang-dulang 2,938 or 2,941; Pulag 2,922 or 2,928; Kitanglad 2,899; Kalatungan 2,824 to 2,880 (sources differ); sixth Tabayoc 2,842. No NAMRIA figure found.
 - Own check on Copernicus 30 m heights (reads sharp tops a little low): Apo 2,946; Dulang-dulang 2,922.8; Pulag 2,922.6; Kitanglad 2,877; Kalatungan 2,872; Tabayoc 2,846. Same order, but Dulang-dulang and Pulag are almost equal: say "halos tabla".
 - Four of five are in Mindanao, three of five in Bukidnon; Dulang-dulang and Kitanglad tops are about 2.6 km apart. Three Apos stacked (8,862 m) is about one Everest (8,849 m). Kitanglad name from tanglad is a flood legend: say "ayon sa alamat". Dulang-dulang is sacred to the Talaandig: no jokes about that. Leave out the 2025 plane crash on Kalatungan.

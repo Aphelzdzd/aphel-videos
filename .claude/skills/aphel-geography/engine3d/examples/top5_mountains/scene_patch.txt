@@ -1,0 +1,24 @@
+12c12
+< const D=38.51;
+---
+> const D=33.32;
+20c20
+< const tmat=(map,al,o)=>new T.ShaderMaterial({uniforms:{m:{value:map},a:{value:al},...fog},transparent:o>0,depthWrite:true,polygonOffset:true,polygonOffsetFactor:-o*2,polygonOffsetUnits:-o*8,
+---
+> const tmat=(map,al,o)=>new T.ShaderMaterial({uniforms:{m:{value:map},a:{value:al},op:{value:1},...fog},transparent:o>0,depthWrite:true,polygonOffset:true,polygonOffsetFactor:-o*2,polygonOffsetUnits:-o*8,
+22c22
+<  fragmentShader:`uniform sampler2D m,a;uniform float f0,f1,fa;uniform vec3 fc;varying vec2 u;varying float d;varying vec3 n,v;void main(){float al=texture2D(a,u).r;if(al<.02)discard;vec3 c=texture2D(m,u).rgb;float rim=pow(1.-max(dot(n,v),0.),3.5);c=mix(c,fc,max(smoothstep(f0,f1,d)*fa,rim*.55));gl_FragColor=vec4(c,al);}`});
+---
+>  fragmentShader:`uniform sampler2D m,a;uniform float f0,f1,fa,op;uniform vec3 fc;varying vec2 u;varying float d;varying vec3 n,v;void main(){float al=texture2D(a,u).r*op;if(al<.02)discard;vec3 c=texture2D(m,u).rgb;float rim=pow(1.-max(dot(n,v),0.),3.5);c=mix(c,fc,max(smoothstep(f0,f1,d)*fa,rim*.55));gl_FragColor=vec4(c,al);}`});
+26c26
+<   let dh=0;for(const b of holes){const m=b.mg;if(lon>b.lon[0]+m&&lon<b.lon[1]-m&&lat>b.lat[0]+m&&lat<b.lat[1]-m)dh=Math.max(dh,cl((b.lon[1]-b.lon[0])*2.6,25,90))}h-=dh;h+={N:.004,O:.007}[n]||0;
+---
+>   let dh=0;for(const b of holes){const m=b.mg;if(lon>b.lon[0]+m&&lon<b.lon[1]-m&&lat>b.lat[0]+m&&lat<b.lat[1]-m)dh=Math.max(dh,cl((b.lon[1]-b.lon[0])*2.6,25,90))}h-=dh;h+={M:.004,N:.004,Q:.008,U:.008,V:.008}[n]||0;
+31c31
+< const PM={};for(const n of Object.keys(meta))PM[n]=await patch(n,({A:0,B:1,M:2,K:3,L:4,N:5,O:6})[n]);
+---
+> const PM={};for(const n of Object.keys(meta))PM[n]=await patch(n,({A:0,B:1,P:2,M:3,N:3,Q:4,U:5,V:6})[n]);
+90c90
+<  const[la,lo,d,ti,he]=c,p=P(la,lo),up=p.clone().normalize(),ea=new T.Vector3(0,1,0).cross(up).normalize(),no=up.clone().cross(ea),f=no.clone().multiplyScalar(Math.cos(he*RAD)).addScaledVector(ea,Math.sin(he*RAD));
+---
+>  const[la,lo,d,ti,he,th=0]=c,p=P(la,lo,th),up=p.clone().normalize(),ea=new T.Vector3(0,1,0).cross(up).normalize(),no=up.clone().cross(ea),f=no.clone().multiplyScalar(Math.cos(he*RAD)).addScaledVector(ea,Math.sin(he*RAD));

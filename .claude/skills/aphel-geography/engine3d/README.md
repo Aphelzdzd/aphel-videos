@@ -30,6 +30,7 @@ Real 3D Earth in three.js: satellite photos on true mountains and seafloor, rais
 | `straight_east` | travel along a line: 3D ship, camera that follows it, km counter, calendar cards, trade route, confetti |
 | `coastline` | A vs B scoreboard, green island close-up, glowing rings around the globe |
 | `eight_countries` | one side against many: stacked bar that fills as each country is named |
+| `top5_mountains` | real mountains: `maps.py` makes sharp drawn close maps and 3D peaks from 30 m heights, `mount()` grows them out of the map or cuts them out as blocks; height ruler, sea of clouds, frost |
 | `everest_cutaway` | cross-section of the sea with things dropped into it; needs its `prep2.py` as well |
 | `bus_ferry` | a road trip: bus on the real route, RoRo ferry with ramps, real-shape bridge, island strip, ticket. Run its `route.py` for `data/route.json` first |
 | `barkada_gitna` | cities as raised pieces of the real photo, population as height, rubber bands and a moving knot. `lib.js` = Juan on screen, stick friends, chat bubble, phone alert, pin |

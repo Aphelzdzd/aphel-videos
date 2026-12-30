@@ -92,7 +92,7 @@ const path=t=>{const e=j=>Math.min(t,(SHOT[j+1]?.[0]??999)+1.6);let c=SHOT[0][2]
 // ---------- Juan: always on the roof
 let seat=P(14.6,121,1),jh=1;const SE=()=>seat.toArray(),J=()=>jh,js=(t,p,f='happy',s=0,j=0)=>[t,SE,0,p,f,j,s,,,J];
 const K=[js(0,'sitcheer'),js(T1+.1,'sitcheer'),js(l(1,'hanggang'),'sitpoint'),js(T2,'sit','eyes'),js(l(2,'Quiapo'),'sitpoint'),js(l(2,'Baclaran'),'sitcheer'),js(T3+.3,'sit','eyes'),js(l(3,'UNANG'),'sitcheer'),js(T4+.2,'sitcheer'),js(l(4,'hanggang'),'sitpoint'),js(T5,'sit','eyes'),js(l(5,'Cubao'),'sitcheer'),js(l(5,'Katipunan'),'sitpoint'),js(T6,'sit','eyes'),js(l(6,'Katipunan'),'sitpoint'),js(l(6,'ilalim'),'sitshock','shock'),js(T7+.2,'sitcheer'),js(l(7,'hanggang'),'sitpoint'),js(T8,'sit','eyes'),js(l(8,'EDSA!'),'sitcheer'),js(l(8,'Ortigas'),'sitpoint'),js(l(8,'Ayala!'),'sitcheer'),js(T9+.2,'sit','eyes'),js(l(9,'ilalim'),'sitshock','shock'),js(l(9,'garahe'),'sitpoint'),js(TF+.2,'sit','eyes'),js(l(10,'bumababa?')-.1,'sitcheer')].sort((a,b)=>a[0]-b[0]);
-const JW=.60;
+const JW=.54;
 const live=t=>t<T1+.15?'hook':t<T3+.35?'L1':t<T4+.25?'sea':t<T6+.5?'L2':t<T7+.05?'kat':t<TF+.15?'M3':'last';
 const E1=T3+.3,E2=T6+.4,E3=T9+.35;
 // landmark, line, km, side, size, on, off, along
@@ -124,8 +124,8 @@ pre(t){const v=live(t),on=LK.includes(v)?v:null,trin=v=='M3'&&t>T9+.45;
  dots(i=>{if(v=='hook')return .8;if(v=='last')return Math.max(0,back((t-TF-.25-i*.02)/.22));if(on&&!trin&&ALLST[i][1]==on){const s=SEC[on];return .9*cl((t-s[1]-.05-(LD[on].st.findIndex(q=>q===ALLST[i][2]))*.03)/.15)}return 0})},
 post(t){const v=live(t);
  hook('SAAN PAPUNTA ANG','LRT AT MRT?!',t,T1-.1,{s1:150,s2:236,y:300});
- {const c0=T1-.15;if(t<c0){[['LRT-1','L1',[14.505,120.992],[130,10],0],['LRT-2','L2',[14.6225,121.082],[10,-72],.22],['MRT-3','M3',[14.566,121.044],[-118,-46],-1]].forEach(([s,k,q,o,x])=>{const p=pr(P(q[0],q[1],.1)),w1=x<0?l(0,'MRT?!'):l(0,'LRT')+x,z=(1+.35*Math.exp(-Math.pow((t-w1-.12)/.16,2)))*cl((c0-t)/.2);badge(s,p[0]+o[0],p[1]+o[1],58,LC[k],z)})}
- const k=win(t,.5,c0,.25,.15);if(k>.02)chip('CARTOON LANG  •  BAWAL sumakay sa bubong ng tren',W/2-15,652,cl(k),32,'rgba(150,10,24,.96)','#fff')}
+ {const c0=T1-.15;if(t<c0){[['LRT-1','L1',[14.505,120.992],[130,10],0],['LRT-2','L2',[14.6225,121.082],[-150,-80],.22],['MRT-3','M3',[14.566,121.044],[-118,-46],-1]].forEach(([s,k,q,o,x])=>{const p=pr(P(q[0],q[1],.1)),w1=x<0?l(0,'MRT?!'):l(0,'LRT')+x,z=(1+.35*Math.exp(-Math.pow((t-w1-.12)/.16,2)))*cl((c0-t)/.2);badge(s,p[0]+o[0],p[1]+o[1],58,LC[k],z)})}
+ const k=win(t,.25,c0,.25,.15);if(k>.02)chip('SA VIDEO LANG ITO  •  HUWAG GAGAYAHIN',W/2-15,655,cl(k),38,'rgba(12,16,34,.95)','#ffd83c');const k2=cl((t-T1)/.3);if(k2>.02){g.save();g.globalAlpha=k2*.92;g.font='800 27px Mont';g.textAlign='right';g.textBaseline='middle';g.shadowColor='rgba(0,0,0,.8)';g.shadowBlur=10;g.fillStyle='#fff';g.fillText('Cartoon lang • huwag gagayahin',W-60,165);g.restore()}}
  // header of each line
  const TT={L1:['QUEZON CITY → PARAÑAQUE','26 km  •  25 stations',T1,T3],L2:['RECTO → ANTIPOLO','17.6 km  •  13 stations',T4,T6],M3:['NORTH AVENUE → TAFT','16.9 km  •  13 stations',T7,T9]};
  for(const k of LK){const[s,q,a,b]=TT[k],z=win(t,a-.05,b-.08,.25,.12),r=SEC[k][2];badge(NM[k],W/2-15,308,lerp(160,122,eo((t-a)/.35)),LC[k],cl(z)*lerp(1.4,1,eo((t-a)/.2)));place(s,t,SEC[k][1]-.05,r-.1,null,470,100);const c=win(t,SEC[k][1]+.4,r-.1,.2,.12);if(c>.02)chip(q,W/2-15,580,cl(c),46,'rgba(10,14,28,.95)','#ffd83c');

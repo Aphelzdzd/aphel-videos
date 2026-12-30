@@ -194,6 +194,10 @@ can you read a jeep signboard; where your high school class is now; the accents 
 **5 built on that (offered Dec 30, sixth batch):** lanyard war in U-Belt, territories by nearest campus, review centers join; school names part 2 from viewers' comments
 (on the map: Palo Alto in Calamba, Partida in Norzagaray, Maasim in San Ildefonso, Yamot in Candelaria, Tinago in several provinces, College in Salcedo, Puro in Magsingal; leave out rude ones);
 Robinsons Manila stands on Ateneo's old campus, with the Jesuit bell at the mall entrance (Wikipedia, closing year differs 1976 or 1977); Tagaytay is the northern rim of Taal caldera, 25 by 30 km (calm tone); UPLB and Los Banos at the foot of Makiling as a roll call.
+**10 for university students only (offered Dec 30, seventh batch; counts are our own, names in Overture data within 1 km):** Taft as the other University Belt (count the schools first); what happened to Hepa Lane (stalls removed Oct 2017, came back as "Happy Lane", removed again: Filipino Times, GMA);
+three free hours between classes, which mall each school goes to (FEU to Isetann Recto about 220 m, UP Manila to Robinsons Manila about 340 m, Adamson to SM Manila about 530 m); schools that grow upward (UST 23 floors, La Salle 21, UP Diliman's tallest 7);
+neighbour of Malacanang (San Beda and CEU about 700 m, no politics); laundry shops that live on students (UST about 70, La Salle 57, UP Diliman 11, to be checked by hand); state universities with free tuition (count differs 108 to 114);
+student towns outside Manila, Baguio first; the student's survival map of Recto (books, uniform, thesis binding; never fake papers); where the student bar crowd is now (adults only, no drinks shown).
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

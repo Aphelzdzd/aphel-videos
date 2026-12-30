@@ -311,6 +311,8 @@ Already offered before, so only with a new angle: PUP students against a whole t
 Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: first the universities, then the GRADUATES, whose review centers fight each other with their own lanyards (the owner's reading of the most-liked comment: not universities against review centers; lanyard colours need a source; name the board exam, not a real review center); (E2) what kind of partner comes from each university (adults, kind jokes, no bar); (E3) where the crowd went after the Pop Up: Morato, BGC (asked for in comments; alcohol rules apply, no drinks shown);
 (E4) San Pablo, a whole city among seven crater lakes, as the next Irosin (roll call of people from there; facts to be read).
 
+**MADE Dec 31, 2026 (PH time), not posted yet, waiting for the owner's yes: ms70 lanyard war of the U-Belt, two rounds** (`ms70_palakasan_ng_lanyard.mp4`, `engine3d/examples/lanyard_battle`). Idea E1, from the page's own most-liked comments.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

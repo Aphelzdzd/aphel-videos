@@ -175,6 +175,11 @@ late from near or from far; asleep one hour in class = 107,000 km around the Sun
 one entrance exam, whole country; where graduates go to work; 7-Elevens, print shops, milk tea and karinderya near each campus (count from the map); one Quiapo street, one thing sold; Recto second-hand books;
 northernmost and southernmost school; school by boat; highest school; Gabaldon schoolhouses; most common school name; a state university in every province; tricycle looks by province;
 "antok na ako" in every language; kwek-kwek or tokneneng, names by province; black shoes from Marikina; uniforms from Taytay; nearest sea to your campus; walk between two classes; where students nap between classes; one phone signal, places without it.
+**20 inside the Philippines (offered Dec 30, 2026, third batch; the owner asked for better topics after two student lists):** capitals people get wrong (Lingayen not Dagupan, Pili not Naga, Iba not Olongapo);
+why Luzon's east coast has almost no big city; farthest from the sea, about 100 km, in Ifugao (own measure, simple outline, so say "mga"); what your province's name says about its land; Makati and Pasig were once in Rizal (PD 824, 1975);
+Caloocan is in two pieces; a barangay with more people than some provinces (Bagong Silang, 261,729 in 2020; split into six in 2024); Davao City against Metro Manila; Pateros against NAIA; Cotabato City is not in Cotabato;
+Cebu City and Baguio do not vote for governor (neutral, no names); Masbate, Luzon or Visayas; which region is Palawan in; one island, four provinces (Panay); two islands almost touching (San Juanico);
+Mount Arayat alone on the plain; Baguio cold, La Union hot; why the windmills are in Bangui; why so many towns are saints; what your province's shape looks like.
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

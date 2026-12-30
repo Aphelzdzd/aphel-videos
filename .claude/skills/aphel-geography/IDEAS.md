@@ -303,6 +303,10 @@ Already offered before, so only with a new angle: PUP students against a whole t
 
 **TikTok schedule (Dec 31, 2026):** ms64, ms57, ms63, ms60, ms66, ms67, ms68 and ms69 are all in TikTok's OWN scheduler, 8 AM and 8 PM from Dec 31 to Jan 3 (owner's screenshot). Do not post them from here. The owner wants TikTok videos scheduled in TikTok itself: give a ready order (video, topic, caption, time) for the owner's local chat.
 
+**6 funny situations, no name lists (offered Dec 31, 2026; the owner asked for relatable and funny for TikTok users and university students, no street or barangay names; not chosen yet):** (F1) asking a Filipino for directions, "turn left at the 7-Eleven", and the map shows many 7-Elevens; (F2) asleep on the ride, where do you wake up (LRT-2 = Antipolo, 13 stations, about 40 minutes; one-line idea of Dec 30, now with a story);
+(F3) what time do you wake up for a 7 AM class, rings of alarm clocks around U-Belt (Inquirer has students up at 3 and 4 AM from Binangonan and Bacoor; Dasmarinas 31 km, Calamba 48 km, straight line; earlier version was a race of roads); (F4) "diyan lang" in Manila against "diyan lang" in the province; (F5) eight stations left to say hi to your crush on the LRT-2, Recto to Katipunan (adults, kind);
+(F6) Fairview and Alabang, one Metro Manila but a long-distance relationship, 35 km straight line (earlier version was Taft and Katipunan).
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

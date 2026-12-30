@@ -283,6 +283,10 @@ Spare: Teka (Makati), Manahimik (Taguig), Mataba (QC), Kantoboy (Malolos), Bitin
 Flow offered: a love story of two adults told only with street signs, Juan drives from one to the next.
 **The owner chose the top 3 instead, same day: 1 Batugan, 2 Dito and Doon, 3 Tsismosa.** Flow sent: road trip countdown 10 to 1, top 3 the longest. Read on the map (own measure): Batugan Street, 1.1 km, off Siruma Road in Siruma, Camarines Sur, near the municipal hall, the hospital and two schools (joke: named "lazy", yet the busiest place in town; kind tone; meaning in Bikol not checked);
 Dito Street 107 m and Doon Street 101 m, 30 m apart, both start at M. Delos Reyes Street; Tsismosa Street 149 m, off Zamora Street, Santa Cruz, Laguna. No source found for Batugan outside the map yet.
+**Owner's change, same day: numbered flow table as before, tell the reason behind each name, fast and short.** Reasons looked for; cut to a Top 6. Say a reason only where one is written down; otherwise say nobody wrote it down and show the map clue:
+6 Cheese Whiz Street, South Villa Country Homes, Ma-a, Davao City: meets JL Kraft Avenue and Velveeta Street, with Eden Cheese, Tang Pineapple and Tang Guyabano Streets close by (theme seen on OpenStreetMap; the developer's reason not found). 5 Mapang-akit and Mahiyain, Quezon City: Top Gear PH says the Teachers Village roads were named after virtues of ideal teachers (Gridcrosser lists Mapang-akit in the set; Mahiyain is only on the map in the same village).
+4 Biglang Liko, Silang: 250 m, no bend above 3 degrees, so the street is nearly straight. 3 Tsismosa, 2 Dito and Doon, 1 Batugan: no written reason found anywhere. Batugan: both Siruma schools carry this street in their map address; dictionaries give the word as Tagalog for lazy.
+Spare with a clear theme: Village East, Cainta, streets named after cars (BMW, Ferrari, Pajero, Corolla).
 
 Add each new topic here on the day it is made or refused.
 

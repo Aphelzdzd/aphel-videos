@@ -21,3 +21,4 @@ Heights on screen: all five stand on the same scale (x1.75 on the map, x1.75 in 
 How it was built: `maps.py` (run with rasterio, scipy; Copernicus tiles in `../dem/`) paints close maps from height and slope, because the satellite photo is cloudy and blurry over the tops;
 `mount()` in `story.js` is a real mountain that grows out of the flat map, or a cut block with soil layers. `seaalpha.py` keeps the sea of the country map. `scene_patch.txt` = the small changes to the engine's scene.js.
 Voice: James, one take, 473 credits; `pad.py` adds a short breath before each flight.
+Opening changed at the owner's request: not blocks in the sea ("panget") but the whole country, bright (`ph.py`), with the provinces of the five mountains lit in gold and one "?" tied to each place. Same voice, no new credits.

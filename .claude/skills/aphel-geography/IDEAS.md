@@ -249,6 +249,9 @@ T1-T4 were passed over by the owner ("iba pa"): do not offer them again as new.
 (V3) every bus says LAWTON but the plaza has been Liwasang Bonifacio since the 1960s or 70s (1963 or 1971: sources differ); General Lawton caught Geronimo in America and was killed by the men of General Licerio Geronimo in San Mateo (Philstar, Wikipedia);
 (V4) LRT-1, LRT-2, MRT-3: where are MRT-1 and MRT-2? One shared count of lines; LRT-2 may officially be MRT-2 (only a Wikipedia talk page: check);
 (V5) you flew to Boracay but Boracay has no airport (Caticlan, then about 10 minutes by boat); Coron town is on Busuanga, not on Coron Island (check).
+**CHOSEN by the owner Dec 30, flow stage (no script yet): (V4) LRT-1, LRT-2, MRT-3, where are MRT-1 and MRT-2?** Checked in full text: the lines "are unified by coordinated numbers" (Wikipedia, Rail transportation in the Greater Manila Area); Line 2 was called the MRT Line 2 project in 1988;
+Line 2 uses big heavy-rail metro cars although it is called LRT, and MRT-3 uses light rail vehicles although it is called MRT (Wikipedia; Interaksyon Oct 7, 2019, summary only): the names are swapped; the letters follow the owner (LRTA for LRT); Line 1 was first called Metrorail, opened Dec 1984; MRT-3 Dec 1999; Line 2 Apr 5, 2003 (so Line 3 opened before Line 2).
+Lines to come: MRT-7 (2027 expected), MRT-4 and LRT-6 planned, 5 Makati, 8 proposed, Metro Manila Subway counted as 9 (search summary: check before saying it). No politics, no jokes about delays being anyone's fault.
 Finished videos never posted on TikTok (checked Dec 30 in the video list): ms43 C1-C4, ms46 bus terminals, ms47 bus owners, ms51 lomi, ms55, ms56, ms58, ms59, ms61, ms62 Baguio, ms65.
 
 Add each new topic here on the day it is made or refused.

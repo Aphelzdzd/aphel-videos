@@ -313,6 +313,8 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 
 **MADE Dec 31, 2026 (PH time), not posted yet, waiting for the owner's yes: ms70 lanyard war of the U-Belt, two rounds** (`ms70_palakasan_ng_lanyard.mp4`, `engine3d/examples/lanyard_battle`). Idea E1, from the page's own most-liked comments.
 
+**Flow sent to the owner Dec 31, 2026 (not made yet): "Bakit dalawa ang Caloocan?"** (Facebook, educational; topic from a news explainer reel the owner sent, own words and own maps only). Checked: Novaliches joined Caloocan in 1903 (Act 942); Quezon City 1939 (CA 502) took Balintawak, La Loma and others; QC became the capital in 1948 (RA 333) and its boundary moved north, final in RA 392 (June 18, 1949), taking Baesa, San Bartolome, Bagbag, Pasong Putik and others. Measured on Overture boundaries: gap 1.78 km at the nearest point (through Valenzuela), North = 39 of 52 km2, about three quarters. House Bill 4450 (2002) wanted to join the two again; no law found. The exact place of the 1896 Cry is disputed: say only that Balintawak was part of Caloocan then.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

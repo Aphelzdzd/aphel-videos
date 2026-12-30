@@ -17,3 +17,5 @@ Idea from the two most-liked comments under the University Belt video. The owner
 Owner's order for this video (use it again): when a name is said, that person's own lanyard shows the same name, large, with a glowing frame; everything else goes darker; the campus lights up in the school colour on the same word.
 Build: data from `review_centers` (city, campuses, pins); sharp streets from `street.py`. `FRM(z,y,d,tilt)` in `story.js` gives the camera spot that puts a person's feet at a chosen screen height: use it instead of guessing.
 `lany(m,colour,name,bg,text,size)` = lanyard with a readable card; `L.c.position.z` moves it out from a gown or skirt. In `cues.py` never use `n` as a loop name (it is the length of the mix).
+
+Opening the owner chose (Dec 31, 2026; model: the `review_centers` opening): the U-Belt from above, campuses lit in colour, one big figure in the middle and the title on frame 0. UST, FEU and NU stand on their campuses with lanyards; the camera dives to the street on "LANYARD mo!".

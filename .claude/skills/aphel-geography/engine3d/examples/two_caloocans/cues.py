@@ -1,0 +1,23 @@
+l=lambda n,x=None:[a['t'] for a in W if a['l']==n and (x is None or a['w'].strip('.,!?:')==x)][0]
+BREATH=[l(4),l(6),l(16)]
+#--
+add('stamp',.05,.5); add('whoosh_long',0,.4); add('pop',.3,.35)
+add('whoosh_fast',l(1)-.2,.4); add('pop',l(1,'lungsod')-.1,.45); add('pop',l(1,'mayor')-.1,.45); add('grow',l(1),.3)
+add('stamp',l(1,'putol')-.03,.5); add('boom',l(1,'gitna')+.05,.55); add('shrink',l(1,'gitna')+.2,.45)
+add('whoosh_long',l(2)-.3,.4); add('ding',l(2,'buo'),.45)
+add('whoosh_fast',l(3)-.2,.35); add('stamp',l(3,'1903')-.05,.4); add('drag',l(3,'isinama'),.35); add('riser',l(3,'bayan')-.15,.25); add('boom',l(3,'Novaliches')+.42,.55); add('ding',l(3,'Novaliches')+.5,.5)
+add('whoosh_fast',l(4)-.2,.35); add('stamp',l(4,'1939')-.05,.4); add('grow',l(4,'Quezon')-.12,.5); add('pop',l(4,'Quezon')+.1,.45); add('ding',l(4,'City'),.4)
+add('whoosh_fast',l(5)-.2,.4)
+for q in (l(5,'Balintawak'),l(5,'La')): add('pop',q,.5); add('stamp',q+.12,.45)
+add('whoosh_long',l(6)-.3,.45); add('stamp',l(6,'1948')-.05,.4); add('shrink',l(6,'kabisera')-.4,.3); add('ding',l(6,'kabisera')+.05,.6); add('stamp',l(6,'kabisera')+.05,.4); add('grow',l(6,'lumaki')-.05,.5)
+add('whoosh_fast',l(7)-.2,.4); add('riser',l(7,'gitna')-.3,.25)
+for q in (8,9,10): add("whoosh_fast",l(q)-.2,.35); add("pop",l(q),.45); add("stamp",l(q)+.12,.5)
+add('whoosh_long',l(10)+.3,.4); add('boom',l(10)+.45,.55)
+add('whoosh_fast',l(11)-.1,.3); add('pop',l(11,'taas')-.03,.45); add('pop',l(11,'baba')-.03,.45); add('stamp',l(12,'North')-.03,.5); add('stamp',l(12,'South')-.03,.5)
+add('whoosh_long',l(13)-.25,.4); add('drag',l(14,'1.8')-.15,.45); add('ding',l(14,'1.8')+.5,.5); add('pop',l(14,'pinakamalapit')-.1,.35)
+add('whoosh_fast',l(15)-.15,.4); add('grow',l(15)+.1,.35); add('pop',l(15)+.25,.4); add('ding',l(15,'ibang'),.45)
+add('riser',l(16)-.5,.28); add('ding',l(16),.55); add('stamp',l(16),.35); add('whoosh_long',l(17)+.35,.4)
+for i in range(7): add('pop',l(17)+.5+i*.09,.25)
+add('stamp',l(17,'sigaw')-.05,.45); add('stamp',l(17,'1896')-.05,.4); add('whoosh_fast',l(17,'Caloocan')-.25,.4); add('stamp',l(17,'Caloocan'),.45)
+add('riser',l(18),.25); add('boom',l(18,'Quezon'),.5); add('pop',l(18,'Quezon')+.15,.45)
+add('whoosh_long',l(19)-.3,.45); add('stamp',l(19,'taga-North')-.05,.5); add('stamp',l(19,'taga-South')-.05,.5); add('ding',l(19,'taga-South')+.5,.5)

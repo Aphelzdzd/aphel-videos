@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:An;src:url(../p/data/Anton-Regular.ttf)}@font-face{font-family:Mo;src:url(../p/data/Montserrat.ttf);font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#0b1236;position:relative;overflow:hidden;color:#fff;font-family:Mo}
+canvas,#r{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.t{position:absolute;left:0;top:0;transform-origin:0 0;font:400 200px/1 An;letter-spacing:-1px;white-space:nowrap}
+#s{position:absolute;left:672px;top:0;font:800 40px/1.12 Mo;letter-spacing:-.6px}
+#f{position:absolute;left:60px;right:60px;top:1446px;text-align:center;font:700 40px/1 Mo;letter-spacing:-.5px}
+#p{position:absolute;left:50%;transform:translateX(-50%);top:1502px;height:124px;background:#fff;border-radius:66px;display:flex;align-items:center;gap:26px;padding:0 50px 0 16px;color:#14213f}
+#p b{font:800 66px/1 Mo;letter-spacing:-2.4px;white-space:nowrap}
+#e{position:absolute;left:0;right:0;top:1274px;text-align:center;font:800 42px/1 Mo;letter-spacing:-.6px}</style><canvas id=c></canvas><div class=t id=a style=color:#ffc928>HAPPY NNN+ FOLLOWERS!</div><div class=t id=b>AT HAPPY NEW YEAR!</div><img id=r src=r.png><div id=e>Salamat sa inyong lahat!</div>
+<script>
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,K=devicePixelRatio,g=c.getContext('2d');c.width=1080*K;c.height=1350*K;g.scale(K,K);
+let G=g.createLinearGradient(0,0,0,1350);G.addColorStop(0,'#070b26');G.addColorStop(.45,'#141a4d');G.addColorStop(1,'#0c1238');g.fillStyle=G;g.fillRect(0,0,1080,1350);g.globalCompositeOperation='lighter';g.lineCap='round';
+// one shell = stars flying out of a ball, slowed by air and pulled down; each leaves a trail that fades to its tail
+function shell(x,y,r,n,h1,h2,a,o={}){const s=g.createRadialGradient(x,y,0,x,y,r*1.5);s.addColorStop(0,`hsla(${h1},90%,60%,${.30*a})`);s.addColorStop(.5,`hsla(${h1},90%,45%,${.10*a})`);s.addColorStop(1,'transparent');g.fillStyle=s;g.fillRect(x-r*1.5,y-r*1.5,r*3,r*3);
+ for(let i=0;i<n;i++){const u=1-2*(i+.5)/n,q=Math.sqrt(1-u*u),w=i*2.39996+R()*.12,v=r*(.93+R()*.1),dx=q*Math.cos(w)*v,dy=u*v,dr=(o.dr||.16)*r,N=26,t0=o.t0||.30;let P=[];for(let k=0;k<=N;k++){const t=t0+(1-t0)*k/N,e=1-Math.pow(1-t,1.9);P.push([x+dx*e,y+dy*e+dr*t*t*t])}
+  for(let k=0;k<N;k++){const z=k/N;g.strokeStyle=`hsla(${h1+(h2-h1)*z},${o.sat||100}%,${56+30*z*z}%,${a*(.05+.75*z*z)})`;g.lineWidth=.6+1.9*z;g.beginPath();g.moveTo(...P[k]);g.lineTo(...P[k+1]);g.stroke()}
+  const[X,Y]=P[N],b=5+R()*7,d=g.createRadialGradient(X,Y,0,X,Y,b);d.addColorStop(0,`hsla(${h2},100%,92%,${a})`);d.addColorStop(.3,`hsla(${h2},100%,70%,${.5*a})`);d.addColorStop(1,'transparent');g.fillStyle=d;g.fillRect(X-b,Y-b,2*b,2*b);
+  if(o.sp)for(let k=0;k<3;k++){g.fillStyle=`hsla(${h2},100%,85%,${a*R()*.8})`;g.beginPath();g.arc(X+(R()-.5)*26,Y+(R()-.2)*30,.8+R()*1.1,0,7);g.fill()}}}
+shell(140,560,235,190,34,46,1,{dr:.32,t0:.12,sp:1});shell(890,640,235,230,336,350,1,{dr:.07,t0:.22,sp:1});shell(900,60,230,210,196,180,.55,{dr:.07,t0:.22});shell(170,40,200,180,352,12,.55,{dr:.07,t0:.22});shell(60,930,150,150,186,176,.85,{dr:.07,t0:.2});shell(1040,1010,135,120,38,48,.8,{dr:.30,t0:.15});
+for(const[id,y,w]of[['a',54,960],['b',164,960]]){const e=document.getElementById(id);e.dataset.y=y;e.dataset.w=w}
+document.fonts.load('20px An').then(()=>{const m=document.createElement('canvas').getContext('2d');m.font='200px An';m.letterSpacing='-1px';for(const id of['a','b']){const e=document.getElementById(id),q=m.measureText(e.textContent),k=e.dataset.w/(q.actualBoundingBoxRight+q.actualBoundingBoxLeft);e.style.fontSize=200*k+'px';e.style.letterSpacing=-k+'px';e.style.left=60+q.actualBoundingBoxLeft*k+'px';const cap=q.actualBoundingBoxAscent*k,b=e.getBoundingClientRect(),asc=q.fontBoundingBoxAscent,des=q.fontBoundingBoxDescent;const base=(200-(asc+des))/2+asc;e.style.top=(+e.dataset.y+cap-base*k)+'px';document.title+=id+Math.round(cap)+' '}window.ok=1});
+</script>

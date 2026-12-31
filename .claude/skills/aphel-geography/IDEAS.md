@@ -334,6 +334,8 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 
 **FLOW OFFERED Dec 31, 2026: "Anong university ang TOP PERFORMING sa course mo?!"**, a road trip from Baguio to Davao, Part 3 of the university series. Owner: do not say "private", take every university in the Philippines. Use only schools that a named exam result calls top performing, say the exam and the month, never "best".
 
+**ASKED FIRST Dec 31, 2026: top universities in Metro Manila and the program each one is top performing in** (before the road trip above). Always look for the newest exam of that course before using a result: UP Diliman led accountancy in May 2026 but not in October 2026. Say ties out loud.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

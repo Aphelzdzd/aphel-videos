@@ -19,7 +19,9 @@ Video `ms75_manila_top_courses.mp4`, made Dec 31, 2026. A road trip on real stre
 - 54 bulbs, 89 people, 270 capsules, 87 teeth, 25 and 56 engineers: every count in the picture is the real number.
 
 ## Build notes
+- `scene.js` needs one more line before `if(ST.follow)`: `if(ST.fol){const f=ST.fol(t);if(f&&f[2]>0){c[0]=lerp(c[0],f[0],f[2]);c[1]=lerp(c[1],f[1],f[2])}}`
 - `prepc.py <qc|mnl>` builds two big 3D cities (4 x 4 km and 3.7 x 7 km), so the camera flies from school to school without a cut. `route.py` finds the jeepney's way on real roads.
 - `est.py` guesses word times from the script, so the whole picture can be made before James's audio exists.
+- Opening (owner's order): real map, campus outlines in school colours, name chips with "?" and Juan pointing. No toy school buildings.
 - Camera leaves for the next school only about 0.3-0.6 s before its name; earlier cuts off the previous count.
 - Models worth using again: open jeepney with Juan hanging on, circuit board with bulbs, brain, therapy couch, pill bottle that pours, prescription, giant smile, podiums, toilet with pipes, flask, heart and monitor, gears, trophy.

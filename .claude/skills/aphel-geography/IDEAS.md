@@ -336,6 +336,8 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 
 **ASKED FIRST Dec 31, 2026: top universities in Metro Manila and the program each one is top performing in** (before the road trip above). Always look for the newest exam of that course before using a result: UP Diliman led accountancy in May 2026 but not in October 2026. Say ties out loud.
 
+**MADE Dec 31, 2026: "Anong course ang pinakamalakas sa university mo?!" (ms75)**, a jeepney road trip over eight Metro Manila schools, one board exam each. Not posted yet. Example `manila_top_courses`, facts in its FACTS.md. Left out: PUP architecture (already in ms74). Owner on the opening: real map with campus outlines and "NAME ?" chips, like ms64; no toy buildings.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

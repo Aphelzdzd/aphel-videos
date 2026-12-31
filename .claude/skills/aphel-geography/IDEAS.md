@@ -332,6 +332,8 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 - Not advised: another student bar (many comments come from promoters, alcohol with students is on the red list), rude school names.
 - A viewer also caught the TUP mistake in ms64: it was the plant mechanics exam, not mechanical engineering.
 
+**FLOW OFFERED Dec 31, 2026: "Anong university ang TOP PERFORMING sa course mo?!"**, a road trip from Baguio to Davao, Part 3 of the university series. Owner: do not say "private", take every university in the Philippines. Use only schools that a named exam result calls top performing, say the exam and the month, never "best".
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

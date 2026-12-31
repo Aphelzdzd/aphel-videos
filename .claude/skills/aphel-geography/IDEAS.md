@@ -327,6 +327,11 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 
 **MADE Dec 31, 2026: "Anong libreng university ang bagay sa course mo?!" (ms74)**, Part 2 of ms64, asked for by viewers; only free (public) schools. Not posted yet. Example `free_university_courses`, facts in its FACTS.md. Left out because nothing was confirmed: culinary, UDM. Next courses viewers can name: nursing, engineering, education, tourism, psychology.
 
+**OFFERED Dec 31, 2026, from a full read of the TikTok comments (no yes yet, facts still to be checked):** free college in each Metro Manila city; why so many places and schools are called "Parang" (grassland); what if we filled the sea with land; the only one who did not pass (kind, never about a real person); free, but why so hard to get in (strand, slots); hot springs of the town inside a volcano (Irosin, part 2); "mahal kita" in the viewers' own languages (February); bus or plane to Davao; Panay and Cebu once had trains; the seaweed in Boracay's sand (Halimeda).
+- Lesson: people comment most when the answer is their own place, language or school. End with that question.
+- Not advised: another student bar (many comments come from promoters, alcohol with students is on the red list), rude school names.
+- A viewer also caught the TUP mistake in ms64: it was the plant mechanics exam, not mechanical engineering.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):

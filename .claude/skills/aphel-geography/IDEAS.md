@@ -325,6 +325,8 @@ Offered from that (not chosen yet): (E1) lanyard war of U-Belt, two rounds: firs
 - Own check on Copernicus 30 m heights (reads sharp tops a little low): Apo 2,946; Dulang-dulang 2,922.8; Pulag 2,922.6; Kitanglad 2,877; Kalatungan 2,872; Tabayoc 2,846. Same order, but Dulang-dulang and Pulag are almost equal: say "halos tabla".
 - Four of five are in Mindanao, three of five in Bukidnon; Dulang-dulang and Kitanglad tops are about 2.6 km apart. Three Apos stacked (8,862 m) is about one Everest (8,849 m). Kitanglad name from tanglad is a flood legend: say "ayon sa alamat". Dulang-dulang is sacred to the Talaandig: no jokes about that. Leave out the 2025 plane crash on Kalatungan.
 
+**MADE Dec 31, 2026: "Anong libreng university ang bagay sa course mo?!" (ms74)**, Part 2 of ms64, asked for by viewers; only free (public) schools. Not posted yet. Example `free_university_courses`, facts in its FACTS.md. Left out because nothing was confirmed: culinary, UDM. Next courses viewers can name: nursing, engineering, education, tourism, psychology.
+
 Add each new topic here on the day it is made or refused.
 
 **Saved by the owner, make these next when asked** (saved is not yet a yes to make):
